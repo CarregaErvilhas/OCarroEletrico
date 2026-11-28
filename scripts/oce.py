@@ -38,7 +38,7 @@ GROUPS = [
 TOOLS = {
     "ohmigo": "https://ohmigo.ocarroeletrico.com/",
     "ceme": "https://ceme.ocarroeletrico.com/",
-    "nap": "https://nap.ocarroeletrico.com/",
+    "nap": "https://postos.ocarroeletrico.com/",
 }
 # The group's sites, in the order of /grupo/, from brand/group.json: the order, the links, the text and the
 # mascots read the same on every site of the group. `site` is None where there is no page to open; `private`
