@@ -2,8 +2,8 @@
 title: "Does 100 % ruin your battery? It depends on the chemistry"
 description: "LFP or NMC, how far to charge, fast charging, cold, a car left parked, the warranty and what to check on a used car's battery."
 source: "baterias"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "09f4d717fc2fac65b483370e2ff7bbc7963127de061d7af73e381d75df17df22"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "765044a97221de28343aeb0064be54d658d94e9022f76da3eaf1a9b071489dce"
 updated: "2026-11-08"
 ---
 

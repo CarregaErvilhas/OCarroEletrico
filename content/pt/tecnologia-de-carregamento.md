@@ -2,8 +2,8 @@
 title: "Do cartão ao Plug & Charge: o que corre por trás do posto"
 description: "Porque o teu cartão funciona no posto de outro operador, o que fazem o OCPP e o OCPI, o Plug & Charge, e porque o posto rápido dá menos do que a placa."
 source: "tecnologia-de-carregamento"
-sourceCommit: "b8653aa0772ca2c74c6eb36d71084b03b4136cab"
-sourceSha: "41818693b8027d59714e3164a74cb81de52e7e947863dc602c4722d58f941593"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "83bdaa28c7a53c559cd2e34f2518b727ebb66c6035b15f3096930ab347446e30"
 updated: "2026-11-22"
 ---
 

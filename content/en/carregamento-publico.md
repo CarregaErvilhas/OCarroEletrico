@@ -2,8 +2,8 @@
 title: "Charging on the road: how to pay, how long, who to complain to"
 description: "Normal or rapid chargers, the two payment models until 2027, ad hoc with no contract, queues, plugs, and what to do when a charger fails."
 source: "carregamento-publico"
-sourceCommit: "b8653aa0772ca2c74c6eb36d71084b03b4136cab"
-sourceSha: "37795b91af8ffc70a7ff9b3f6694fccdd209693fd4d184c5f5753e73399688d8"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "cea6be4d4ee931fd8055ae0adeb65a8ed935fc37d414de768fee41852f96a6db"
 updated: "2026-11-22"
 ---
 

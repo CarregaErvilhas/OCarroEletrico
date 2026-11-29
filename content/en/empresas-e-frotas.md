@@ -2,8 +2,8 @@
 title: "An EV in the company: VAT back on the car, not on the wallbox"
 description: "What a company can deduct on a 100 % electric car, what it can't, and three ways to pay for charging at the driver's home."
 source: "empresas-e-frotas"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "d54a05b56df9d9cc8fc36d0b2f5d0b18e7a002ef9807902cb4008424b55b9abb"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "570b115bbd355127a968243079f23ef49c472fb7d974473579308351b771f401"
 updated: "2026-11-08"
 ---
 

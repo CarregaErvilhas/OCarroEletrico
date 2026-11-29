@@ -2,8 +2,8 @@
 title: "AFIR and DL 93/2025: what's European and what's Portuguese"
 description: "AFIR applies directly; DL 93/2025 and its ordinances are the Portuguese part. What each requires, what was revoked and where to check."
 source: "afir"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "a39f2349b35cbe5ca74c9aaa193148fae1286574c84acc0c3e846b8d64edb424"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "c794eb3cce113ef5dbfe75d1d3c005267636b49089d238a0a7765516b9f65259"
 updated: "2026-11-08"
 ---
 

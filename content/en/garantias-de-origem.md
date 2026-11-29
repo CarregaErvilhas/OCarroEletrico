@@ -2,8 +2,8 @@
 title: "Charging on 100 % renewable? What a guarantee of origin proves"
 description: "A guarantee of origin proves a purchase of renewable energy, not what reached your car. How to read the green label, what it costs, and what doesn't exist yet."
 source: "garantias-de-origem"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "56b6428e83fffc5703b3ec766465f298275105f08167bbf044b84b64418291c8"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "eeb3ea25883f3b207ba2b94905a342b112a0af60376150277ec324550852bce8"
 updated: "2026-11-08"
 ---
 

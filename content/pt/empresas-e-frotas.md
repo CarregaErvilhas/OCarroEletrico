@@ -2,8 +2,8 @@
 title: "Elétrico na empresa: o IVA do carro deduz-se, o da wallbox não"
 description: "O que a empresa deduz num carro 100 % elétrico, o que não deduz, e três maneiras de pagar o carregamento em casa de quem conduz."
 source: "empresas-e-frotas"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "d54a05b56df9d9cc8fc36d0b2f5d0b18e7a002ef9807902cb4008424b55b9abb"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "570b115bbd355127a968243079f23ef49c472fb7d974473579308351b771f401"
 updated: "2026-11-08"
 ---
 
