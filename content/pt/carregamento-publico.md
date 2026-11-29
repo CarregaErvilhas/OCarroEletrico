@@ -2,8 +2,8 @@
 title: "Carregar na rua: como pagar, quanto demora e a quem reclamar"
 description: "Posto normal ou rápido, os dois modelos de pagamento até 2027, o ad hoc sem contrato, a fila, as fichas e o que fazer quando o posto falha."
 source: "carregamento-publico"
-sourceCommit: "b8653aa0772ca2c74c6eb36d71084b03b4136cab"
-sourceSha: "37795b91af8ffc70a7ff9b3f6694fccdd209693fd4d184c5f5753e73399688d8"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "cea6be4d4ee931fd8055ae0adeb65a8ed935fc37d414de768fee41852f96a6db"
 updated: "2026-11-22"
 ---
 

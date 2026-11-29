@@ -2,8 +2,8 @@
 title: "Is there a grant for buying an electric car? What's open today"
 description: "The Fundo Ambiental grants in force, what has been announced but isn't open yet, the taxes an electric car doesn't pay and where it parks for free."
 source: "incentivos"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "028b2bf4f35da9f28be57e7132ded0b1400239e8615a20fd162265805486c4da"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "1f8dd30a77d38f01efebc1949d76d3a73807b95db308a0c8bb12671d7be9bd8f"
 updated: "2026-11-08"
 ---
 

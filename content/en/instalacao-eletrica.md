@@ -2,8 +2,8 @@
 title: "Socket or wallbox: what the electrician has to get right"
 description: "Dedicated circuit, breaker, RCD, sockets and which board feeds each space in a building: the DGEG technical guide's rules, so you know what to ask and check."
 source: "instalacao-eletrica"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "9aefd53ef7b01b68a1325bda3efd598f1f20c60d5e963c935e8edb2bc3597a34"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "c4876ef1a8e081b0e5e8f654467f3159b476b67035c51a9f82bb421581fdb69c"
 updated: "2026-11-08"
 ---
 

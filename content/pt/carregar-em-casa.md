@@ -2,8 +2,8 @@
 title: "Carregar em casa: a tomada chega? E o condomínio pode dizer não?"
 description: "Tomada doméstica ou wallbox, quem instala, que papéis pedir e os cinco casos em que o condomínio se pode opor. Com a lei à vista."
 source: "carregar-em-casa"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "b878e567d48482955a797fe96f1ad16f631718e4fc9b63465e2bfd140e4f07aa"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "44357bb889e0c4f164a0ec301a75bda43ccdc462ff5655bc59e190ff30428e12"
 updated: "2026-11-07"
 ---
 

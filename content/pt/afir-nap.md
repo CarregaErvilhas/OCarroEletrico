@@ -2,8 +2,8 @@
 title: "NAP: que dados os postos têm de publicar, e como lá chegam"
 description: "O Ponto de Acesso Nacional sem rodeios: o que o AFIR obriga os OPC a publicar, como os dados chegam à EADME e como se lê o NAP português."
 source: "afir-nap"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "5079bf9a60c10d09236b4277ec4cbe3405fb494800b0539dd1ee494edca02701"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "11a89e96e44a17c638c579f325252883ce702772b2f2f7d4fe7f7fd419a65843"
 updated: "2026-11-08"
 ---
 

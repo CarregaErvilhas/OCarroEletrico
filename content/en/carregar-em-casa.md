@@ -2,8 +2,8 @@
 title: "Charging at home: is a socket enough? Can your building say no?"
 description: "Domestic socket or wallbox, who installs it, what paperwork to ask for, and the five cases in which your building can object. With the law in plain sight."
 source: "carregar-em-casa"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "b878e567d48482955a797fe96f1ad16f631718e4fc9b63465e2bfd140e4f07aa"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "44357bb889e0c4f164a0ec301a75bda43ccdc462ff5655bc59e190ff30428e12"
 updated: "2026-11-07"
 ---
 

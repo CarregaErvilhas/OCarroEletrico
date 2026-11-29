@@ -2,8 +2,8 @@
 title: "A contract just for the car: when a sub-CPE pays off"
 description: "A sub-CPE gives a charger its own meter, code and contract, with no second connection. It's optional. Who asks, how, what it costs, what changes in a building."
 source: "sub-cpe"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "184a1f4994c6fd4a93d4414ede84b53d0415576c073735c46b148c0e16b95ae3"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "10700426db7da76c1934d7aad2dd6366f6bca9873c8bf41643079d96922c1658"
 updated: "2026-11-08"
 ---
 

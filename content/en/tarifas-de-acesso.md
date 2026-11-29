@@ -2,8 +2,8 @@
 title: "Access tariffs: an unused charger still pays for the grid"
 description: "On MOBI.E, the TAR ME charges per kWh only. Off it, and for everyone from 2028, power enters the bill. What changes for operators and how to cut the cost."
 source: "tarifas-de-acesso"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "1ac5aec1a0ebd9b0b891e75398b66be8912bb3ad5e5285d617804a379f7bac5f"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "5481f2e4abf5cfee0cae95e055a94921f3dea6156ddad65e3d619fc418c36d39"
 updated: "2026-11-08"
 ---
 

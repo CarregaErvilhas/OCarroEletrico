@@ -2,8 +2,8 @@
 title: "Autonomia: porque o teu carro faz menos do que o anunciado"
 description: "As contas da autonomia, porque o valor WLTP fica acima do real, o que encurta os quilómetros e como poupar energia ao volante."
 source: "autonomia"
-sourceCommit: "7e5bac3b6622e0bb1f1aa676e581bfd4658adc16"
-sourceSha: "684ca709509ec94120d096af1e8d96ab7d2b4a4d2fa2eae33b0e2bcf68ab33c0"
+sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
+sourceSha: "e4377a4ac4aa3cb36215876556e635ffc4b2b25ef03d8b5b145768ae767d4b5f"
 updated: "2026-11-08"
 ---
 
