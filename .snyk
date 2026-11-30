@@ -1,0 +1,10 @@
+# Snyk (https://snyk.io): paths Snyk Code skips.
+# brand/ and voltaria/ are submodules, scanned in their own repositories.
+# scripts/ are build and check tools run by hand or in CI on this repo's own
+# files; their input is the command line.
+version: v1.25.0
+exclude:
+  global:
+    - brand/**
+    - voltaria/**
+    - scripts/**
