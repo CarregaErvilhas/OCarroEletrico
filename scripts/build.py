@@ -33,7 +33,7 @@ KEY_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 OG_LOCALE = {"pt": "pt_PT", "en": "en_GB"}
 HTML_LANG = {"pt": "pt-PT", "en": "en"}
 # Pages that exist in both languages under the same slug without being a Voltaria skill.
-EXTRA_PAGES = ("novidades", "privacidade", "grupo")
+EXTRA_PAGES = ("novidades", "privacidade", "grupo", "sobre")
 PRIVACY_DATE = "2026-11-08"
 GRUPO_DATE = "2026-11-26"
 INLINE_RE = re.compile(r"<(script|style)>(.*?)</\1>", re.S)
@@ -333,7 +333,8 @@ class Site:
     <h2>{S("sobre.title")}</h2>
     <p class="lead">{S("sobre.text")}</p>
     <div class="ctas">
-      <a class="btn btn-main" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
+      <a class="btn btn-main" href="{lang_prefix(lang)}/sobre/">{S("sobre.more")} →</a>
+      <a class="btn" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
       <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
     </div>
   </div>
@@ -456,6 +457,48 @@ class Site:
                            slug="privacidade", jsonld=jsonld)
         self.write(f"{lang_prefix(lang).lstrip('/')}/privacidade/index.html".lstrip("/"), page)
         self.sitemap["privacidade"] = PRIVACY_DATE
+
+    def about_page(self, lang):
+        """/sobre/: who we are, what we want, how each site helps. Written by hand in
+        content/<lang>/paginas/sobre.md, not from a skill, so check.py's honesty rules don't cover it."""
+        S = lambda k: self.s(lang, k)  # noqa: E731
+        path = oce.CONTENT / lang / "paginas" / "sobre.md"
+        fields, body = oce.frontmatter(path.read_text(encoding="utf-8"))
+        for key in ("title", "description", "updated"):
+            if not fields.get(key):
+                raise SystemExit(f"{path.relative_to(oce.ROOT)}: frontmatter has no {key!r}")
+        existing = set(self.pages[lang]) | set(EXTRA_PAGES)
+        r = oce.Renderer(lang, set(oce.published()) | set(EXTRA_PAGES), existing=existing)
+        try:
+            prose = r.render(body, toc=False)
+        except oce.PageError as e:
+            raise SystemExit(f"{path.relative_to(oce.ROOT)}: {e}")
+        self.anchors[(lang, "sobre")] = (set(r.ids), list(r.links))
+        main = f"""<div class="wrap legal">
+  <header class="art-head">
+    <span class="eyebrow">{S("nav.sobre")}</span>
+    <h1>{esc(fields["title"])}</h1>
+    <p class="meta">{esc(self.s(lang, "art.updated", date=oce.fmt_date(fields["updated"], lang)))}</p>
+  </header>
+  <div class="prose">
+{prose}
+  </div>
+  <div class="ctas">
+    <a class="btn btn-main" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
+    <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
+  </div>
+  <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
+</div>"""
+        jsonld = {"@context": "https://schema.org", "@type": "AboutPage", "name": fields["title"],
+                  "description": fields["description"], "url": url_for(lang, "sobre"),
+                  "inLanguage": HTML_LANG[lang], "dateModified": fields["updated"],
+                  "about": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL,
+                            "email": "info@ocarroeletrico.com", "nonprofitStatus": "Nonprofit"}}
+        page = self.render(lang, main, title=f'{fields["title"]} | O Carro Elétrico', desc=fields["description"],
+                           slug="sobre", jsonld=jsonld)
+        self.write(f"{lang_prefix(lang).lstrip('/')}/sobre/index.html".lstrip("/"), page)
+        self.sitemap["sobre"] = max(fields["updated"], self.sitemap.get("sobre", ""))
+        self.__dict__.setdefault("about_meta", {})[lang] = (fields["title"], fields["description"])
 
     def group_mini(self, lang):
         """The home page's small version of /grupo/: the other sites, a mascot and one line each. Prices live
@@ -583,7 +626,7 @@ class Site:
                 full += [f"## {m['title']} ({lang})", "", f"URL: {url_for(lang, slug)}", "", body.strip(), ""]
             lines.append("")
         self.write("llms-full.txt", "\n".join(full) + "\n")
-        # The pages outside content/ (news, privacy, the group), when they were built: the same
+        # The pages outside the skill pages (news, privacy, the group, about), when they were built: the same
         # ones the sitemap lists.
         extra = {"novidades": ("news.title", "news.lead"), "privacidade": ("privacy.title", "privacy.meta"),
                  "grupo": ("meta.grupo.title", "meta.grupo.desc")}
@@ -591,9 +634,12 @@ class Site:
         for lang in oce.LANGS:
             for slug in EXTRA_PAGES:
                 if slug in self.sitemap:
-                    t, d = extra[slug]
-                    title = self.s(lang, t).removesuffix(" | O Carro Elétrico")
-                    lines.append(f"- [{title}]({url_for(lang, slug)}) ({lang}): {self.s(lang, d)}")
+                    if slug == "sobre":
+                        title, desc = self.about_meta[lang]
+                    else:
+                        t, d = extra[slug]
+                        title, desc = self.s(lang, t).removesuffix(" | O Carro Elétrico"), self.s(lang, d)
+                    lines.append(f"- [{title}]({url_for(lang, slug)}) ({lang}): {desc}")
         self.write("llms.txt", "\n".join(lines) + "\n")
 
     def check_anchors(self):
@@ -626,6 +672,7 @@ class Site:
             self.news_page(lang)
             self.privacy_page(lang)
             self.group_page(lang)
+            self.about_page(lang)
             self.home(lang)
         self.not_found()
         self.extras()
