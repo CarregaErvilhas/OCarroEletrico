@@ -554,6 +554,7 @@ class Site:
       <span class="eyebrow">{S("grupo.eyebrow")}</span>
       <h1>{S("grupo.title")}</h1>
       <p class="lead">{S("grupo.lead")}</p>
+      <p class="about-link">{S("grupo.about")}</p>
     </div>
     <div class="stage">
       <div class="blob"></div>

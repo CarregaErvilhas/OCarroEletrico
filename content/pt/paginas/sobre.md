@@ -1,7 +1,7 @@
 ---
 title: "Quem somos: uma comunidade, um grupo de sites, as fontes à vista"
 description: "O Carro Elétrico é uma comunidade sem fins lucrativos que ajuda quem conduz um elétrico em Portugal: onde carregar, quanto custa, o que a lei permite e que apoios há."
-updated: "2026-11-30"
+updated: "2026-12-01"
 ---
 
 O Carro Elétrico é uma comunidade sem fins lucrativos que ajuda quem conduz um carro elétrico em Portugal a decidir com informação certa: onde carregar, quanto custa, o que a lei permite e que apoios há. Fazemo-lo com um grupo de sites gratuitos, cada um com o seu ofício, todos debaixo de ocarroeletrico.com. Cada facto vem com a fonte, e o código está à vista.
@@ -45,9 +45,30 @@ Os sites todos, cada um com a sua mascote, estão na página do [grupo](/grupo/)
 - **As fontes primeiro.** Cada regra vem com o artigo da lei ou a entidade que a diz. A posição de uma entidade é dela, nunca lei. O que vem da imprensa nunca é regra.
 - **Um facto, um dono.** A lei e as regras vivem no Voltaria, os dados dos postos no Postos PT, as contas da energia no Comparador CEME. Os outros sites leem daí, para não dizerem coisas diferentes.
 - **Aberto.** O código está no GitHub. O texto deste site e do Voltaria tem licença CC-BY-4.0: podes reutilizá-lo, desde que digas de onde vem.
-- **Sem vender nada.** Não vendemos nada nem recomendamos por comissão. Este site não usa cookies nem conta visitas, e o ohmigo não guarda nada ligado a ti.
+- **Sem vender nada.** Nenhum site do grupo tem anúncios nem ganha comissões com o que recomenda. Este site não usa cookies nem conta visitas. O olh'o'posto só guarda uma sessão quando entras com a conta do OpenStreetMap, e o ohmigo não guarda nada ligado a ti.
 - **Onde estás.** Os sites funcionam no telemóvel e instalam-se como app. O ohmigo e o Voltaria chegam a ti também dentro do ChatGPT e do Claude.
 - **Dados que voltam à comunidade.** Os erros que encontramos no NAP ficam públicos no Postos PT, e as fotos do olh'o'posto têm licença livre (CC BY-SA 4.0), para qualquer mapa ou app as usar.
+
+## Como contribuir {#como-contribuir}
+
+Os sites são feitos por quem conduz, e cada um aceita ajuda à sua maneira.
+
+- **Fotos dos postos.** No [olh'o'posto](https://olhaoposto.ocarroeletrico.com/) entras com a conta do OpenStreetMap e envias fotos dos postos e das tomadas por onde passas. Também podes comentar um posto e assinalar uma foto que está no sítio errado.
+- **Erros nos dados dos postos.** Viste uma potência, um preço ou um posto no sítio errado? Diz-nos. Se o posto está mal no [OpenStreetMap](https://www.openstreetmap.org/), podes corrigi-lo lá, e a correção chega aos nossos sites.
+- **Erros numa regra.** A lei e as regras corrigem-se no [Voltaria](https://github.com/CarregaErvilhas/voltaria). Se não usas o GitHub, escreve-nos com a fonte, e nós tratamos do resto.
+- **Código.** Está tudo no [GitHub](https://github.com/CarregaErvilhas). Cada repositório diz no seu guia como contribuir: uns pedem a assinatura de cada commit, outros um acordo de contribuidor.
+
+## Obrigado {#obrigado}
+
+Nada disto existia sem quem publica dados abertos e sem quem os junta por gosto:
+
+- o **Ponto de Acesso Nacional** e a **MOBI.E**, pelos dados dos postos, do estado ao vivo e das tarifas dos operadores;
+- a **ERSE**, a **DGEG**, o **OMIE** e a **E-REDES**, pelos tarifários, as tarifas de acesso, o preço do mercado e os perfis de perdas;
+- o [dados.tiagofelicia.pt](https://dados.tiagofelicia.pt/), pelas séries do OMIE prontas a usar;
+- os contribuidores do **OpenStreetMap**, pelas potências, os nomes, os horários e o mapa;
+- o **Alexandre Moleiro**, pelos preços fora da rede MOBI.E no blog [Preços (finais) kWh Portugal](https://custofinal.blogspot.com/) e pela lista de modelos de carregadores;
+- a **UVE**, que nos deixou usar as suas perguntas frequentes como fonte;
+- o projeto **Panoramax** e o **Wikimedia Commons**, onde vivem as fotos.
 
 ## Fala connosco {#fala-connosco}
 
