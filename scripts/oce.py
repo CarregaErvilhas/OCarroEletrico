@@ -7,7 +7,6 @@ never copies.
 import datetime as dt
 import hashlib
 import html
-import importlib.util
 import json
 import re
 import subprocess
@@ -84,29 +83,52 @@ class PageError(Exception):
 
 # ---------------------------------------------------------------- Voltaria
 
-def _load_check_skills():
-    """voltaria/scripts/check-skills.py, for its glossary and frontmatter parsers: one parser for
-    the skills and for these pages."""
-    path = VOLTARIA / "scripts" / "check-skills.py"
-    spec = importlib.util.spec_from_file_location("check_skills", path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
-check_skills = _load_check_skills()
-
-
 def frontmatter(text):
-    fields, errors = check_skills.frontmatter(text)
+    """Parse YAML-subset frontmatter without executing code from voltaria/."""
+    if not text.startswith("---\n"):
+        raise PageError("frontmatter must start on line 1 with '---'")
+    end = text.find("\n---\n", 4)
+    if end < 0:
+        raise PageError("frontmatter has no closing '---'")
+    fields, errors = {}, []
+    for n, line in enumerate(text[4:end].split("\n"), start=2):
+        if not line.strip():
+            continue
+        key, sep, value = line.partition(":")
+        if not sep:
+            errors.append(f"line {n}: not a 'key: value' line")
+            continue
+        value = value.strip()
+        if value.startswith('"'):
+            if not value.endswith('"') or len(value) < 2:
+                errors.append(f"line {n}: unterminated quoted value")
+                continue
+            inner = value[1:-1]
+            if re.search(r'(?<!\\)"', inner):
+                errors.append(f'line {n}: unescaped " inside a quoted value')
+            value = inner.replace('\\"', '"')
+        elif ": " in value or value.startswith(("[", "{", "&", "*", "!", "|", ">")):
+            errors.append(f"line {n}: '{key}' must be quoted (YAML would misread it)")
+        fields[key.strip()] = value
     if errors:
         raise PageError("; ".join(errors))
-    body = text[text.find("\n---\n", 4) + 5:]
-    return fields, body
+    return fields, text[end + 5:]
 
 
 def glossary_terms():
-    return check_skills.glossary_terms(str(VOLTARIA / "glossario.md"))
+    terms = []
+    with open(VOLTARIA / "glossario.md", encoding="utf-8") as fh:
+        for line in fh:
+            if not line.startswith("|") or line.startswith("|---") or line.startswith("| Termo"):
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) < 2:
+                continue
+            for t in cells[1].split(";"):
+                t = t.strip()
+                if t and t not in ("-", "—"):
+                    terms.append((cells[0], t, re.compile(r"(?<![\w-])" + re.escape(t) + r"(?![\w-])", re.I)))
+    return terms
 
 
 def skill_names():
@@ -292,7 +314,7 @@ class Renderer:
             text = URL_RE.sub(lambda m: keep(f'<a href="{html.escape(m.group(0))}" rel="noopener">'
                                              f'{html.escape(m.group(0))}</a>'), text)
         text = self._bold(html.escape(text, quote=False))
-        # A number never wraps away from its unit ("16 A", "30 dias", "art. 23.º").
+        # A number never wraps away from its unit ("16 A", "30 dias").
         text = UNIT_NBSP_RE.sub("\\1\u00a0\\2", text)
         return re.sub("\x00(\\d+)\x00", lambda m: tokens[int(m.group(1))], text)
 

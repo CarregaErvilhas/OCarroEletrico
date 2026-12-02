@@ -7,7 +7,7 @@ range=${1:-origin/main..HEAD}
 bad=0
 for c in $(git rev-list --no-merges "$range"); do
   author=$(git log -1 --format='%an <%ae>' "$c")
-  if ! git log -1 --format='%(trailers:key=Signed-off-by,valueonly)' "$c" | grep -qxF "$author"; then
+  if ! git log -1 --format='%(trailers:key=Signed-off-by,valueonly)' "$c" | grep -qxiF -- "$author"; then
     echo "missing or mismatched Signed-off-by: $(git log -1 --format='%h %s' "$c") (author: $author)"
     bad=1
   fi

@@ -10,7 +10,7 @@
 - /grupo/ takes its order and text from brand/group.json; its own title, lead and bubble stay in
   strings.json.
 - Also: the home page per language, 404.html, sitemap.xml, robots.txt, llms.txt, site/static/, and
-  the mascots, fonts and install.js from brand/.
+  the mascots and fonts from brand/.
 
 Usage: scripts/build.py [--out DIR] [--today YYYY-MM-DD]   (stdlib only; run from anywhere)
 """
@@ -41,6 +41,11 @@ INLINE_RE = re.compile(r"<(script|style)>(.*?)</\1>", re.S)
 
 def esc(s):
     return html.escape(s, quote=True)
+
+
+def _page_title(title):
+    full = f"{title} | O Carro Elétrico"
+    return full if len(full) <= 60 else title
 
 
 def lang_prefix(lang):
@@ -84,16 +89,19 @@ class Site:
         return text
 
     # ------------------------------------------------------------ the frame
+    def has_page(self, lang, slug):
+        return slug is None or slug in self.pages[lang] or slug in EXTRA_PAGES
+
     def render(self, lang, main, *, title, desc, slug=None, jsonld, og_type="website", robots=""):
         canonical = url_for(lang, slug) if slug != "404" else oce.SITE_URL + "/404.html"
-        has = lambda l, x: x is None or x in self.pages[l] or x in EXTRA_PAGES  # noqa: E731
-        both = slug == "404" or all(has(l, slug) for l in oce.LANGS)
+        canonical_tag = "" if slug == "404" else f'<link rel="canonical" href="{canonical}">'
+        both = slug == "404" or all(self.has_page(l, slug) for l in oce.LANGS)
         if slug == "404":
             alternates = ""
         else:
             alternates = "\n".join(
                 f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_for(l, slug)}">'
-                for l in oce.LANGS if has(l, slug))
+                for l in oce.LANGS if self.has_page(l, slug))
             if both:
                 alternates += f'\n<link rel="alternate" hreflang="x-default" href="{url_for("pt", slug)}">'
         other_slug = None if slug in (None, "404") else slug
@@ -103,14 +111,15 @@ class Site:
             "page.desc": esc(desc),
             "page.robots": robots,
             "page.canonical": canonical,
+            "page.canonical_tag": canonical_tag,
             "page.alternates": alternates,
             "page.image": self.og_image,
             "page.og.type": og_type,
             "page.og.locale": OG_LOCALE[lang],
             "page.jsonld": json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c"),
             "page.home": f"{lang_prefix(lang)}/",
-            "page.href.pt": "/" + (f"{other_slug}/" if other_slug and has("pt", other_slug) else ""),
-            "page.href.en": "/en/" + (f"{other_slug}/" if other_slug and has("en", other_slug) else ""),
+            "page.href.pt": "/" + (f"{other_slug}/" if other_slug and self.has_page("pt", other_slug) else ""),
+            "page.href.en": "/en/" + (f"{other_slug}/" if other_slug and self.has_page("en", other_slug) else ""),
             "page.feed": f'<link rel="alternate" type="application/atom+xml" href="{lang_prefix(lang)}/novidades/feed.xml" title="{esc(self.s(lang, "news.title"))}">',
             "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
@@ -268,23 +277,42 @@ class Site:
   </div></div>
 </section>
 </article>"""
+        page_url = url_for(lang, slug)
         jsonld = {
             "@context": "https://schema.org",
-            "@type": "Article",
-            "headline": fields["title"],
-            "description": fields["description"],
-            "inLanguage": HTML_LANG[lang],
-            "dateModified": updated,
-            "url": url_for(lang, slug),
-            "isBasedOn": f"{oce.VOLTARIA_URL}/blob/main/skills/{slug}/SKILL.md",
-            "license": "https://creativecommons.org/licenses/by/4.0/",
-            "author": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
-            "publisher": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
-            "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": self.s(lang, "art.home"), "item": url_for(lang)},
-                {"@type": "ListItem", "position": 2, "name": fields["title"], "item": url_for(lang, slug)}]},
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "@id": page_url,
+                    "url": page_url,
+                    "name": fields["title"],
+                    "inLanguage": HTML_LANG[lang],
+                    "breadcrumb": {"@id": f"{page_url}#breadcrumb"},
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "@id": f"{page_url}#breadcrumb",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": self.s(lang, "art.home"), "item": url_for(lang)},
+                        {"@type": "ListItem", "position": 2, "name": fields["title"], "item": page_url},
+                    ],
+                },
+                {
+                    "@type": "Article",
+                    "headline": fields["title"],
+                    "description": fields["description"],
+                    "inLanguage": HTML_LANG[lang],
+                    "dateModified": updated,
+                    "url": page_url,
+                    "mainEntityOfPage": {"@id": page_url},
+                    "isBasedOn": f"{oce.VOLTARIA_URL}/blob/main/skills/{slug}/SKILL.md",
+                    "license": "https://creativecommons.org/licenses/by/4.0/",
+                    "author": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
+                    "publisher": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
+                },
+            ],
         }
-        page = self.render(lang, main, title=f'{fields["title"]} | O Carro Elétrico', desc=fields["description"],
+        page = self.render(lang, main, title=_page_title(fields["title"]), desc=fields["description"],
                            slug=slug, jsonld=jsonld, og_type="article")
         self.write(f"{lang_prefix(lang).lstrip('/')}/{slug}/index.html".lstrip("/"), page)
         self.sitemap[slug] = max(updated, self.sitemap.get(slug, ""))
@@ -494,7 +522,7 @@ class Site:
                   "inLanguage": HTML_LANG[lang], "dateModified": fields["updated"],
                   "about": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL,
                             "email": "info@ocarroeletrico.com", "nonprofitStatus": "Nonprofit"}}
-        page = self.render(lang, main, title=f'{fields["title"]} | O Carro Elétrico', desc=fields["description"],
+        page = self.render(lang, main, title=_page_title(fields["title"]), desc=fields["description"],
                            slug="sobre", jsonld=jsonld)
         self.write(f"{lang_prefix(lang).lstrip('/')}/sobre/index.html".lstrip("/"), page)
         self.sitemap["sobre"] = max(fields["updated"], self.sitemap.get("sobre", ""))
@@ -509,11 +537,12 @@ class Site:
             if g.get("here"):
                 continue
             k = f"grupo.{g['id']}"
-            href = g["site"] or f"{lang_prefix(lang)}/grupo/"
+            gid = esc(g["id"])
+            href = esc(g["site"] or f"{lang_prefix(lang)}/grupo/")
             tab = ' target="_blank" rel="noopener"' if g["site"] else ""
-            cards += (f'<li class="mini m-{g["id"]}"><a href="{href}"{tab}>'
-                      f'<span class="mini-pic"><img src="/grupo/{g["id"]}.svg" alt="" width="64" height="64" loading="lazy"></span>'
-                      f'<b>{S(k + ".name")}</b><span>{S(k + ".short")}</span></a></li>')
+            cards += (f'<li class="mini m-{gid}"><a href="{href}"{tab}>'
+                      f'<span class="mini-pic"><img src="/grupo/{gid}.svg" alt="" width="64" height="64" loading="lazy"></span>'
+                      f'<b>{esc(S(k + ".name"))}</b><span>{esc(S(k + ".short"))}</span></a></li>')
         return f"""<section id="grupo">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.grupo")}</span><h2>{S("grupo.mini.title")}</h2><p class="lead">{S("grupo.mini.lead")}</p></div>
@@ -529,23 +558,24 @@ class Site:
         items = ""
         for g in oce.GRUPO:
             k = f"grupo.{g['id']}"
+            gid = esc(g["id"])
             if g.get("here"):
                 go = f'<span class="here">{S("grupo.here")}</span>'
             elif g["site"]:
-                go = f'<a class="btn btn-sm btn-main" href="{g["site"]}" target="_blank" rel="noopener">{S("grupo.open")} →</a>'
+                go = f'<a class="btn btn-sm btn-main" href="{esc(g["site"])}" target="_blank" rel="noopener">{S("grupo.open")} →</a>'
             else:
                 go = ""
             code = S("grupo.private") if g.get("private") else S("grupo.code")
             lock = '<svg aria-hidden="true"><use href="#i-lock"/></svg>' if g.get("private") else '<svg aria-hidden="true"><use href="#i-code"/></svg>'
-            note = f'<p class="mate-note">{S(k + ".note")}</p>' if g.get("private") else ""
+            note = f'<p class="mate-note">{esc(S(k + ".note"))}</p>' if g.get("private") else ""
             items += f"""
-    <li class="mate m-{g['id']}">
-      <div class="mate-pic"><img src="/grupo/{g['id']}.svg" alt="{esc(S(k + ".mascot"))}" width="{g["width"]}" height="{g["height"]}" loading="lazy"></div>
+    <li class="mate m-{gid}">
+      <div class="mate-pic"><img src="/grupo/{gid}.svg" alt="{esc(S(k + ".mascot"))}" width="{g["width"]}" height="{g["height"]}" loading="lazy"></div>
       <div class="mate-bubble">
-        <p class="mate-host">{S(k + ".host")}</p>
-        <h2>{S(k + ".name")}</h2>
-        <p>{S(k + ".desc")}</p>{note}
-        <p class="mate-links">{go}<a class="btn btn-sm btn-line" href="{g["repo"]}" target="_blank" rel="noopener">{lock}{code}</a></p>
+        <p class="mate-host">{esc(S(k + ".host"))}</p>
+        <h2>{esc(S(k + ".name"))}</h2>
+        <p>{esc(S(k + ".desc"))}</p>{note}
+        <p class="mate-links">{go}<a class="btn btn-sm btn-line" href="{esc(g["repo"])}" target="_blank" rel="noopener">{lock}{code}</a></p>
       </div>
     </li>"""
         main = f"""<section class="hero">
@@ -579,8 +609,9 @@ class Site:
 
     def not_found(self):
         parts = []
-        for lang in oce.LANGS:
-            parts.append(f'<div lang="{HTML_LANG[lang]}" class="head"><h2>{self.s(lang, "404.title")}</h2>'
+        for i, lang in enumerate(oce.LANGS):
+            tag = "h1" if i == 0 else "h2"
+            parts.append(f'<div lang="{HTML_LANG[lang]}" class="head"><{tag}>{self.s(lang, "404.title")}</{tag}>'
                          f'<p class="lead">{self.s(lang, "404.text")}</p>'
                          f'<div class="ctas"><a class="btn btn-main" href="{lang_prefix(lang)}/">{self.s(lang, "404.home")}</a></div></div>')
         main = (f'<section><div class="wrap hero-grid"><div class="hero-text">{"".join(parts)}</div>'
@@ -594,11 +625,11 @@ class Site:
         urls = [(None, self.vdate)] + sorted(self.sitemap.items())
         rows = []
         for slug, mod in urls:
-            for lang in oce.LANGS:
-                if slug and slug not in self.pages[lang] and slug not in EXTRA_PAGES:
-                    continue
-                alts = "".join(f'<xhtml:link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_for(l, slug)}"/>'
-                               for l in oce.LANGS if slug is None or slug in self.pages[l])
+            langs = [l for l in oce.LANGS if self.has_page(l, slug)]
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_for(l, slug)}"/>' for l in langs)
+            if len(langs) == len(oce.LANGS):
+                alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url_for("pt", slug)}"/>'
+            for lang in langs:
                 rows.append(f"<url><loc>{url_for(lang, slug)}</loc><lastmod>{mod}</lastmod>{alts}</url>")
         self.write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -666,7 +697,6 @@ class Site:
         # The group's shared files, at the paths this site serves them from.
         shutil.copytree(oce.BRAND / "grupo", self.out / "grupo")
         shutil.copytree(oce.BRAND / "fonts", self.out / "fonts")
-        shutil.copy(oce.BRAND / "install.js", self.out)
         for lang in oce.LANGS:
             for slug in self.pages[lang]:
                 self.article(lang, slug)

@@ -56,7 +56,7 @@ Markdown, só isto (o build falha com outra coisa):
 
 - `##` e `###` (o título da página vem do frontmatter, nunca `#`), com `{#id}` opcional no fim;
 - parágrafos; listas `- ` e `1. ` com um nível só; tabelas com `|`;
-- `**negrito**`, `` `código` `` (só para nomes técnicos, como `Tipo 2`, se fizer sentido), `[texto](ligação)`;
+- `**negrito**`, `` `código` `` (só para nomes técnicos, como `Tipo 2`, se fizer sentido), `` `[texto](ligação)` ``;
 - caixas: `:::essencial` … `:::` (uma, no topo, 3 pontos) e `:::aviso` … `:::` (no máximo duas);
 - `{{factos …}}` numa linha sozinha.
 

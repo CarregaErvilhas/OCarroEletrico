@@ -16,6 +16,11 @@ on:
         description: IndexNow key, published at https://<host>/<key>.txt.
         required: true
         type: string
+      sitemap-artifact:
+        description: Optional same-run artifact name containing sitemap.xml.
+        required: false
+        type: string
+        default: ""
 permissions: {}
 jobs:
   submit:
@@ -25,19 +30,44 @@ jobs:
       HOST: ${{ inputs.host }}
       KEY: ${{ inputs.key }}
     steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: inputs.sitemap-artifact != ''
+        with:
+          name: ${{ inputs.sitemap-artifact }}
+          path: sitemap-artifact
       - name: Submit the sitemap's URLs
         run: |
-          curl -fsS --retry 5 --retry-all-errors --retry-delay 20 "https://$HOST/$KEY.txt" | grep -qx "$KEY"
-          curl -fsS --retry 3 "https://$HOST/sitemap.xml" -o sitemap.xml
+          set -euo pipefail
+          if ! printf '%s\n' "$HOST" | grep -Eq '^[A-Za-z0-9]([A-Za-z0-9.-]*[A-Za-z0-9])?$' || printf '%s\n' "$HOST" | grep -q '\.\.'; then
+            echo "::error::invalid IndexNow host"
+            exit 1
+          fi
+          if ! printf '%s\n' "$KEY" | grep -Eq '^[A-Za-z0-9_-]{8,128}$'; then
+            echo "::error::invalid IndexNow key"
+            exit 1
+          fi
+          curl -fsS --retry 5 --retry-all-errors --retry-delay 20 "https://$HOST/$KEY.txt" | grep -qxF -- "$KEY"
+          if [ -s sitemap-artifact/sitemap.xml ]; then
+            cp sitemap-artifact/sitemap.xml sitemap.xml
+          else
+            curl -fsS --retry 3 "https://$HOST/sitemap.xml" -o sitemap.xml
+          fi
           python3 - <<'PY'
-          import json, os, urllib.request, xml.etree.ElementTree as ET
+          import json, os, re, urllib.request, xml.etree.ElementTree as ET
           host, key = os.environ["HOST"], os.environ["KEY"]
+          raw = open("sitemap.xml", encoding="utf-8").read()
+          if re.search(r"<!(?:DOCTYPE|ENTITY)\b", raw, re.I):
+              raise ValueError("sitemap.xml must not contain DOCTYPE or ENTITY declarations")
           ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-          urls = [e.text.strip() for e in ET.parse("sitemap.xml").findall("s:url/s:loc", ns)]
-          body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt",
-                             "urlList": urls}).encode()
-          req = urllib.request.Request("https://api.indexnow.org/indexnow", body,
-                                       {"content-type": "application/json; charset=utf-8"})
-          with urllib.request.urlopen(req, timeout=30) as r:
-              print(f"IndexNow: HTTP {r.status}, {len(urls)} URLs")
+          prefix = f"https://{host}/"
+          urls = [e.text.strip() for e in ET.fromstring(raw).findall("s:url/s:loc", ns)
+                  if e.text and e.text.strip().startswith(prefix)]
+          for i in range(0, len(urls), 10000):
+              chunk = urls[i:i + 10000]
+              body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt",
+                                 "urlList": chunk}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", body,
+                                           {"content-type": "application/json; charset=utf-8"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"IndexNow: HTTP {r.status}, {len(chunk)} URLs")
           PY

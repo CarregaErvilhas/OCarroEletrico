@@ -175,6 +175,7 @@ def check_page(lang, slug, fields, body, skill, ftext, errors, warnings):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--partial", action="store_true", help="missing pages are warnings")
+    ap.add_argument("--no-build", action="store_true", help="skip the test build")
     a = ap.parse_args()
     errors, warnings = [], []
 
@@ -226,12 +227,13 @@ def main():
             errors += [e.replace(f"content/{lang}/{slug}.md", where) for e in errs
                        if "Voltaria" not in e and "frontmatter has no" not in e and "source is" not in e]
 
-    import build  # noqa: E402
-    with tempfile.TemporaryDirectory() as tmp:
-        try:
-            build.Site(Path(tmp) / "_site", build.dt.date.today().isoformat()).build()
-        except SystemExit as e:
-            errors.append(f"build: {e}")
+    if not a.no_build:
+        import build  # noqa: E402
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                build.Site(Path(tmp) / "_site", build.dt.date.today().isoformat()).build()
+            except SystemExit as e:
+                errors.append(f"build: {e}")
 
     for w in warnings:
         print(f"warning: {w}")

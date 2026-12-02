@@ -14,9 +14,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: true
-      - run: scripts/check.py
+      - run: scripts/check.py --no-build
       - run: scripts/build.py --out _site
       # The shared files in the built site are the ones in the pinned brand/ submodule.
-      - run: python3 brand/check.py --against _site grupo install fonts
+      - run: python3 brand/check.py --against _site grupo fonts
       # Broken internal links and anchors fail the PR; external links are checked weekly in links.yml.
       - run: scripts/check_links.py --site _site --no-external

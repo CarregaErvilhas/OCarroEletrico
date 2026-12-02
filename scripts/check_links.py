@@ -27,7 +27,9 @@ def target(root, base, href):
 def external(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (link-check)"})
     try:
-        with urllib.request.urlopen(req, timeout=20) as r: return url, r.status
+        with urllib.request.urlopen(req, timeout=20) as r:
+            if "/dr/error" in r.geturl(): return url, "soft-404"
+            return url, r.status
     except urllib.error.HTTPError as e: return url, e.code
     except Exception as e: return url, str(e)[:60]
 

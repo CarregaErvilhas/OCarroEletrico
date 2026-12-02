@@ -1,6 +1,6 @@
 ---
 title: "About us: a community, a group of sites, sources in plain sight"
-description: "O Carro Elétrico is a non-profit community that helps people who drive an EV in Portugal: where to charge, what it costs, what the law allows and what grants there are."
+description: "O Carro Elétrico is a non-profit community for EV drivers in Portugal: where to charge, what it costs, what the law allows and what grants are open."
 updated: "2026-12-01"
 ---
 
