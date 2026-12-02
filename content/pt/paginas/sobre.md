@@ -1,6 +1,6 @@
 ---
 title: "Quem somos: uma comunidade, um grupo de sites, as fontes à vista"
-description: "O Carro Elétrico é uma comunidade sem fins lucrativos que ajuda quem conduz um elétrico em Portugal: onde carregar, quanto custa, o que a lei permite e que apoios há."
+description: "O Carro Elétrico é uma comunidade sem fins lucrativos para quem conduz um elétrico em Portugal: onde carregar, quanto custa, o que a lei diz e que apoios há."
 updated: "2026-12-01"
 ---
 

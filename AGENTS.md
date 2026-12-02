@@ -8,7 +8,7 @@ ocarroeletrico.com: the site for people built from Voltaria's skills (`voltaria/
 - `scripts/build.py`: renders `content/` with `site/base.html` and `site/strings.json` into `_site/`. Amounts and dates of incentives come from `voltaria/knowledge/incentives.json` through `{{factos ...}}` markers, as of the build date. Each page's "Fontes" comes from the skill.
 - `scripts/check.py`: what keeps the agent honest. Every diploma, article, number with a unit and (pt) date in a page must be in the skill; no money in the prose; glossary; no assistant voice; pages current with their SKILL.md (`sourceSha`). Tone problems are warnings.
 - `scripts/oce.py`: shared code. `SKIP` (skills without a page: `regime-2010`), `GROUPS` (home page), `PAGE_TOOLS` (which tools each page points to), `GRUPO` (the group's sites on `/grupo/`, read from `brand/group.json`).
-- `brand/`: the group's kit (a git submodule of `CarregaErvilhas/Brand`, pinned to a release tag; Dependabot bumps it weekly). `/grupo/` takes its order and text from `group.json`; the build copies `grupo/`, `fonts/` and `install.js` into `_site/` (no page here loads `install.js`), and `checks.yml` runs `brand/check.py` on the result. This site keeps its own title, lead, bubble, markup and CSS, including each site's colour in `site/base.html` (`.m-<id>`): a new site in the kit needs a colour there.
+- `brand/`: the group's kit (a git submodule of `CarregaErvilhas/Brand`, pinned to a release tag; Dependabot bumps it weekly). `/grupo/` takes its order and text from `group.json`; the build copies `grupo/` and `fonts/` into `_site/`, and `checks.yml` runs `brand/check.py` on the result. This site keeps its own title, lead, bubble, markup and CSS, including each site's colour in `site/base.html` (`.m-<id>`): a new site in the kit needs a colour there.
 - `pages.yml` builds and publishes on every push to `main` and every Monday, so open and closed incentives follow the calendar without a new commit.
 - `indexnow.yml`, `dco-check.yml` and `cla.yml` are reusable workflows the group's other repos call by SHA: a change to their inputs, to a job id or to `scripts/check-dco.sh` affects the callers once they move their pin. Read `docs/shared-ci.md` first.
 
@@ -26,7 +26,7 @@ When Voltaria has significant changes, or Dependabot opens a `voltaria` bump (we
 3. For each stale or missing skill, one subagent: it reads `agent/SYSTEM.md`, `agent/TOM.md`, the SKILL.md, the glossary and the current page, and writes `content/pt/<skill>.md`, then `content/en/<skill>.md` from the pt page. A rewrite changes only what the skill changed.
 4. `scripts/rewrite.py stamp <skill>...`. Then the news: one brief per change a driver cares about (`content/{pt,en}/novidades/YYYY-MM-DD-slug.md`, rules in `agent/SYSTEM.md`, "Novidades"). It feeds `/novidades/`, its Atom feed and the home page. Then `scripts/check.py` until there are no errors.
 5. Read each changed page next to its skill: no rule lost, none invented.
-6. One PR. Merge is Fernando's.
+6. One PR. Merge is the maintainer's.
 
 Changing the voice means changing `agent/TOM.md` first, then the pages, never a page alone.
 
