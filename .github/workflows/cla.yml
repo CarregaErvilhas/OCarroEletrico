@@ -41,6 +41,7 @@ on:
         type: string
         default: cla-signatures
 permissions:
+  # contributor-assistant/github-action requires actions: write to rerun the PR check workflow after an issue_comment signature.
   actions: write
   contents: write
   pull-requests: write
@@ -50,8 +51,8 @@ jobs:
     if: >-
       github.event_name == 'pull_request_target' ||
       (github.event.issue.pull_request &&
-       (github.event.comment.body == 'recheck' ||
-        github.event.comment.body == inputs.sign-comment))
+       (startsWith(github.event.comment.body, 'recheck') ||
+        contains(github.event.comment.body, inputs.sign-comment)))
     concurrency:
       group: cla-${{ github.event.pull_request.number || github.event.issue.number }}
       cancel-in-progress: false
