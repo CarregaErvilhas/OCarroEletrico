@@ -9,8 +9,10 @@ permissions:
 jobs:
   dco:
     # Dependabot signs off as support@github.com but authors as its noreply address, so the check
-    # would always fail. Skipped only when Dependabot opened the PR and triggered this run: a
-    # spoofed commit author is not enough. A skipped job counts as passing for the ruleset.
+    # would always fail. Skipped only when Dependabot opened the PR and is the run's github.actor:
+    # manual reruns keep github.actor as dependabot[bot] on the immutable Dependabot head SHA,
+    # whereas any human push triggers a fresh run with that human as github.actor. A skipped job
+    # counts as passing for the ruleset.
     if: ${{ !(github.event.pull_request.user.login == 'dependabot[bot]' && github.actor == 'dependabot[bot]') }}
     runs-on: ubuntu-latest
     steps:
