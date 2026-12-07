@@ -254,10 +254,12 @@ class Renderer:
     Inline: **bold**, `code`, [text](link). Internal links are /<slug>/ or /<slug>/#anchor.
     """
 
-    def __init__(self, lang, slugs, facts_fn=None, autolink=False, box_titles=None, existing=None):
+    def __init__(self, lang, slugs, facts_fn=None, autolink=False, box_titles=None, existing=None,
+                 table_label="Tabela de dados"):
         self.lang = lang
         self.existing = None if existing is None else set(existing)
         self.box_titles = box_titles or {}
+        self.table_label = table_label
         self.slugs = set(slugs)
         self.facts_fn = facts_fn
         self.autolink = autolink
@@ -266,6 +268,7 @@ class Renderer:
         self._ids = set()
         self.ids = self._ids
         self._lide = False
+        self._next_is_myths = False
 
     # inline -----------------------------------------------------------
     def href(self, url):
@@ -354,7 +357,8 @@ class Renderer:
                 inner._lide = True
                 body = inner.render("\n".join(lines[i + 1:j]), toc=False)
                 self.links += inner.links
-                out.append(f'<aside class="box box-{name}"><p class="box-title">{html.escape(self.box_titles.get(name, ""))}</p>{body}</aside>')
+                icon = '<svg aria-hidden="true"><use href="#i-bolt"/></svg>' if name == "essencial" else '<svg aria-hidden="true"><use href="#i-warn"/></svg>'
+                out.append(f'<aside class="box box-{name}"><p class="box-title">{icon}<span>{html.escape(self.box_titles.get(name, ""))}</span></p>{body}</aside>')
                 i = j + 1
                 continue
             m = FACTS_RE.match(s)
@@ -404,6 +408,8 @@ class Renderer:
         inner = self.inline(text)
         if toc and level == 2:
             self.headings.append((hid, inner))
+        if level == 2:
+            self._next_is_myths = (hid == "mitos-e-enganos")
         return f'<h{level} id="{hid}">{inner}</h{level}>'
 
     def _list(self, lines, i, out):
@@ -425,8 +431,12 @@ class Renderer:
                 break
             i += 1
         tag = "ol" if ordered else "ul"
+        cls = ""
+        if not ordered and self._next_is_myths:
+            cls = ' class="myths"'
+            self._next_is_myths = False
         lis = "".join(f"<li>{self.inline(' '.join(it))}</li>" for it in items)
-        out.append(f"<{tag}>{lis}</{tag}>")
+        out.append(f"<{tag}{cls}>{lis}</{tag}>")
         return i
 
     def _table(self, rows, n):
@@ -436,9 +446,10 @@ class Renderer:
         width = len(cells[0])
         if any(len(r) != width for r in cells):
             raise PageError(f"line {n}: every table row needs {width} cells")
-        head = "".join(f"<th>{self.inline(c)}</th>" if c.strip() else "<td></td>" for c in cells[0])
+        head = "".join(f'<th scope="col">{self.inline(c)}</th>' if c.strip() else "<td></td>" for c in cells[0])
         body = "".join("<tr>" + "".join(f"<td>{self.inline(c)}</td>" for c in r) + "</tr>" for r in cells[2:])
-        return f'<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+        label = html.escape(self.table_label, quote=True)
+        return f'<div class="table" tabindex="0" role="region" aria-label="{label}"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 # ---------------------------------------------------------------- the skill's "## Fontes"

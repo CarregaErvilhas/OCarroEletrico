@@ -81,6 +81,8 @@ class Site:
         self.news = {lang: oce.news(lang) for lang in oce.LANGS}
         self.sitemap = {}
         self.anchors = {}
+        self.search_entries = {lang: [] for lang in oce.LANGS}
+        self.guide_headings = {lang: {} for lang in oce.LANGS}
 
     def s(self, lang, key, **kw):
         text = self.strings[lang][key]
@@ -124,6 +126,10 @@ class Site:
             "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
             "page.credit": self.s(lang, "foot.credit", date=oce.fmt_date(self.vdate, lang)),
+            "page.search_index": f"{lang_prefix(lang)}/search.json",
+            "page.nav.novidades": 'aria-current="page"' if slug == "novidades" else "",
+            "page.nav.grupo": 'aria-current="page"' if slug == "grupo" else "",
+            "page.nav.sobre": 'aria-current="page"' if slug == "sobre" else "",
             "page.main": main,
         }
 
@@ -189,18 +195,19 @@ class Site:
         if not rows:
             return f'<p class="facts-none">{esc(self.s(lang, "facts.none." + estado, date=D(today)))}</p>'
         if kind == "municipal":
-            head = "".join(f"<th>{esc(self.s(lang, 'facts.mun.' + k))}</th>" for k in ("municipio", "beneficio", "detalhe", "oficial"))
+            head = "".join(f'<th scope="col">{esc(self.s(lang, "facts.mun." + k))}</th>' for k in ("municipio", "beneficio", "detalhe", "oficial"))
             body = ""
             for e in sorted(rows, key=lambda e: e["municipality"]):
                 off = e.get("official") or {}
                 link = f'<a href="{esc(off["url"])}" rel="noopener">{esc(off.get("name", "") or off["url"])}</a>' if off.get("url") else ""
-                body += (f"<tr><td><strong>{esc(e['municipality'])}</strong></td>"
+                body += (f'<tr><th scope="row"><strong>{esc(e["municipality"])}</strong></th>'
                          f"<td>{esc(self.s(lang, 'facts.benefit.' + e['benefit']))}</td>"
                          f"<td>{esc(e['text'][lang])}</td><td>{link}</td></tr>")
             src = rows[0]["source"]
             checked = max(e["checkedAt"] for e in rows)
             note = self.s(lang, "facts.mun.source", name=f'<a href="{esc(src["url"])}" rel="noopener">{esc(src["name"].split(",")[0])}</a>', date=D(checked))
-            return (f'{asof}<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+            mun_label = esc(self.s(lang, "art.table.mun"))
+            return (f'{asof}<div class="table" tabindex="0" role="region" aria-label="{mun_label}"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
                     f'<p class="fact-meta">{note}</p>')
         items = [self.fact_card(lang, e) for e in rows]
         return f'{asof}<div class="facts">{"".join(items)}</div>'
@@ -230,11 +237,34 @@ class Site:
     def group_of(self, slug):
         return next(g for g, slugs in oce.GROUPS if slug in slugs)
 
+    @staticmethod
+    def _group_fontes(fontes_html):
+        """Groups ### sections in rendered Fontes HTML into native <details> blocks."""
+        parts = re.split(r"(<h3[^>]*>.*?</h3>)", fontes_html, flags=re.S)
+        if len(parts) < 3:
+            return fontes_html
+        out = [parts[0]] if parts[0].strip() else []
+        idx = 0
+        for i in range(1, len(parts), 2):
+            h3_html = parts[i]
+            body = parts[i + 1].strip() if i + 1 < len(parts) else ""
+            title_inner = re.sub(r"^<h3[^>]*>|</h3>$", "", h3_html, flags=re.S).strip()
+            count = len(re.findall(r"<li>", body))
+            open_attr = " open" if idx == 0 else ""
+            count_html = f'<span class="fontes-count">{count}</span>' if count else ""
+            out.append(
+                f'<details class="fontes-group"{open_attr}>'
+                f'<summary class="fontes-summary"><span>{title_inner}</span>{count_html}</summary>'
+                f'<div class="fontes-body">{body}</div></details>'
+            )
+            idx += 1
+        return "\n".join(out)
+
     def article(self, lang, slug):
         fields, body = oce.load_page(lang, slug)
         r = oce.Renderer(lang, oce.published(), facts_fn=lambda a: self.facts_html(lang, a),
                          box_titles={b: self.s(lang, "box." + b) for b in oce.BOXES},
-                         existing=self.pages[lang])
+                         existing=self.pages[lang], table_label=self.s(lang, "art.table.label"))
         try:
             prose = r.render(body)
         except oce.PageError as e:
@@ -242,35 +272,58 @@ class Site:
         self.anchors[(lang, slug)] = (set(r.ids), list(r.links))
         fr = oce.Renderer(lang, oce.published(), autolink=True, existing=self.pages[lang])
         fr._lide = True
-        fontes = fr.render(oce.fontes_md(slug), toc=False)
-        toc = "".join(f'<li><a href="#{hid}">{text}</a></li>' for hid, text in r.headings)
+        fontes = self._group_fontes(fr.render(oce.fontes_md(slug), toc=False))
+        toc_items = list(r.headings) + [("fontes", esc(self.s(lang, "art.fontes")))]
+        toc = "".join(f'<li><a href="#{hid}">{text}</a></li>' for hid, text in toc_items)
         group = self.group_of(slug)
+        plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for hid, text in r.headings]
+        self.guide_headings[lang][slug] = plain_headings
+        self.search_entries[lang].append({
+            "title": fields["title"],
+            "desc": fields["description"],
+            "url": f"{lang_prefix(lang)}/{slug}/",
+            "group": self.s(lang, "group." + group),
+            "headings": plain_headings,
+        })
         tools = "".join(
             f'<li><a href="{oce.TOOLS[t]}" target="_blank" rel="noopener"><b>{self.s(lang, f"tool.{t}.name")}</b><span>{self.s(lang, f"tool.{t}.desc")}</span></a></li>'
             for t in oce.PAGE_TOOLS.get(slug, ["ohmigo"]))
         updated = fields.get("updated") or self.today
+        pages_list = self.pages[lang]
+        idx = pages_list.index(slug)
+        next_html = ""
+        if idx + 1 < len(pages_list):
+            nxt = pages_list[idx + 1]
+            nm = self.meta[lang][nxt]
+            next_html = (f'<nav class="art-next" aria-label="{esc(self.s(lang, "art.next"))}">'
+                         f'<a href="{lang_prefix(lang)}/{nxt}/"><span>{esc(self.s(lang, "art.next"))}</span>'
+                         f'<b>{esc(nm["title"])} →</b></a></nav>')
+        toc_mobile = (f'<details class="toc-mobile"><summary><span>{esc(self.s(lang, "art.toc"))}</span>'
+                      f'<span class="toc-count">{len(toc_items)}</span></summary><ol>{toc}</ol></details>')
         main = f"""<article>
-<div class="wrap">
+<div class="wrap art-layout">
   <header class="art-head">
-    <a class="eyebrow" href="{lang_prefix(lang)}/#{group}">{self.s(lang, "group." + group)}</a>
+    <nav class="crumb" aria-label="{esc(self.s(lang, "nav.breadcrumb"))}"><a href="{lang_prefix(lang)}/#temas">{esc(self.s(lang, "art.home"))}</a><span aria-hidden="true">/</span><a href="{lang_prefix(lang)}/#{group}">{self.s(lang, "group." + group)}</a></nav>
     <h1>{esc(fields["title"])}</h1>
     <p class="meta">{esc(self.s(lang, "art.updated", date=oce.fmt_date(updated, lang)))} · <a href="{oce.VOLTARIA_URL}/blob/main/skills/{slug}/SKILL.md" target="_blank" rel="noopener">{self.s(lang, "art.based")}</a></p>
   </header>
-  <div class="art-grid">
-    <nav class="toc" aria-label="{esc(self.s(lang, "art.toc"))}"><b>{self.s(lang, "art.toc")}</b><ol>{toc}</ol></nav>
+  <nav class="toc" aria-label="{esc(self.s(lang, "art.toc"))}"><b>{self.s(lang, "art.toc")}</b><ol>{toc}</ol></nav>
+  <div class="art-body">
+{toc_mobile}
     <div class="prose">
 {prose}
     </div>
+    <aside class="art-tools">
+      <h2>{self.s(lang, "art.tools")}</h2>
+      <p>{self.s(lang, "art.tools.lead")}</p>
+      <ul>{tools}</ul>
+    </aside>
+{next_html}
+    <a class="back" href="{lang_prefix(lang)}/#temas">← {self.s(lang, "art.home")}</a>
   </div>
-  <aside class="art-tools">
-    <h2>{self.s(lang, "art.tools")}</h2>
-    <p>{self.s(lang, "art.tools.lead")}</p>
-    <ul>{tools}</ul>
-  </aside>
-  <a class="back" href="{lang_prefix(lang)}/#temas">← {self.s(lang, "art.home")}</a>
 </div>
 <section class="fontes" id="fontes">
-  <div class="wrap"><div class="fontes-inner">
+  <div class="wrap art-layout-fontes"><div class="fontes-inner">
     <h2>{self.s(lang, "art.fontes")}</h2>
     <p>{self.s(lang, "art.fontes.note")}</p>
 {fontes}
@@ -320,16 +373,41 @@ class Site:
     def home(self, lang):
         S = lambda k: self.s(lang, k)  # noqa: E731
         groups = ""
+        total_guides = 0
+        pills = []
         for g, slugs in oce.GROUPS:
             cards = ""
+            count = 0
             for slug in slugs:
                 m = self.meta[lang].get(slug)
                 if m:
-                    cards += (f'<li class="topic"><a href="{lang_prefix(lang)}/{slug}/"><b>{esc(m["title"])}</b>'
-                              f'<span>{esc(m["description"])}</span></a></li>')
+                    count += 1
+                    total_guides += 1
+                    hs = self.guide_headings[lang].get(slug, [])
+                    search_blob = " ".join([m["title"], m["description"], *(h["text"] for h in hs)]).lower()
+                    sec_label = esc(self.s(lang, "temas.meta.sections", n=str(len(hs))))
+                    cards += (f'<li class="topic" data-group="{g}" data-search="{esc(search_blob)}">'
+                              f'<a href="{lang_prefix(lang)}/{slug}/"><b>{esc(m["title"])}</b>'
+                              f'<span>{esc(m["description"])}</span>'
+                              f'<span class="topic-meta"><span>{sec_label}</span><span class="topic-go">{esc(S("temas.read"))} →</span></span>'
+                              f'</a></li>')
             if not cards:
                 continue
-            groups += f'<div class="group" id="{g}"><h3>{S("group." + g)}</h3><ul class="topics">{cards}</ul></div>'
+            pills.append(f'<a class="pill" href="#{g}" data-group="{g}">{S("group." + g)} ({count})</a>')
+            pro_cls = " group-pro" if g == "pro" else ""
+            pro_badge = f'<span class="group-badge">{esc(S("temas.pro.badge"))}</span>' if g == "pro" else ""
+            groups += f'<div class="group{pro_cls}" id="{g}" data-group="{g}"><div class="group-head"><h3>{S("group." + g)}</h3>{pro_badge}</div><ul class="topics">{cards}</ul></div>'
+        all_pill = f'<a class="pill" href="#temas" data-group="all" aria-current="true">{esc(S("temas.filter.all"))} ({total_guides})</a>'
+        tools_bar = f"""<div class="temas-tools">
+      <div class="temas-search" hidden>
+        <label for="temas-filter" class="sr-only">{esc(S("temas.filter.label"))}</label>
+        <svg class="temas-search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="temas-filter" type="search" placeholder="{esc(S("temas.filter.placeholder"))}" autocomplete="off">
+        <button type="button" id="temas-clear" hidden>{esc(S("temas.filter.clear"))}</button>
+      </div>
+      <div class="group-pills" role="region" aria-label="{esc(S("temas.filter.label"))}">{all_pill}{"".join(pills)}</div>
+      <p id="temas-status" class="temas-status" aria-live="polite" hidden data-count="{esc(S("temas.filter.count"))}" data-none="{esc(S("temas.filter.none"))}" data-total="{total_guides}"></p>
+    </div>"""
         main = f"""<section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
@@ -351,6 +429,7 @@ class Site:
 <section class="alt" id="temas">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("temas.eyebrow")}</span><h2>{S("temas.title")}</h2><p class="lead">{S("temas.lead")}</p></div>
+    {tools_bar}
     {groups}
   </div>
 </section>
@@ -538,11 +617,12 @@ class Site:
                 continue
             k = f"grupo.{g['id']}"
             gid = esc(g["id"])
-            href = esc(g["site"] or f"{lang_prefix(lang)}/grupo/")
+            href = esc(g["site"] or f"{lang_prefix(lang)}/grupo/#mate-{gid}")
             tab = ' target="_blank" rel="noopener"' if g["site"] else ""
+            ext_icon = f'<svg class="mini-ext" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> ({esc(S("art.ext"))})</span>' if g["site"] else ""
             cards += (f'<li class="mini m-{gid}"><a href="{href}"{tab}>'
                       f'<span class="mini-pic"><img src="/grupo/{gid}.svg" alt="" width="64" height="64" loading="lazy"></span>'
-                      f'<b>{esc(S(k + ".name"))}</b><span>{esc(S(k + ".short"))}</span></a></li>')
+                      f'<b>{esc(S(k + ".name"))}{ext_icon}</b><span>{esc(S(k + ".short"))}</span></a></li>')
         return f"""<section id="grupo">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.grupo")}</span><h2>{S("grupo.mini.title")}</h2><p class="lead">{S("grupo.mini.lead")}</p></div>
@@ -556,20 +636,24 @@ class Site:
         the group have the same page in their own style, from the same brand/group.json."""
         S = lambda k: self.s(lang, k)  # noqa: E731
         items = ""
+        jumps = ""
         for g in oce.GRUPO:
             k = f"grupo.{g['id']}"
             gid = esc(g["id"])
+            jumps += f'<a class="m-{gid}" href="#mate-{gid}">{esc(S(k + ".name"))}</a>'
             if g.get("here"):
                 go = f'<span class="here">{S("grupo.here")}</span>'
             elif g["site"]:
-                go = f'<a class="btn btn-sm btn-main" href="{esc(g["site"])}" target="_blank" rel="noopener">{S("grupo.open")} →</a>'
+                go = (f'<a class="btn btn-sm btn-main" href="{esc(g["site"])}" target="_blank" rel="noopener">'
+                      f'{S("grupo.open")}<svg aria-hidden="true"><use href="#i-ext"/></svg>'
+                      f'<span class="sr-only"> ({esc(S("art.ext"))})</span></a>')
             else:
                 go = ""
             code = S("grupo.private") if g.get("private") else S("grupo.code")
             lock = '<svg aria-hidden="true"><use href="#i-lock"/></svg>' if g.get("private") else '<svg aria-hidden="true"><use href="#i-code"/></svg>'
             note = f'<p class="mate-note">{esc(S(k + ".note"))}</p>' if g.get("private") else ""
             items += f"""
-    <li class="mate m-{gid}">
+    <li class="mate m-{gid}" id="mate-{gid}">
       <div class="mate-pic"><img src="/grupo/{gid}.svg" alt="{esc(S(k + ".mascot"))}" width="{g["width"]}" height="{g["height"]}" loading="lazy"></div>
       <div class="mate-bubble">
         <p class="mate-host">{esc(S(k + ".host"))}</p>
@@ -595,6 +679,7 @@ class Site:
 </section>
 <section class="alt">
   <div class="wrap">
+    <nav class="grupo-jump" aria-label="{esc(S("grupo.jump"))}">{jumps}</nav>
     <ol class="mates">{items}
     </ol>
   </div>
@@ -674,6 +759,19 @@ class Site:
                     lines.append(f"- [{title}]({url_for(lang, slug)}) ({lang}): {desc}")
         self.write("llms.txt", "\n".join(lines) + "\n")
 
+    def write_search_index(self, lang):
+        """Writes a static JSON index per language for the global search dialog."""
+        extra = [
+            {"title": self.s(lang, "news.title"), "desc": self.s(lang, "news.lead"),
+             "url": f"{lang_prefix(lang)}/novidades/", "group": self.s(lang, "nav.novidades"), "headings": []},
+            {"title": self.s(lang, "grupo.title"), "desc": self.s(lang, "meta.grupo.desc"),
+             "url": f"{lang_prefix(lang)}/grupo/", "group": self.s(lang, "nav.grupo"), "headings": []},
+            {"title": self.about_meta[lang][0], "desc": self.about_meta[lang][1],
+             "url": f"{lang_prefix(lang)}/sobre/", "group": self.s(lang, "nav.sobre"), "headings": []},
+        ]
+        rel = f"{lang_prefix(lang).lstrip('/')}/search.json".lstrip("/")
+        self.write(rel, json.dumps(self.search_entries[lang] + extra, ensure_ascii=False))
+
     def check_anchors(self):
         """Every /<slug>/#id link points to a heading that exists on that page, in that language."""
         bad = []
@@ -705,6 +803,7 @@ class Site:
             self.group_page(lang)
             self.about_page(lang)
             self.home(lang)
+            self.write_search_index(lang)
         self.not_found()
         self.extras()
         self.check_anchors()
