@@ -355,10 +355,13 @@
   .toc-mobile { display: none; margin-bottom: 20px; background: var(--card); border: 1px solid var(--ctl); border-radius: 18px; padding: 12px 16px; box-shadow: var(--shadow); }
   .toc-mobile summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; font-weight: 900; font-size: 1rem; }
   .toc-mobile summary::-webkit-details-marker { display: none; }
+  .toc-mobile summary::after { content: "+"; font-size: 1.25rem; font-weight: 900; color: var(--ink-strong); margin-left: auto; }
+  .toc-mobile[open] summary::after { content: "−"; }
   .toc-count { font-size: .8125rem; font-weight: 800; padding: 2px 10px; border-radius: 999px; background: var(--ink-soft); color: var(--ink-strong); }
   .toc-mobile ol { margin: 10px 0 4px; padding: 10px 0 0 1.25em; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
   .toc-mobile a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none; }
   .toc-mobile a:hover { text-decoration: underline; }
+  .toc-mobile a:is(:target-current, .target-current) { color: var(--ink-strong); font-weight: 900; text-decoration: underline; }
   @media (max-width: 980px) {
     .art-layout, .art-layout-fontes { grid-template-columns: minmax(0, 1fr); gap: 0; }
     .art-head, .art-body, .fontes-inner { grid-column: 1; }
@@ -413,6 +416,8 @@
   .fontes-group { background: var(--card); border: 1px solid var(--ctl); border-radius: 16px; padding: 6px 16px; }
   .fontes-summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; font-weight: 800; color: var(--fg); }
   .fontes-summary::-webkit-details-marker { display: none; }
+  .fontes-summary::after { content: "+"; font-size: 1.2rem; font-weight: 900; color: var(--ink-strong); margin-left: auto; }
+  .fontes-group[open] .fontes-summary::after { content: "−"; }
   .fontes-count { font-size: .75rem; font-weight: 900; padding: 2px 9px; border-radius: 999px; background: var(--bg-alt); color: var(--ink-strong); }
   .fontes-body { padding: 4px 0 12px; border-top: 1px solid var(--line); }
   .fontes-body ul { margin: 8px 0 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
@@ -647,15 +652,17 @@
       autoLbl.textContent = autoLbl.getAttribute(isDark ? 'data-dark' : 'data-light') || autoLbl.textContent;
     }
 
-    function applyFromStorage() {
+    var memVision = loadVision();
+
+    function applyFromStorage(fromStorage) {
       var t = null;
       try { t = localStorage.getItem('oce.theme'); } catch (e) {}
       if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
       else r.removeAttribute('data-theme');
       syncMeta(t === 'light' || t === 'dark' ? t : null);
-      var v = loadVision();
+      if (fromStorage) memVision = loadVision();
       KEYS.forEach(function (k) {
-        var on = k === 'contrast' && v.contrast === undefined ? sysContrast() : v[k] === true;
+        var on = k === 'contrast' && memVision.contrast === undefined ? sysContrast() : memVision[k] === true;
         if (on) r.setAttribute('data-' + k, '');
         else r.removeAttribute('data-' + k);
         if (f && f.elements[k]) f.elements[k].checked = on;
@@ -666,33 +673,35 @@
 
     if (f) {
       f.addEventListener('change', function (ev) {
-        var t = f.elements.theme.value, stored = loadVision(), v = {};
+        var t = f.elements.theme.value, v = {};
         if (t === 'auto') { r.removeAttribute('data-theme'); syncMeta(null); put('oce.theme', null); }
         else { r.setAttribute('data-theme', t); syncMeta(t); put('oce.theme', t); }
         KEYS.forEach(function (k) {
           var isContrast = k === 'contrast';
-          if (!isContrast || ev.target === f.elements.contrast || stored.contrast !== undefined) {
+          if (!isContrast || ev.target === f.elements.contrast || memVision.contrast !== undefined) {
             v[k] = f.elements[k].checked;
           }
           var active = isContrast && v.contrast === undefined ? sysContrast() : v[k] === true;
           if (active) r.setAttribute('data-' + k, ''); else r.removeAttribute('data-' + k);
         });
+        memVision = v;
         put('oce.vision', JSON.stringify(v));
       });
       f.addEventListener('submit', function (e) { e.preventDefault(); });
       document.getElementById('prefs-reset').addEventListener('click', function () {
         ['data-theme', 'data-cvd', 'data-contrast', 'data-large'].forEach(function (a) { r.removeAttribute(a); });
+        memVision = {};
         put('oce.theme', null); put('oce.vision', null);
-        applyFromStorage();
+        applyFromStorage(false);
       });
     }
 
     if (darkMq && darkMq.addEventListener) darkMq.addEventListener('change', updateAutoLabel);
-    if (contrastMq && contrastMq.addEventListener) contrastMq.addEventListener('change', applyFromStorage);
+    if (contrastMq && contrastMq.addEventListener) contrastMq.addEventListener('change', function () { applyFromStorage(false); });
     window.addEventListener('storage', function (e) {
-      if (e.key === 'oce.theme' || e.key === 'oce.vision' || e.key === null) applyFromStorage();
+      if (e.key === 'oce.theme' || e.key === 'oce.vision' || e.key === null) applyFromStorage(true);
     });
-    applyFromStorage();
+    applyFromStorage(false);
 
     // Native Popover state sync + lightweight fallback where Popover API is unavailable
     var hasPopover = 'popover' in HTMLElement.prototype;
@@ -823,17 +832,20 @@
     }
 
     var searchError = false;
+    var searchPending = null;
 
     function fetchSearchIndex() {
       var idxUrl = searchDlg && searchDlg.getAttribute('data-index');
-      if (!idxUrl) return;
+      if (!idxUrl || searchCache) return searchPending;
+      if (searchPending) return searchPending;
       searchError = false;
-      fetch(idxUrl).then(function (res) {
+      searchPending = fetch(idxUrl).then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
       }).then(function (data) {
         searchCache = data;
         searchError = false;
+        searchPending = null;
         if (searchIn && searchIn.value.trim()) {
           renderSearch(searchIn.value);
         } else if (searchStatus && searchResults) {
@@ -842,6 +854,7 @@
         }
       }).catch(function () {
         searchError = true;
+        searchPending = null;
         if (searchStatus) searchStatus.textContent = searchDlg.getAttribute('data-error');
         if (searchResults) {
           searchResults.innerHTML = '';
@@ -855,6 +868,7 @@
           searchResults.appendChild(li);
         }
       });
+      return searchPending;
     }
 
     function renderSearch(qRaw) {
@@ -942,46 +956,55 @@
       }
     }
 
-    // Article TOC scrollspy (CSS :target-current with IntersectionObserver fallback + aria-current)
+    // Article TOC scrollspy (CSS :target-current with throttled scroll fallback + aria-current on both desktop & mobile TOCs)
     var tocNav = document.querySelector('.toc');
-    if (tocNav) {
-      var tocLinks = tocNav.querySelectorAll('a[href^="#"]');
-      if (window.CSS && CSS.supports && CSS.supports('scroll-target-group: auto')) {
+    var tocMob = document.querySelector('.toc-mobile');
+    if (tocNav || tocMob) {
+      var allTocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-mobile a[href^="#"]');
+      function setActiveHref(href) {
+        allTocLinks.forEach(function (a) {
+          var on = href && a.getAttribute('href') === href;
+          a.classList.toggle('target-current', !!on);
+          if (on) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      }
+      if (tocNav && window.CSS && CSS.supports && CSS.supports('scroll-target-group: auto')) {
         var syncAria = function () {
           var cur = tocNav.querySelector('a:target-current');
-          tocLinks.forEach(function (a) {
-            if (a === cur) a.setAttribute('aria-current', 'true');
+          var href = cur ? cur.getAttribute('href') : null;
+          allTocLinks.forEach(function (a) {
+            if (href && a.getAttribute('href') === href) a.setAttribute('aria-current', 'true');
             else a.removeAttribute('aria-current');
           });
         };
         syncAria();
         document.addEventListener('scrollend', syncAria, { passive: true });
-      } else if ('IntersectionObserver' in window) {
+      } else {
+        var desktopLinks = (tocNav || tocMob).querySelectorAll('a[href^="#"]');
         var targets = [];
-        tocLinks.forEach(function (a) {
-          var id = a.getAttribute('href').slice(1);
-          var el = document.getElementById(id);
-          if (el) targets.push({ el: el, link: a });
+        desktopLinks.forEach(function (a) {
+          var href = a.getAttribute('href');
+          var el = document.getElementById(href.slice(1));
+          if (el) targets.push({ el: el, href: href });
         });
-        var setCurrent = function (link) {
-          tocLinks.forEach(function (a) {
-            var on = a === link;
-            a.classList.toggle('target-current', on);
-            if (on) a.setAttribute('aria-current', 'true');
-            else a.removeAttribute('aria-current');
-          });
-        };
         if (targets.length) {
+          var rafPending = false;
           var syncFallbackToc = function () {
-            var active = targets[0].link;
+            rafPending = false;
+            var active = targets[0].href;
             for (var i = 0; i < targets.length; i++) {
-              if (targets[i].el.getBoundingClientRect().top <= 140) active = targets[i].link;
+              if (targets[i].el.getBoundingClientRect().top <= 140) active = targets[i].href;
               else break;
             }
-            setCurrent(active);
+            setActiveHref(active);
           };
-          var obs = new IntersectionObserver(syncFallbackToc, { rootMargin: '-18% 0px -70% 0px', threshold: 0 });
-          targets.forEach(function (t) { obs.observe(t.el); });
+          window.addEventListener('scroll', function () {
+            if (!rafPending) {
+              rafPending = true;
+              requestAnimationFrame(syncFallbackToc);
+            }
+          }, { passive: true });
           syncFallbackToc();
         }
       }
