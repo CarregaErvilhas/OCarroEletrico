@@ -248,12 +248,14 @@ class Site:
         for i in range(1, len(parts), 2):
             h3_html = parts[i]
             body = parts[i + 1].strip() if i + 1 < len(parts) else ""
+            id_match = re.search(r'\bid="([^"]+)"', h3_html)
+            id_attr = f' id="{esc(id_match.group(1))}"' if id_match else ""
             title_inner = re.sub(r"^<h3[^>]*>|</h3>$", "", h3_html, flags=re.S).strip()
             count = len(re.findall(r"<li>", body))
             open_attr = " open" if idx == 0 else ""
             count_html = f'<span class="fontes-count">{count}</span>' if count else ""
             out.append(
-                f'<details class="fontes-group"{open_attr}>'
+                f'<details class="fontes-group"{id_attr}{open_attr}>'
                 f'<summary class="fontes-summary"><span>{title_inner}</span>{count_html}</summary>'
                 f'<div class="fontes-body">{body}</div></details>'
             )
@@ -273,7 +275,7 @@ class Site:
         fr = oce.Renderer(lang, oce.published(), autolink=True, existing=self.pages[lang])
         fr._lide = True
         fontes = self._group_fontes(fr.render(oce.fontes_md(slug), toc=False))
-        toc_items = list(r.headings) + [("fontes", esc(self.s(lang, "art.fontes")))]
+        toc_items = [(hid, esc(html.unescape(re.sub(r"<[^>]+>", "", text)))) for hid, text in r.headings] + [("fontes", esc(self.s(lang, "art.fontes")))]
         toc = "".join(f'<li><a href="#{hid}">{text}</a></li>' for hid, text in toc_items)
         group = self.group_of(slug)
         plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for hid, text in r.headings]
@@ -471,7 +473,7 @@ class Site:
                         raise SystemExit(f"content/{lang}/novidades/{slug}.md: frontmatter has no {key!r}")
                 r = oce.Renderer(lang, oce.published(), facts_fn=lambda a: self.facts_html(lang, a),
                                  box_titles={b: self.s(lang, "box." + b) for b in oce.BOXES},
-                                 existing=self.pages[lang])
+                                 existing=self.pages[lang], table_label=self.s(lang, "art.table.label"))
                 r._lide = True
                 try:
                     html_body = r.render(body, toc=False)
@@ -575,7 +577,8 @@ class Site:
             if not fields.get(key):
                 raise SystemExit(f"{path.relative_to(oce.ROOT)}: frontmatter has no {key!r}")
         existing = set(self.pages[lang]) | set(EXTRA_PAGES)
-        r = oce.Renderer(lang, set(oce.published()) | set(EXTRA_PAGES), existing=existing)
+        r = oce.Renderer(lang, set(oce.published()) | set(EXTRA_PAGES), existing=existing,
+                         table_label=self.s(lang, "art.table.label"))
         try:
             prose = r.render(body, toc=False)
         except oce.PageError as e:

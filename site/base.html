@@ -139,7 +139,7 @@
   /* Header with container query and native top-layer popovers */
   .top { position: sticky; top: 0; z-index: 20; container: topbar / inline-size; padding-top: env(safe-area-inset-top, 0px); background: color-mix(in srgb, var(--bg) 88%, transparent);
     backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
-  .bar { display: flex; align-items: center; gap: 14px; min-height: 64px; padding-block: 6px; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; min-height: 64px; padding-block: 6px; }
   .logo { display: flex; align-items: center; gap: 9px; font-weight: 900; font-size: 1.3125rem; color: var(--fg); text-decoration: none; letter-spacing: -.01em; flex-shrink: 0; }
   .logo svg { width: 38px; height: 32px; flex-shrink: 0; }
   .links { display: flex; gap: 18px; margin-left: auto; }
@@ -174,6 +174,10 @@
     .seg a { min-width: 38px; padding: 0 7px; font-size: .8125rem; }
     .search-btn { padding: 0 10px; }
     .search-btn-txt { display: none; }
+  }
+  @container topbar (inline-size < 22em) {
+    .logo span { max-width: none; }
+    .controls { flex-basis: 100%; justify-content: flex-end; }
   }
   .prefs-panel, .nav-panel {
     position: fixed;
@@ -215,7 +219,7 @@
   dialog.search-dialog::backdrop { background: rgba(13, 19, 34, .58); overflow: hidden; overscroll-behavior: contain; }
   .search-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .search-head h2 { font-size: 1.25rem; }
-  .search-close { font: 800 .875rem var(--font); color: var(--fg); background: var(--bg); border: 1px solid var(--ctl); border-radius: 12px; min-height: 44px; padding: 0 14px; cursor: pointer; }
+  .search-close, .search-retry { font: 800 .875rem var(--font); color: var(--fg); background: var(--bg); border: 1px solid var(--ctl); border-radius: 12px; min-height: 44px; padding: 0 14px; cursor: pointer; align-self: flex-start; }
   .search-dialog input[type="search"] { width: 100%; min-height: 48px; padding: 10px 14px; font: 700 1rem var(--font); color: var(--fg); background: var(--bg); border: 1px solid var(--ctl); border-radius: 14px; }
   .search-status { font-size: .875rem; font-weight: 700; color: var(--muted); }
   .search-results { list-style: none; margin: 0; padding: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
@@ -256,7 +260,7 @@
   .temas-search input { width: 100%; min-height: 48px; padding: 10px 84px 10px 42px; font: 700 1rem var(--font); color: var(--fg); background: var(--card); border: 1px solid var(--ctl); border-radius: 16px; box-shadow: var(--shadow); }
   #temas-clear { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); min-height: 36px; padding: 4px 10px; border: 0; border-radius: 10px; background: var(--ink-soft); color: var(--ink-strong); font: 800 .8125rem var(--font); cursor: pointer; }
   .group-pills { display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
-  .pill { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--card); color: var(--fg); border: 1px solid var(--ctl); font: 800 .875rem var(--font); text-decoration: none; white-space: nowrap; }
+  .pill { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--card); color: var(--fg); border: 1px solid var(--ctl); font: 800 .875rem var(--font); text-decoration: none; white-space: nowrap; cursor: pointer; }
   .pill:hover { border-color: var(--ink); }
   .pill[aria-current="true"], .pill[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
   .temas-status { font-size: .9375rem; font-weight: 800; color: var(--ink-strong); }
@@ -600,7 +604,9 @@
         data-hint="{{s.search.hint}}"
         data-empty="{{s.search.empty}}"
         data-one="{{s.search.count.one}}"
-        data-many="{{s.search.count.many}}">
+        data-many="{{s.search.count.many}}"
+        data-error="{{s.search.error}}"
+        data-retry="{{s.search.retry}}">
   <div class="search-head">
     <h2 id="search-title">{{s.search.label}}</h2>
     <button type="button" class="search-close" id="search-close">{{s.search.close}}</button>
@@ -659,13 +665,17 @@
     }
 
     if (f) {
-      f.addEventListener('change', function () {
-        var t = f.elements.theme.value, v = {};
+      f.addEventListener('change', function (ev) {
+        var t = f.elements.theme.value, stored = loadVision(), v = {};
         if (t === 'auto') { r.removeAttribute('data-theme'); syncMeta(null); put('oce.theme', null); }
         else { r.setAttribute('data-theme', t); syncMeta(t); put('oce.theme', t); }
         KEYS.forEach(function (k) {
-          v[k] = f.elements[k].checked;
-          if (v[k]) r.setAttribute('data-' + k, ''); else r.removeAttribute('data-' + k);
+          var isContrast = k === 'contrast';
+          if (!isContrast || ev.target === f.elements.contrast || stored.contrast !== undefined) {
+            v[k] = f.elements[k].checked;
+          }
+          var active = isContrast && v.contrast === undefined ? sysContrast() : v[k] === true;
+          if (active) r.setAttribute('data-' + k, ''); else r.removeAttribute('data-' + k);
         });
         put('oce.vision', JSON.stringify(v));
       });
@@ -678,6 +688,7 @@
     }
 
     if (darkMq && darkMq.addEventListener) darkMq.addEventListener('change', updateAutoLabel);
+    if (contrastMq && contrastMq.addEventListener) contrastMq.addEventListener('change', applyFromStorage);
     window.addEventListener('storage', function (e) {
       if (e.key === 'oce.theme' || e.key === 'oce.vision' || e.key === null) applyFromStorage();
     });
@@ -695,6 +706,13 @@
         btn.addEventListener('click', function () {
           var open = panel.classList.toggle('is-open');
           btn.setAttribute('aria-expanded', String(open));
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && panel.classList.contains('is-open')) {
+            panel.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+            btn.focus();
+          }
         });
         document.addEventListener('click', function (e) {
           if (panel.classList.contains('is-open') && !panel.contains(e.target) && !btn.contains(e.target)) {
@@ -715,22 +733,34 @@
       });
     }
 
-    // Diacritic-insensitive normalization for Portuguese/English search
+    // Diacritic-insensitive and whitespace-normalized matching for Portuguese/English search
     function norm(s) {
-      return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s\u00a0\u202f]+/g, ' ');
     }
 
-    // Homepage #temas instant filter + category pills
+    // Homepage #temas instant filter + category pills (upgrade anchors to native buttons when JS runs)
     var temasSearchWrap = document.querySelector('.temas-search');
     var temasInput = document.getElementById('temas-filter');
     var temasClear = document.getElementById('temas-clear');
     var temasStatus = document.getElementById('temas-status');
-    var groupPills = document.querySelectorAll('.group-pills .pill');
+    var pillsWrap = document.querySelector('.group-pills');
     var topicCards = document.querySelectorAll('.topic[data-group]');
     var groupBlocks = document.querySelectorAll('.group[data-group]');
-    if (temasSearchWrap && temasInput && topicCards.length) {
+    if (temasSearchWrap && temasInput && pillsWrap && topicCards.length) {
       temasSearchWrap.hidden = false;
       var activeGrp = 'all';
+      var pillBtns = [];
+      Array.prototype.slice.call(pillsWrap.querySelectorAll('a.pill')).forEach(function (a) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pill';
+        var grp = a.getAttribute('data-group') || 'all';
+        b.setAttribute('data-group', grp);
+        b.setAttribute('aria-pressed', String(grp === 'all'));
+        b.textContent = a.textContent;
+        a.parentNode.replaceChild(b, a);
+        pillBtns.push(b);
+      });
       function filterTopics() {
         var q = norm(temasInput.value.trim());
         if (temasClear) temasClear.hidden = !q;
@@ -766,15 +796,11 @@
           temasInput.focus();
         });
       }
-      groupPills.forEach(function (pill) {
-        pill.addEventListener('click', function (e) {
-          e.preventDefault();
+      pillBtns.forEach(function (pill) {
+        pill.addEventListener('click', function () {
           activeGrp = pill.getAttribute('data-group') || 'all';
-          groupPills.forEach(function (p) {
-            var on = p === pill;
-            p.setAttribute('aria-pressed', String(on));
-            if (on) p.setAttribute('aria-current', 'true');
-            else p.removeAttribute('aria-current');
+          pillBtns.forEach(function (p) {
+            p.setAttribute('aria-pressed', String(p === pill));
           });
           filterTopics();
         });
@@ -796,8 +822,48 @@
       });
     }
 
+    var searchError = false;
+
+    function fetchSearchIndex() {
+      var idxUrl = searchDlg && searchDlg.getAttribute('data-index');
+      if (!idxUrl) return;
+      searchError = false;
+      fetch(idxUrl).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      }).then(function (data) {
+        searchCache = data;
+        searchError = false;
+        if (searchIn && searchIn.value.trim()) {
+          renderSearch(searchIn.value);
+        } else if (searchStatus && searchResults) {
+          searchStatus.textContent = searchDlg.getAttribute('data-hint');
+          searchResults.innerHTML = '';
+        }
+      }).catch(function () {
+        searchError = true;
+        if (searchStatus) searchStatus.textContent = searchDlg.getAttribute('data-error');
+        if (searchResults) {
+          searchResults.innerHTML = '';
+          var li = document.createElement('li');
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'search-retry';
+          btn.textContent = searchDlg.getAttribute('data-retry');
+          btn.addEventListener('click', fetchSearchIndex);
+          li.appendChild(btn);
+          searchResults.appendChild(li);
+        }
+      });
+    }
+
     function renderSearch(qRaw) {
-      if (!searchCache || !searchResults || !searchStatus) return;
+      if (!searchResults || !searchStatus) return;
+      if (searchError && !searchCache) {
+        searchStatus.textContent = searchDlg.getAttribute('data-error');
+        return;
+      }
+      if (!searchCache) return;
       var q = norm(qRaw.trim());
       if (!q) {
         searchStatus.textContent = searchDlg.getAttribute('data-hint');
@@ -843,12 +909,7 @@
       if (searchIn) { searchIn.value = ''; searchIn.focus(); }
       if (searchStatus) searchStatus.textContent = searchDlg.getAttribute('data-hint');
       if (searchResults) searchResults.innerHTML = '';
-      if (!searchCache && searchDlg.getAttribute('data-index')) {
-        fetch(searchDlg.getAttribute('data-index')).then(function (res) { return res.json(); }).then(function (data) {
-          searchCache = data;
-          if (searchIn && searchIn.value.trim()) renderSearch(searchIn.value);
-        }).catch(function () {});
-      }
+      if (!searchCache) fetchSearchIndex();
     }
 
     if (searchBtn && searchDlg && typeof searchDlg.showModal === 'function') {
@@ -911,16 +972,17 @@
           });
         };
         if (targets.length) {
-          var obs = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                for (var i = 0; i < targets.length; i++) {
-                  if (targets[i].el === entry.target) { setCurrent(targets[i].link); break; }
-                }
-              }
-            });
-          }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+          var syncFallbackToc = function () {
+            var active = targets[0].link;
+            for (var i = 0; i < targets.length; i++) {
+              if (targets[i].el.getBoundingClientRect().top <= 140) active = targets[i].link;
+              else break;
+            }
+            setCurrent(active);
+          };
+          var obs = new IntersectionObserver(syncFallbackToc, { rootMargin: '-18% 0px -70% 0px', threshold: 0 });
           targets.forEach(function (t) { obs.observe(t.el); });
+          syncFallbackToc();
         }
       }
     }

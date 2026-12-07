@@ -344,6 +344,7 @@ class Renderer:
                 i += 1
                 continue
             if s.startswith(":::"):
+                self._next_is_myths = False
                 name = s[3:].strip()
                 if name not in BOXES:
                     raise PageError(f"line {n}: unknown box {name!r} (use {sorted(BOXES)})")
@@ -353,7 +354,7 @@ class Renderer:
                 if j == len(lines):
                     raise PageError(f"line {n}: box :::{name} is not closed")
                 inner = Renderer(self.lang, self.slugs, self.facts_fn, box_titles=self.box_titles,
-                                 existing=self.existing)
+                                 existing=self.existing, table_label=self.table_label)
                 inner._lide = True
                 body = inner.render("\n".join(lines[i + 1:j]), toc=False)
                 self.links += inner.links
@@ -363,6 +364,7 @@ class Renderer:
                 continue
             m = FACTS_RE.match(s)
             if m:
+                self._next_is_myths = False
                 if not self.facts_fn:
                     raise PageError(f"line {n}: {{{{factos}}}} is not allowed here")
                 attrs = dict(a.split("=", 1) for a in m.group(1).split())
@@ -372,6 +374,7 @@ class Renderer:
             if s.startswith("{{"):
                 raise PageError(f"line {n}: bad marker {s!r} (use {{{{factos kind=... estado=...}}}})")
             if s.startswith("|"):
+                self._next_is_myths = False
                 j = i
                 while j < len(lines) and lines[j].strip().startswith("|"):
                     j += 1
@@ -381,6 +384,7 @@ class Renderer:
             if re.match(r"(- |\d+\. )", s):
                 i = self._list(lines, i, out)
                 continue
+            self._next_is_myths = False
             j = i
             para = []
             while j < len(lines) and lines[j].strip() and not re.match(r"(#{2,3} |:::|\||- |\d+\. |\{\{)", lines[j].strip()):
@@ -410,6 +414,8 @@ class Renderer:
             self.headings.append((hid, inner))
         if level == 2:
             self._next_is_myths = (hid == "mitos-e-enganos")
+        else:
+            self._next_is_myths = False
         return f'<h{level} id="{hid}">{inner}</h{level}>'
 
     def _list(self, lines, i, out):
@@ -431,10 +437,8 @@ class Renderer:
                 break
             i += 1
         tag = "ol" if ordered else "ul"
-        cls = ""
-        if not ordered and self._next_is_myths:
-            cls = ' class="myths"'
-            self._next_is_myths = False
+        cls = ' class="myths"' if (not ordered and self._next_is_myths) else ""
+        self._next_is_myths = False
         lis = "".join(f"<li>{self.inline(' '.join(it))}</li>" for it in items)
         out.append(f"<{tag}{cls}>{lis}</{tag}>")
         return i
