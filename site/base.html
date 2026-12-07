@@ -347,11 +347,12 @@
   .meta { color: var(--muted); font-size: .9375rem; font-weight: 700; }
   .toc { grid-column: 1; grid-row: 2; position: sticky; top: 88px; align-self: start; font-size: .9375rem; padding-bottom: 32px; }
   .toc b { display: block; text-transform: uppercase; letter-spacing: .07em; font-size: .8125rem; color: var(--muted); margin-bottom: 10px; }
-  .toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; border-left: 2px solid var(--line); scroll-target-group: auto; }
+  .toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; border-left: 2px solid var(--line); }
   .toc a { display: block; padding: 6px 8px 6px 14px; margin-left: -2px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; color: var(--muted); text-decoration: none; font-weight: 700; line-height: 1.35; }
   .toc a:hover { color: var(--fg); border-left-color: var(--ink); }
-  .toc a:is(:target-current, .target-current) { color: var(--ink-strong); border-left-color: var(--ink); font-weight: 800; background: color-mix(in srgb, var(--ink-soft) 50%, transparent); }
+  .toc a.target-current { color: var(--ink-strong); border-left-color: var(--ink); font-weight: 800; background: color-mix(in srgb, var(--ink-soft) 50%, transparent); }
   .art-body { grid-column: 2; min-width: 0; padding-bottom: 40px; }
+  @media (width > 980px) { .fontes-inner { grid-column: 2; } }
   .toc-mobile { display: none; margin-bottom: 20px; background: var(--card); border: 1px solid var(--ctl); border-radius: 18px; padding: 12px 16px; box-shadow: var(--shadow); }
   .toc-mobile summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; font-weight: 900; font-size: 1rem; }
   .toc-mobile summary::-webkit-details-marker { display: none; }
@@ -361,10 +362,10 @@
   .toc-mobile ol { margin: 10px 0 4px; padding: 10px 0 0 1.25em; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
   .toc-mobile a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none; }
   .toc-mobile a:hover { text-decoration: underline; }
-  .toc-mobile a:is(:target-current, .target-current) { color: var(--ink-strong); font-weight: 900; text-decoration: underline; }
+  .toc-mobile a.target-current { color: var(--ink-strong); font-weight: 900; text-decoration: underline; }
   @media (max-width: 980px) {
     .art-layout, .art-layout-fontes { grid-template-columns: minmax(0, 1fr); gap: 0; }
-    .art-head, .art-body, .fontes-inner { grid-column: 1; }
+    .art-head, .art-body { grid-column: 1; }
     .toc { display: none; }
     .toc-mobile { display: block; }
   }
@@ -411,7 +412,7 @@
   .art-next span { font-size: .8125rem; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   .art-next b { font-size: 1.0625rem; color: var(--ink-strong); }
   .fontes { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size: .9375rem; color: var(--muted); scroll-margin-top: 84px; }
-  .fontes-inner { grid-column: 2; max-width: 720px; display: flex; flex-direction: column; gap: 12px; }
+  .fontes-inner { max-width: 720px; display: flex; flex-direction: column; gap: 12px; }
   .fontes h2 { font-size: 1.375rem; color: var(--fg); }
   .fontes-group { background: var(--card); border: 1px solid var(--ctl); border-radius: 16px; padding: 6px 16px; }
   .fontes-summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; font-weight: 800; color: var(--fg); }
@@ -468,7 +469,7 @@
     :is(.topic, .mini a, .fact, .brief, .box, .table, .art-tools, .art-next a, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .news-list a, .grupo-jump a, .mate-bubble, .prose ul.myths li) {
       border: 1px solid CanvasText;
     }
-    :is(.seg [aria-current="page"], .pill[aria-current="true"], .pill[aria-pressed="true"], .toc a:is(:target-current, .target-current)) {
+    :is(.seg [aria-current="page"], .pill[aria-current="true"], .pill[aria-pressed="true"], .toc a.target-current) {
       border: 2px solid Highlight;
     }
     mark { background: Highlight; color: HighlightText; }
@@ -956,7 +957,7 @@
       }
     }
 
-    // Article TOC scrollspy (CSS :target-current with throttled scroll fallback + aria-current on both desktop & mobile TOCs)
+    // Article TOC scrollspy (throttled scroll; marks both desktop and mobile TOCs)
     var tocNav = document.querySelector('.toc');
     var tocMob = document.querySelector('.toc-mobile');
     if (tocNav || tocMob) {
@@ -969,44 +970,39 @@
           else a.removeAttribute('aria-current');
         });
       }
-      if (tocNav && window.CSS && CSS.supports && CSS.supports('scroll-target-group: auto')) {
-        var syncAria = function () {
-          var cur = tocNav.querySelector('a:target-current');
-          var href = cur ? cur.getAttribute('href') : null;
-          allTocLinks.forEach(function (a) {
-            if (href && a.getAttribute('href') === href) a.setAttribute('aria-current', 'true');
-            else a.removeAttribute('aria-current');
-          });
+      var tocLinks = (tocNav || tocMob).querySelectorAll('a[href^="#"]');
+      var targets = [];
+      tocLinks.forEach(function (a) {
+        var href = a.getAttribute('href');
+        var el = document.getElementById(href.slice(1));
+        if (el) targets.push({ el: el, href: href });
+      });
+      if (targets.length) {
+        var rafPending = false;
+        var syncFallbackToc = function () {
+          rafPending = false;
+          var active = targets[0].href;
+          // A fragment jump stops the heading at scroll-padding + scroll-margin: the cutoff must reach it.
+          var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+          for (var i = 0; i < targets.length; i++) {
+            var cut = pad + (parseFloat(getComputedStyle(targets[i].el).scrollMarginTop) || 0) + 2;
+            if (targets[i].el.getBoundingClientRect().top <= cut) active = targets[i].href;
+            else break;
+          }
+          // The last section may be too short to ever reach the cutoff.
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          if (max > 0 && window.scrollY >= max - 2) active = targets[targets.length - 1].href;
+          setActiveHref(active);
         };
-        syncAria();
-        document.addEventListener('scrollend', syncAria, { passive: true });
-      } else {
-        var desktopLinks = (tocNav || tocMob).querySelectorAll('a[href^="#"]');
-        var targets = [];
-        desktopLinks.forEach(function (a) {
-          var href = a.getAttribute('href');
-          var el = document.getElementById(href.slice(1));
-          if (el) targets.push({ el: el, href: href });
-        });
-        if (targets.length) {
-          var rafPending = false;
-          var syncFallbackToc = function () {
-            rafPending = false;
-            var active = targets[0].href;
-            for (var i = 0; i < targets.length; i++) {
-              if (targets[i].el.getBoundingClientRect().top <= 140) active = targets[i].href;
-              else break;
-            }
-            setActiveHref(active);
-          };
-          window.addEventListener('scroll', function () {
-            if (!rafPending) {
-              rafPending = true;
-              requestAnimationFrame(syncFallbackToc);
-            }
-          }, { passive: true });
-          syncFallbackToc();
-        }
+        window.addEventListener('scroll', function () {
+          if (!rafPending) {
+            rafPending = true;
+            requestAnimationFrame(syncFallbackToc);
+          }
+        }, { passive: true });
+        // Settle after a jump, in case the last animation frame ran mid-scroll.
+        document.addEventListener('scrollend', syncFallbackToc, { passive: true });
+        syncFallbackToc();
       }
     }
   })();
