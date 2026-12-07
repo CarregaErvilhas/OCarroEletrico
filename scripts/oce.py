@@ -254,10 +254,12 @@ class Renderer:
     Inline: **bold**, `code`, [text](link). Internal links are /<slug>/ or /<slug>/#anchor.
     """
 
-    def __init__(self, lang, slugs, facts_fn=None, autolink=False, box_titles=None, existing=None):
+    def __init__(self, lang, slugs, facts_fn=None, autolink=False, box_titles=None, existing=None,
+                 table_label="Tabela de dados"):
         self.lang = lang
         self.existing = None if existing is None else set(existing)
         self.box_titles = box_titles or {}
+        self.table_label = table_label
         self.slugs = set(slugs)
         self.facts_fn = facts_fn
         self.autolink = autolink
@@ -266,6 +268,7 @@ class Renderer:
         self._ids = set()
         self.ids = self._ids
         self._lide = False
+        self._next_is_myths = False
 
     # inline -----------------------------------------------------------
     def href(self, url):
@@ -341,6 +344,7 @@ class Renderer:
                 i += 1
                 continue
             if s.startswith(":::"):
+                self._next_is_myths = False
                 name = s[3:].strip()
                 if name not in BOXES:
                     raise PageError(f"line {n}: unknown box {name!r} (use {sorted(BOXES)})")
@@ -350,15 +354,17 @@ class Renderer:
                 if j == len(lines):
                     raise PageError(f"line {n}: box :::{name} is not closed")
                 inner = Renderer(self.lang, self.slugs, self.facts_fn, box_titles=self.box_titles,
-                                 existing=self.existing)
+                                 existing=self.existing, table_label=self.table_label)
                 inner._lide = True
                 body = inner.render("\n".join(lines[i + 1:j]), toc=False)
                 self.links += inner.links
-                out.append(f'<aside class="box box-{name}"><p class="box-title">{html.escape(self.box_titles.get(name, ""))}</p>{body}</aside>')
+                icon = '<svg aria-hidden="true"><use href="#i-bolt"/></svg>' if name == "essencial" else '<svg aria-hidden="true"><use href="#i-warn"/></svg>'
+                out.append(f'<aside class="box box-{name}"><p class="box-title">{icon}<span>{html.escape(self.box_titles.get(name, ""))}</span></p>{body}</aside>')
                 i = j + 1
                 continue
             m = FACTS_RE.match(s)
             if m:
+                self._next_is_myths = False
                 if not self.facts_fn:
                     raise PageError(f"line {n}: {{{{factos}}}} is not allowed here")
                 attrs = dict(a.split("=", 1) for a in m.group(1).split())
@@ -368,6 +374,7 @@ class Renderer:
             if s.startswith("{{"):
                 raise PageError(f"line {n}: bad marker {s!r} (use {{{{factos kind=... estado=...}}}})")
             if s.startswith("|"):
+                self._next_is_myths = False
                 j = i
                 while j < len(lines) and lines[j].strip().startswith("|"):
                     j += 1
@@ -377,6 +384,7 @@ class Renderer:
             if re.match(r"(- |\d+\. )", s):
                 i = self._list(lines, i, out)
                 continue
+            self._next_is_myths = False
             j = i
             para = []
             while j < len(lines) and lines[j].strip() and not re.match(r"(#{2,3} |:::|\||- |\d+\. |\{\{)", lines[j].strip()):
@@ -404,6 +412,10 @@ class Renderer:
         inner = self.inline(text)
         if toc and level == 2:
             self.headings.append((hid, inner))
+        if level == 2:
+            self._next_is_myths = (hid == "mitos-e-enganos")
+        else:
+            self._next_is_myths = False
         return f'<h{level} id="{hid}">{inner}</h{level}>'
 
     def _list(self, lines, i, out):
@@ -425,8 +437,10 @@ class Renderer:
                 break
             i += 1
         tag = "ol" if ordered else "ul"
+        cls = ' class="myths"' if (not ordered and self._next_is_myths) else ""
+        self._next_is_myths = False
         lis = "".join(f"<li>{self.inline(' '.join(it))}</li>" for it in items)
-        out.append(f"<{tag}>{lis}</{tag}>")
+        out.append(f"<{tag}{cls}>{lis}</{tag}>")
         return i
 
     def _table(self, rows, n):
@@ -436,9 +450,10 @@ class Renderer:
         width = len(cells[0])
         if any(len(r) != width for r in cells):
             raise PageError(f"line {n}: every table row needs {width} cells")
-        head = "".join(f"<th>{self.inline(c)}</th>" if c.strip() else "<td></td>" for c in cells[0])
+        head = "".join(f'<th scope="col">{self.inline(c)}</th>' if c.strip() else "<td></td>" for c in cells[0])
         body = "".join("<tr>" + "".join(f"<td>{self.inline(c)}</td>" for c in r) + "</tr>" for r in cells[2:])
-        return f'<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+        label = html.escape(self.table_label, quote=True)
+        return f'<div class="table" tabindex="0" role="region" aria-label="{label}"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 # ---------------------------------------------------------------- the skill's "## Fontes"
