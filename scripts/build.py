@@ -307,7 +307,7 @@ class Site:
   <header class="art-head">
     <nav class="crumb" aria-label="{esc(self.s(lang, "nav.breadcrumb"))}"><a href="{lang_prefix(lang)}/#temas">{esc(self.s(lang, "art.home"))}</a><span aria-hidden="true">/</span><a href="{lang_prefix(lang)}/#{group}">{self.s(lang, "group." + group)}</a></nav>
     <h1>{esc(fields["title"])}</h1>
-    <p class="meta">{esc(self.s(lang, "art.updated", date=oce.fmt_date(updated, lang)))} · <a href="{oce.VOLTARIA_URL}/blob/main/skills/{slug}/SKILL.md" target="_blank" rel="noopener">{self.s(lang, "art.based")}</a></p>
+    <p class="meta">{esc(self.s(lang, "art.updated", date=oce.fmt_date(updated, lang)))} · <a href="{oce.skill_url(slug)}" target="_blank" rel="noopener">{self.s(lang, "art.based")}</a></p>
   </header>
   <nav class="toc" aria-label="{esc(self.s(lang, "art.toc"))}"><b>{self.s(lang, "art.toc")}</b><ol>{toc}</ol></nav>
   <div class="art-body">
@@ -360,7 +360,7 @@ class Site:
                     "dateModified": updated,
                     "url": page_url,
                     "mainEntityOfPage": {"@id": page_url},
-                    "isBasedOn": f"{oce.VOLTARIA_URL}/blob/main/skills/{slug}/SKILL.md",
+                    "isBasedOn": oce.skill_url(slug),
                     "license": "https://creativecommons.org/licenses/by/4.0/",
                     "author": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
                     "publisher": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},

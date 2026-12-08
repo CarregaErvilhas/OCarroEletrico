@@ -37,13 +37,16 @@ def status():
         print(f"{slug:<{width}}  {state:<7}  {note}")
     todo = [r[0] for r in rows if r[1] != "ok"]
     print(f"\n{len(todo)} to write: {' '.join(todo)}" if todo else "\nall pages are current")
+    if oce.undecided():
+        print(f"new in Voltaria, to add to GROUPS or SKIP in oce.py: {' '.join(oce.undecided())}")
 
 
 def _git_diff(commit, slug, *flags):
     if not commit:
         return ""
-    path = f"skills/{slug}/SKILL.md"
-    r = subprocess.run(["git", "-C", str(oce.VOLTARIA), "diff", *flags, commit, "HEAD", "--", path],
+    # Any depth, and -M: the skill may have been in another folder when the page was written.
+    path = f":(glob)skills/**/{slug}/SKILL.md"
+    r = subprocess.run(["git", "-C", str(oce.VOLTARIA), "diff", "-M", *flags, commit, "HEAD", "--", path],
                        capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else f"(no diff: {r.stderr.strip()})"
 

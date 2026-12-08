@@ -18,6 +18,7 @@ than its skill, a missing "O essencial" box.
 Usage: scripts/check.py [--partial]   (--partial: missing pages are warnings, for work in progress)
 """
 import argparse
+import os
 import re
 import sys
 import tempfile
@@ -180,10 +181,12 @@ def main():
     errors, warnings = [], []
 
     grouped = [s for _, slugs in oce.GROUPS for s in slugs]
-    for s in sorted(set(oce.published()) - set(grouped)):
-        errors.append(f"oce.py GROUPS: {s!r} is published but in no group")
-    for s in sorted(set(grouped) - set(oce.published())):
-        errors.append(f"oce.py GROUPS: {s!r} is not a published skill")
+    for s in sorted(set(grouped) - set(oce.skill_names())):
+        errors.append(f"oce.py GROUPS: {s!r} is not a skill in Voltaria")
+    for s in sorted(set(grouped) & oce.SKIP):
+        errors.append(f"oce.py: {s!r} is in GROUPS and in SKIP")
+    for s in oce.undecided():
+        warnings.append(f"new in Voltaria, no page here: {s!r}. Add it to GROUPS or to SKIP in oce.py")
     for lang in oce.LANGS:
         for p in sorted((oce.CONTENT / lang).glob("*.md")):
             if p.stem not in oce.published():
@@ -236,7 +239,7 @@ def main():
                 errors.append(f"build: {e}")
 
     for w in warnings:
-        print(f"warning: {w}")
+        print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'warning: '}{w}")
     for e in errors:
         print(f"error: {e}")
     n = sum(1 for lang in oce.LANGS for s in oce.published() if oce.page_path(lang, s).exists())

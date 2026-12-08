@@ -5,11 +5,13 @@ Stdlib only. Voltaria is the folder voltaria/ and the group's brand kit is brand
 never copies.
 """
 import datetime as dt
+import functools
 import hashlib
 import html
 import json
 import re
 import subprocess
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,7 +27,9 @@ LANGS = ("pt", "en")
 # about the old model, noise for someone who wants to charge today.
 SKIP = {"regime-2010"}
 
-# The home page groups, in order. A published skill missing from here fails check.py.
+# What this site publishes, by home page group, in order. Voltaria covers more than a driver needs (solar,
+# grid-scale storage...) and grows on its own, so a skill gets a page only when someone puts it here.
+# check.py warns about the ones that are in neither list: decide, then add it to GROUPS or to SKIP.
 GROUPS = [
     ("casa", ["carregar-em-casa", "instalacao-eletrica", "sub-cpe"]),
     ("rua", ["carregamento-publico", "autonomia"]),
@@ -131,17 +135,41 @@ def glossary_terms():
     return terms
 
 
+@functools.cache
+def skill_paths():
+    """Every SKILL.md by skill name. The name is the identity: Voltaria keeps each skill in an area folder
+    (skills/<area>/<name>/, or skills/<name>/ before its v2) and may move it to another."""
+    out = {}
+    for p in sorted((VOLTARIA / "skills").glob("**/SKILL.md")):
+        if p.parent.name in out:
+            raise PageError(f"two skills named {p.parent.name!r} in Voltaria")
+        out[p.parent.name] = p
+    return out
+
+
 def skill_names():
     """Every skill in Voltaria, published or not."""
-    return sorted(p.parent.name for p in (VOLTARIA / "skills").glob("*/SKILL.md"))
+    return sorted(skill_paths())
 
 
 def published():
-    return [s for s in skill_names() if s not in SKIP]
+    chosen = {s for _, slugs in GROUPS for s in slugs}
+    return [s for s in skill_names() if s in chosen]
+
+
+def undecided():
+    """Skills in Voltaria that nobody has put in GROUPS or in SKIP yet."""
+    return [s for s in skill_names() if s not in SKIP and s not in published()]
 
 
 def skill_path(name):
-    return VOLTARIA / "skills" / name / "SKILL.md"
+    return skill_paths()[name]
+
+
+def skill_url(name):
+    """The skill on GitHub at the commit the page was built from: a link to main breaks when a skill moves."""
+    path = urllib.parse.quote(skill_path(name).relative_to(VOLTARIA).as_posix())
+    return f"{VOLTARIA_URL}/blob/{voltaria_commit()}/{path}"
 
 
 def skill_text(name):
@@ -152,6 +180,7 @@ def skill_sha(name):
     return hashlib.sha256(skill_path(name).read_bytes()).hexdigest()
 
 
+@functools.cache
 def voltaria_commit():
     return _git("rev-parse", "HEAD")
 
