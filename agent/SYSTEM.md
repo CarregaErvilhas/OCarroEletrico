@@ -7,7 +7,7 @@ As skills são escritas para um assistente que responde a perguntas. As páginas
 Lê antes de escrever:
 
 1. `agent/TOM.md`: a voz do site. É o que decide se as pessoas voltam.
-2. `voltaria/skills/<skill>/SKILL.md`: a única fonte do que escreves.
+2. O `SKILL.md` da skill, em `voltaria/skills/`, na pasta da sua área: a única fonte do que escreves.
 3. `voltaria/glossario.md`: os termos a usar e os a evitar.
 4. A página atual, se existir. Numa reescrita, muda só o que a skill mudou (`scripts/rewrite.py diff <skill>` mostra o quê) e mantém o resto, para o PR ser fácil de rever.
 
