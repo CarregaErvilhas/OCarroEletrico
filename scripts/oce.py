@@ -11,6 +11,7 @@ import html
 import json
 import re
 import subprocess
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -167,7 +168,8 @@ def skill_path(name):
 
 def skill_url(name):
     """The skill on GitHub at the commit the page was built from: a link to main breaks when a skill moves."""
-    return f"{VOLTARIA_URL}/blob/{voltaria_commit()}/{skill_path(name).relative_to(VOLTARIA).as_posix()}"
+    path = urllib.parse.quote(skill_path(name).relative_to(VOLTARIA).as_posix())
+    return f"{VOLTARIA_URL}/blob/{voltaria_commit()}/{path}"
 
 
 def skill_text(name):
