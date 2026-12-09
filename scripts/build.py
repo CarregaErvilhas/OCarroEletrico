@@ -275,10 +275,19 @@ class Site:
         fr = oce.Renderer(lang, oce.published(), autolink=True, existing=self.pages[lang])
         fr._lide = True
         fontes = self._group_fontes(fr.render(oce.fontes_md(slug), toc=False))
-        toc_items = [(hid, esc(html.unescape(re.sub(r"<[^>]+>", "", text)))) for hid, text in r.headings] + [("fontes", esc(self.s(lang, "art.fontes")))]
-        toc = "".join(f'<li><a href="#{hid}">{text}</a></li>' for hid, text in toc_items)
+        # One list for the page contents, the card's section count and the search index: h2 and h3.
+        plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for _, hid, text in r.headings]
+        toc_tree = []  # (id, text, [h3 below it])
+        for (level, _, _), h in zip(r.headings, plain_headings):
+            (toc_tree[-1][2] if level == 3 and toc_tree else toc_tree).append((h["id"], h["text"], []))
+        toc_tree.append(("fontes", self.s(lang, "art.fontes"), []))
+
+        def toc_list(items):
+            return "".join(f'<li><a href="#{hid}">{esc(text)}</a>{f"<ol>{toc_list(subs)}</ol>" if subs else ""}</li>'
+                           for hid, text, subs in items)
+
+        toc = toc_list(toc_tree)
         group = self.group_of(slug)
-        plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for hid, text in r.headings]
         self.guide_headings[lang][slug] = plain_headings
         self.search_entries[lang].append({
             "title": fields["title"],
@@ -301,7 +310,7 @@ class Site:
                          f'<a href="{lang_prefix(lang)}/{nxt}/"><span>{esc(self.s(lang, "art.next"))}</span>'
                          f'<b>{esc(nm["title"])} →</b></a></nav>')
         toc_mobile = (f'<details class="toc-mobile"><summary><span>{esc(self.s(lang, "art.toc"))}</span>'
-                      f'<span class="toc-count">{len(toc_items)}</span></summary><ol>{toc}</ol></details>')
+                      f'<span class="toc-count">{len(plain_headings) + 1}</span></summary><ol>{toc}</ol></details>')
         main = f"""<article>
 <div class="wrap art-layout">
   <header class="art-head">
