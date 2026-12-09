@@ -452,8 +452,8 @@ class Site:
     <p class="lead">{S("sobre.text")}</p>
     <div class="ctas">
       <a class="btn btn-main" href="{lang_prefix(lang)}/sobre/">{S("sobre.more")} →</a>
-      <a class="btn" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
-      <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
+      <a class="btn btn-line" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
+      <a class="btn btn-line" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
     </div>
   </div>
 </section>"""
@@ -604,7 +604,7 @@ class Site:
   </div>
   <div class="ctas">
     <a class="btn btn-main" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
-    <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
+    <a class="btn btn-line" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
   </div>
   <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
 </div>"""
