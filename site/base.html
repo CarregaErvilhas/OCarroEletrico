@@ -564,7 +564,7 @@
         <a href="{{page.href.pt}}" hreflang="pt-PT" lang="pt-PT" {{page.current.pt}}>PT<span class="sr-only"> ({{s.lang.pt.full}})</span></a>
         <a href="{{page.href.en}}" hreflang="en" lang="en" {{page.current.en}}>EN<span class="sr-only"> ({{s.lang.en.full}})</span></a>
       </div>
-      <button type="button" class="icon-btn" id="prefs-btn" popovertarget="prefs-panel" popovertargetaction="toggle" aria-controls="prefs-panel" aria-expanded="false" aria-label="{{s.prefs.label}}" title="{{s.prefs.label}}"><svg aria-hidden="true"><use href="#i-adjust"/></svg></button>
+      <button type="button" class="icon-btn" id="prefs-btn" hidden popovertarget="prefs-panel" popovertargetaction="toggle" aria-controls="prefs-panel" aria-expanded="false" aria-label="{{s.prefs.label}}" title="{{s.prefs.label}}"><svg aria-hidden="true"><use href="#i-adjust"/></svg></button>
       <button type="button" class="icon-btn nav-menu-btn" id="nav-btn" popovertarget="nav-menu" popovertargetaction="toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="{{s.nav.menu}}" title="{{s.nav.menu}}"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -710,6 +710,7 @@
 
     // Native Popover state sync + lightweight fallback where Popover API is unavailable
     var hasPopover = 'popover' in HTMLElement.prototype;
+    if (prefsBtn) prefsBtn.hidden = false; // its choices only work with this script
     function bindPopover(btn, panel) {
       if (!btn || !panel) return;
       if (hasPopover) {
