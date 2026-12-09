@@ -614,6 +614,7 @@
         data-empty="{{s.search.empty}}"
         data-one="{{s.search.count.one}}"
         data-many="{{s.search.count.many}}"
+        data-loading="{{s.search.loading}}"
         data-error="{{s.search.error}}"
         data-retry="{{s.search.retry}}">
   <div class="search-head">
@@ -843,6 +844,8 @@
       if (!idxUrl || searchCache) return searchPending;
       if (searchPending) return searchPending;
       searchError = false;
+      if (searchIn && searchIn.value.trim()) searchStatus.textContent = searchDlg.getAttribute('data-loading');
+      if (searchResults) searchResults.innerHTML = '';
       searchPending = fetch(idxUrl).then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
@@ -881,7 +884,10 @@
         searchStatus.textContent = searchDlg.getAttribute('data-error');
         return;
       }
-      if (!searchCache) return;
+      if (!searchCache) {
+        searchStatus.textContent = searchDlg.getAttribute(qRaw.trim() ? 'data-loading' : 'data-hint');
+        return;
+      }
       var q = norm(qRaw.trim());
       if (!q) {
         searchStatus.textContent = searchDlg.getAttribute('data-hint');
