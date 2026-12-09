@@ -398,7 +398,7 @@ class Site:
                     search_blob = " ".join([m["title"], m["description"], *(h["text"] for h in hs)]).lower()
                     sec_label = esc(self.s(lang, "temas.meta.sections", n=str(len(hs))))
                     cards += (f'<li class="topic" data-group="{g}" data-search="{esc(search_blob)}">'
-                              f'<a href="{lang_prefix(lang)}/{slug}/"><b>{esc(m["title"])}</b>'
+                              f'<a href="{lang_prefix(lang)}/{slug}/"><h4>{esc(m["title"])}</h4>'
                               f'<span>{esc(m["description"])}</span>'
                               f'<span class="topic-meta"><span>{sec_label}</span><span class="topic-go">{esc(S("temas.read"))} →</span></span>'
                               f'</a></li>')
@@ -548,7 +548,7 @@ class Site:
         S = lambda k: self.s(lang, k)  # noqa: E731
         lis = "".join(
             f'<li><a href="{lang_prefix(lang)}/novidades/#{slug}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
-            f'<b>{esc(f["title"])}</b></a></li>' for slug, f, _ in items)
+            f'<h3>{esc(f["title"])}</h3></a></li>' for slug, f, _ in items)
         return f"""<section id="novidades">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.novidades")}</span><h2>{S("news.home.title")}</h2></div>
@@ -634,7 +634,7 @@ class Site:
             ext_icon = f'<svg class="mini-ext" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> ({esc(S("art.ext"))})</span>' if g["site"] else ""
             cards += (f'<li class="mini m-{gid}"><a href="{href}"{tab}>'
                       f'<span class="mini-pic"><img src="/grupo/{gid}.svg" alt="" width="64" height="64" loading="lazy"></span>'
-                      f'<b>{esc(S(k + ".name"))}{ext_icon}</b><span>{esc(S(k + ".short"))}</span></a></li>')
+                      f'<h3>{esc(S(k + ".name"))}{ext_icon}</h3><span>{esc(S(k + ".short"))}</span></a></li>')
         return f"""<section id="grupo">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.grupo")}</span><h2>{S("grupo.mini.title")}</h2><p class="lead">{S("grupo.mini.lead")}</p></div>
