@@ -346,7 +346,7 @@
   .crumb a { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
   .crumb a:hover { text-decoration: underline; }
   .meta { color: var(--muted); font-size: .9375rem; font-weight: 700; }
-  .toc { grid-column: 1; grid-row: 2; position: sticky; top: 88px; align-self: start; font-size: .9375rem; padding-bottom: 32px; }
+  .toc { grid-column: 1; grid-row: 2; position: sticky; top: 88px; align-self: start; max-height: calc(100dvh - 120px); overflow: auto; font-size: .9375rem; padding-bottom: 32px; }
   .toc b { display: block; text-transform: uppercase; letter-spacing: .07em; font-size: .8125rem; color: var(--muted); margin-bottom: 10px; }
   .toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; border-left: 2px solid var(--line); }
   .toc a { display: block; padding: 6px 8px 6px 14px; margin-left: -2px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; color: var(--muted); text-decoration: none; font-weight: 700; line-height: 1.35; }
