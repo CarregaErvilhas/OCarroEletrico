@@ -909,11 +909,10 @@
           });
         }
       });
-      var top = hits.slice(0, 10);
       searchStatus.textContent = hits.length === 0
         ? searchDlg.getAttribute('data-empty').replace('{q}', qRaw.trim())
         : (hits.length === 1 ? searchDlg.getAttribute('data-one') : searchDlg.getAttribute('data-many').replace('{n}', String(hits.length)));
-      searchResults.innerHTML = top.map(function (h) {
+      searchResults.innerHTML = hits.map(function (h) {
         return '<li><a href="' + escHtml(h.url) + '">'
           + '<span class="search-res-grp">' + escHtml(h.group) + '</span>'
           + '<span class="search-res-title">' + escHtml(h.title) + '</span>'
