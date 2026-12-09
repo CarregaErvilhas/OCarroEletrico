@@ -278,8 +278,13 @@ class Site:
         # One list for the page contents, the card's section count and the search index: h2 and h3.
         plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for _, hid, text in r.headings]
         toc_tree = []  # (id, text, [h3 below it])
+        last_h2 = None
         for (level, _, _), h in zip(r.headings, plain_headings):
-            (toc_tree[-1][2] if level == 3 and toc_tree else toc_tree).append((h["id"], h["text"], []))
+            # An h3 nests under the last h2; before the first h2 it stays at the top.
+            parent = last_h2[2] if level == 3 and last_h2 else toc_tree
+            parent.append((h["id"], h["text"], []))
+            if level == 2:
+                last_h2 = toc_tree[-1]
         toc_tree.append(("fontes", self.s(lang, "art.fontes"), []))
 
         def toc_list(items):
