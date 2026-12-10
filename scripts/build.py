@@ -538,7 +538,7 @@ class Site:
             body = re.sub(r'href="/', f'href="{oce.SITE_URL}/', h)
             entries.append(
                 f"<entry><id>tag:ocarroeletrico.com,{f['date']}:{lang}/novidades/{slug}</id>"
-                f"<title>{esc(f['title'])}</title><link href=\"{base}#{slug}\"/>"
+                f"<title>{esc(f['title'])}</title><link href=\"{base}#{esc(slug)}\"/>"
                 f"<updated>{f['date']}T00:00:00Z</updated><content type=\"html\">{esc(body)}</content></entry>")
         updated = (items[0][1]["date"] if items else self.vdate) + "T00:00:00Z"
         return ('<?xml version="1.0" encoding="utf-8"?>\n'
@@ -554,7 +554,7 @@ class Site:
             return ""
         S = lambda k: self.s(lang, k)  # noqa: E731
         lis = "".join(
-            f'<li><a href="{lang_prefix(lang)}/novidades/#{slug}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
+            f'<li><a href="{lang_prefix(lang)}/novidades/#{esc(slug)}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
             f'<h3>{esc(f["title"])}</h3></a></li>' for slug, f, _ in items)
         return f"""<section id="novidades">
   <div class="wrap">
