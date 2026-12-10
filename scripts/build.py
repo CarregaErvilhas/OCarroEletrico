@@ -503,8 +503,10 @@ class Site:
     def news_page(self, lang):
         S = lambda k: self.s(lang, k)  # noqa: E731
         items = "".join(
-            f'<article class="brief" id="{slug}"><p class="meta"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time></p>'
-            f'<h2><a href="#{slug}">{esc(f["title"])}</a></h2><div class="prose">{h}</div></article>'
+            # Escaped here too, not only checked by check.py first: links.yml
+            # builds without check.py.
+            f'<article class="brief" id="{esc(slug)}"><p class="meta"><time datetime="{esc(str(f["date"]))}">{esc(oce.fmt_date(f["date"], lang))}</time></p>'
+            f'<h2><a href="#{esc(slug)}">{esc(f["title"])}</a></h2><div class="prose">{h}</div></article>'
             for slug, f, h in self.news_items(lang))
         main = f"""<div class="wrap news">
   <header class="art-head">
@@ -536,7 +538,7 @@ class Site:
             body = re.sub(r'href="/', f'href="{oce.SITE_URL}/', h)
             entries.append(
                 f"<entry><id>tag:ocarroeletrico.com,{f['date']}:{lang}/novidades/{slug}</id>"
-                f"<title>{esc(f['title'])}</title><link href=\"{base}#{slug}\"/>"
+                f"<title>{esc(f['title'])}</title><link href=\"{base}#{esc(slug)}\"/>"
                 f"<updated>{f['date']}T00:00:00Z</updated><content type=\"html\">{esc(body)}</content></entry>")
         updated = (items[0][1]["date"] if items else self.vdate) + "T00:00:00Z"
         return ('<?xml version="1.0" encoding="utf-8"?>\n'
@@ -552,7 +554,7 @@ class Site:
             return ""
         S = lambda k: self.s(lang, k)  # noqa: E731
         lis = "".join(
-            f'<li><a href="{lang_prefix(lang)}/novidades/#{slug}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
+            f'<li><a href="{lang_prefix(lang)}/novidades/#{esc(slug)}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
             f'<h3>{esc(f["title"])}</h3></a></li>' for slug, f, _ in items)
         return f"""<section id="novidades">
   <div class="wrap">
@@ -728,11 +730,11 @@ class Site:
         rows = []
         for slug, mod in urls:
             langs = [l for l in oce.LANGS if self.has_page(l, slug)]
-            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_for(l, slug)}"/>' for l in langs)
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{HTML_LANG[l]}" href="{esc(url_for(l, slug))}"/>' for l in langs)
             if len(langs) == len(oce.LANGS):
-                alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url_for("pt", slug)}"/>'
+                alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{esc(url_for("pt", slug))}"/>'
             for lang in langs:
-                rows.append(f"<url><loc>{url_for(lang, slug)}</loc><lastmod>{mod}</lastmod>{alts}</url>")
+                rows.append(f"<url><loc>{esc(url_for(lang, slug))}</loc><lastmod>{esc(str(mod))}</lastmod>{alts}</url>")
         self.write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
                    + "\n".join(rows) + "\n</urlset>\n")
