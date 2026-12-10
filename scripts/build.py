@@ -275,10 +275,24 @@ class Site:
         fr = oce.Renderer(lang, oce.published(), autolink=True, existing=self.pages[lang])
         fr._lide = True
         fontes = self._group_fontes(fr.render(oce.fontes_md(slug), toc=False))
-        toc_items = [(hid, esc(html.unescape(re.sub(r"<[^>]+>", "", text)))) for hid, text in r.headings] + [("fontes", esc(self.s(lang, "art.fontes")))]
-        toc = "".join(f'<li><a href="#{hid}">{text}</a></li>' for hid, text in toc_items)
+        # One list for the page contents, the card's section count and the search index: h2 and h3.
+        plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for _, hid, text in r.headings]
+        toc_tree = []  # (id, text, [h3 below it])
+        last_h2 = None
+        for (level, _, _), h in zip(r.headings, plain_headings):
+            # An h3 nests under the last h2; before the first h2 it stays at the top.
+            parent = last_h2[2] if level == 3 and last_h2 else toc_tree
+            parent.append((h["id"], h["text"], []))
+            if level == 2:
+                last_h2 = toc_tree[-1]
+        toc_tree.append(("fontes", self.s(lang, "art.fontes"), []))
+
+        def toc_list(items):
+            return "".join(f'<li><a href="#{hid}">{esc(text)}</a>{f"<ol>{toc_list(subs)}</ol>" if subs else ""}</li>'
+                           for hid, text, subs in items)
+
+        toc = toc_list(toc_tree)
         group = self.group_of(slug)
-        plain_headings = [{"id": hid, "text": html.unescape(re.sub(r"<[^>]+>", "", text))} for hid, text in r.headings]
         self.guide_headings[lang][slug] = plain_headings
         self.search_entries[lang].append({
             "title": fields["title"],
@@ -301,7 +315,7 @@ class Site:
                          f'<a href="{lang_prefix(lang)}/{nxt}/"><span>{esc(self.s(lang, "art.next"))}</span>'
                          f'<b>{esc(nm["title"])} →</b></a></nav>')
         toc_mobile = (f'<details class="toc-mobile"><summary><span>{esc(self.s(lang, "art.toc"))}</span>'
-                      f'<span class="toc-count">{len(toc_items)}</span></summary><ol>{toc}</ol></details>')
+                      f'<span class="toc-count">{len(plain_headings) + 1}</span></summary><ol>{toc}</ol></details>')
         main = f"""<article>
 <div class="wrap art-layout">
   <header class="art-head">
@@ -389,7 +403,7 @@ class Site:
                     search_blob = " ".join([m["title"], m["description"], *(h["text"] for h in hs)]).lower()
                     sec_label = esc(self.s(lang, "temas.meta.sections", n=str(len(hs))))
                     cards += (f'<li class="topic" data-group="{g}" data-search="{esc(search_blob)}">'
-                              f'<a href="{lang_prefix(lang)}/{slug}/"><b>{esc(m["title"])}</b>'
+                              f'<a href="{lang_prefix(lang)}/{slug}/"><h4>{esc(m["title"])}</h4>'
                               f'<span>{esc(m["description"])}</span>'
                               f'<span class="topic-meta"><span>{sec_label}</span><span class="topic-go">{esc(S("temas.read"))} →</span></span>'
                               f'</a></li>')
@@ -443,8 +457,8 @@ class Site:
     <p class="lead">{S("sobre.text")}</p>
     <div class="ctas">
       <a class="btn btn-main" href="{lang_prefix(lang)}/sobre/">{S("sobre.more")} →</a>
-      <a class="btn" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
-      <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
+      <a class="btn btn-line" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
+      <a class="btn btn-line" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
     </div>
   </div>
 </section>"""
@@ -541,7 +555,7 @@ class Site:
         S = lambda k: self.s(lang, k)  # noqa: E731
         lis = "".join(
             f'<li><a href="{lang_prefix(lang)}/novidades/#{slug}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
-            f'<b>{esc(f["title"])}</b></a></li>' for slug, f, _ in items)
+            f'<h3>{esc(f["title"])}</h3></a></li>' for slug, f, _ in items)
         return f"""<section id="novidades">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.novidades")}</span><h2>{S("news.home.title")}</h2></div>
@@ -597,7 +611,7 @@ class Site:
   </div>
   <div class="ctas">
     <a class="btn btn-main" href="https://m.me/OCarroEletricoDotCom" target="_blank" rel="noopener">{S("sobre.messenger")}</a>
-    <a class="btn" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
+    <a class="btn btn-line" href="mailto:info@ocarroeletrico.com">{S("sobre.email")}</a>
   </div>
   <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
 </div>"""
@@ -627,7 +641,7 @@ class Site:
             ext_icon = f'<svg class="mini-ext" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> ({esc(S("art.ext"))})</span>' if g["site"] else ""
             cards += (f'<li class="mini m-{gid}"><a href="{href}"{tab}>'
                       f'<span class="mini-pic"><img src="/grupo/{gid}.svg" alt="" width="64" height="64" loading="lazy"></span>'
-                      f'<b>{esc(S(k + ".name"))}{ext_icon}</b><span>{esc(S(k + ".short"))}</span></a></li>')
+                      f'<h3>{esc(S(k + ".name"))}{ext_icon}</h3><span>{esc(S(k + ".short"))}</span></a></li>')
         return f"""<section id="grupo">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{S("nav.grupo")}</span><h2>{S("grupo.mini.title")}</h2><p class="lead">{S("grupo.mini.lead")}</p></div>

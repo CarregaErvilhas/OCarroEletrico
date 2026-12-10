@@ -439,8 +439,8 @@ class Renderer:
             hid, k = f"{base}-{k}", k + 1
         self._ids.add(hid)
         inner = self.inline(text)
-        if toc and level == 2:
-            self.headings.append((hid, inner))
+        if toc and level in (2, 3):
+            self.headings.append((level, hid, inner))
         if level == 2:
             self._next_is_myths = (hid == "mitos-e-enganos")
         else:
