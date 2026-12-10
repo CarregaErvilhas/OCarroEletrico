@@ -1,5 +1,5 @@
 ---
-title: "Carregar com 100 % renovável? O que a garantia de origem prova"
+title: "100 % renovável? O que a garantia de origem prova"
 description: "Uma garantia de origem prova a compra de energia renovável, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que ainda não existe."
 source: "garantias-de-origem"
 sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"

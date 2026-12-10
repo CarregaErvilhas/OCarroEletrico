@@ -1,5 +1,5 @@
 ---
-title: "Tarifas de acesso: o posto que ninguém usa também paga a rede"
+title: "Tarifas de acesso: o posto parado também paga a rede"
 description: "Na MOBI.E, a TAR ME só cobra por kWh. Fora dela, e para todos a partir de 2028, a potência entra na conta. O que muda para os OPC e como baixar o custo."
 source: "tarifas-de-acesso"
 sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"

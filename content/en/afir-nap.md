@@ -1,5 +1,5 @@
 ---
-title: "The NAP: what data chargers must publish, and how it gets there"
+title: "The NAP: what data chargers must publish, and how"
 description: "The National Access Point, plainly: what AFIR requires charge point operators to publish, how data reaches the EADME and how to read Portugal's NAP."
 source: "afir-nap"
 sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
