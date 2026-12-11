@@ -2,9 +2,9 @@
 title: "AFIR and DL 93/2025: what's European and what's Portuguese"
 description: "AFIR applies directly; DL 93/2025 and its ordinances are the Portuguese part. What each requires, what was revoked and where to check."
 source: "afir"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "c794eb3cce113ef5dbfe75d1d3c005267636b49089d238a0a7765516b9f65259"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "2ef72fbbc9605230bc4decdb88bf8f9c08c41184cd8fc6aa8e5bf85b8a70c2bc"
+updated: "2026-12-11"
 ---
 
 Charging points in Portugal answer to two layers of law. AFIR, Regulation (EU) 2023/1804, applies directly across the EU and sets minimum requirements for the network. DL 93/2025 and its ordinances (portarias) are the Portuguese regime, and the old MOBI.E model runs alongside it until 31 December 2027.
@@ -33,6 +33,36 @@ For the charging network, there are four key points:
 :::aviso
 **Distances, power levels and deadlines come from the official text only.** Take them from Regulation (EU) 2023/1804 and from the Portuguese decree-laws and ordinances, never from memory or a summary. A wrong figure in a project or a tender is expensive.
 :::
+
+## From 2027, a new wallbox has to speak ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
+
+Delegated Regulation (EU) 2025/656 rewrote Annex II of AFIR, the part that sets which plugs and which car-to-charger communication are mandatory. It has applied since 8 January 2026 and applies directly in Portugal (art. 2.º). What counts is the date the charger is **installed or renovated**, not the purchase date. Renovating means replacing the equipment wholly or largely. Chargers that already exist keep the old standards until they are renovated, except for the category L rule up to 3.7 kW, which has no date.
+
+### Plugs and sockets {#fichas-e-tomadas}
+
+For chargers installed or renovated since 8 January 2026, with one exception: the category L rule up to 3.7 kW has no date.
+
+- **AC, light vehicles, normal power**: at least a `Type 2` socket or connector. An AC charger up to 3.7 kW built for mode 2 charging may have just a household socket.
+- **High-power AC**: a `Type 2` connector on the charger's cable. A socket alone isn't enough.
+- **DC, light vehicles**: at least `CCS` (Combo 2).
+- **Motorbikes, mopeds and quadricycles** (category L), at public chargers reserved for them: up to 3.7 kW AC, `Type 3A` or a household socket, a rule with no date in the text; above 3.7 kW AC, `Type 2`; DC, `CCS`.
+
+### How the car and the charger talk {#comunicacao-carro-posto}
+
+This applies to chargers for light and heavy vehicles:
+
+- **Public chargers installed or renovated since 8 January 2026**: ISO 15118, parts 1 to 5. 15118-2 is the one today's cars use.
+- **Public chargers installed or renovated from 1 January 2027**: ISO 15118-20 as well. If they offer automatic authentication, such as Plug & Charge, they must meet both, 15118-2 and 15118-20.
+- **Private chargers (home, condominium, company) installed or renovated from 1 January 2027**: ISO 15118-20 on the wallbox (mode 3) and on DC chargers (mode 4). For charging from a socket, in mode 2, IEC 61851-1 is enough, with no ISO 15118.
+- **Chargers that already exist don't have to be replaced.** Public ones installed before 8 January 2026 with basic communication (PWM) and private mode 2 ones are exempt from ISO 15118. A public charger installed between 8 January and 31 December 2026 meets parts 1 to 5 and only needs 15118-20 if it is renovated from 1 January 2027.
+
+:::aviso
+**Buying in 2026 and installing in 2027 doesn't get you out of the new rule.** A wallbox installed from 1 January 2027 must meet ISO 15118-20, whatever the date on the invoice. If you already have a model without it at home, UVE points out you have until 31 December 2026 to install it.
+:::
+
+Before buying or installing from 2027, UVE recommends asking the seller or installer for the EU declaration of conformity and checking that it mentions EN ISO 15118-20:2022. According to UVE, 15118-20 on a wallbox usually means communication over the cable (PLC), and a wallbox with only PWM usually can't be made compliant with a software update. Check with the manufacturer.
+
+Meeting 15118-20 doesn't mean the charger does V2G, V2H or Plug & Charge. That depends on the charger, the car and the service: [what it takes for the car to power your home](/carregar-em-casa/#v2l-v2h-e-v2g). The regulation also doesn't say who enforces it or what fines apply in Portugal.
 
 ## In Portugal, the law is DL 93/2025 {#em-portugal-o-dl-93-2025}
 
@@ -106,4 +136,6 @@ The full, up-to-date list is on the DGEG's [Legislação Aplicável e Despachos 
 - **"With the new law, CEME cards are gone."** Not yet. The old model, with CEMEs and MOBI.E, runs alongside the new one until 31 December 2027 (DL 155/2026).
 - **"No contract, no charging at a public charger."** AFIR requires public chargers to allow ad hoc charging: no prior contract, paying only for that charge.
 - **"You see the price later, on the bill."** AFIR requires the price, per kWh, per minute or per session, to be clear before charging starts.
+- **"I bought the wallbox in 2026, so the old rule applies."** The installation date counts, not the purchase date. Installed from 1 January 2027, it must meet ISO 15118-20 (Delegated Regulation (EU) 2025/656).
+- **"With the new rule, my wallbox has to go in the bin."** No. Chargers that already exist don't have to be replaced; the rule applies to those installed or renovated.
 - **"The DL 39/2010 rules still apply."** They're revoked, as are the 2015 and 2016 ordinances in the table above. Today, DL 93/2025 is the law.

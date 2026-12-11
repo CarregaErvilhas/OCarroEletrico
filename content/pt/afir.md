@@ -2,9 +2,9 @@
 title: "AFIR e DL 93/2025: o que é europeu e o que é português"
 description: "O AFIR vale diretamente; o DL 93/2025 e as suas portarias fazem a parte portuguesa. O que exige cada um, o que foi revogado e onde confirmar."
 source: "afir"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "c794eb3cce113ef5dbfe75d1d3c005267636b49089d238a0a7765516b9f65259"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "2ef72fbbc9605230bc4decdb88bf8f9c08c41184cd8fc6aa8e5bf85b8a70c2bc"
+updated: "2026-12-11"
 ---
 
 Os postos de carregamento em Portugal obedecem a duas camadas de lei. O AFIR, o Regulamento (UE) 2023/1804, aplica-se diretamente em toda a UE e fixa requisitos mínimos para a rede. O DL 93/2025 e as suas portarias são o regime português, e o modelo antigo da MOBI.E convive com ele até 31-12-2027.
@@ -33,6 +33,36 @@ Para a rede de carregamento, são quatro os pontos-chave:
 :::aviso
 **Distâncias, potências e prazos, só do texto oficial.** Tira-os do Regulamento (UE) 2023/1804 e dos decretos-lei e portarias portugueses, nunca de memória nem de um resumo. Um valor errado num projeto ou num concurso sai caro.
 :::
+
+## A partir de 2027, a wallbox nova tem de falar ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
+
+O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, a parte que diz que fichas e que comunicação entre o carro e o posto são obrigatórias. Aplica-se desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). O que conta é a data em que o posto é **instalado ou renovado**, não a data da compra. Renovar é trocar o equipamento no todo ou em grande parte. Os postos que já existem ficam com as normas antigas até serem renovados, salvo a regra da categoria L até 3,7 kW, que não tem data.
+
+### Fichas e tomadas {#fichas-e-tomadas}
+
+Para os postos instalados ou renovados desde 8-1-2026, com uma exceção: a regra da categoria L até 3,7 kW não tem data.
+
+- **AC, ligeiros, potência normal**: pelo menos tomada ou conector `Tipo 2`. Um posto AC até 3,7 kW feito para carregar em modo 2 pode ter só uma tomada doméstica.
+- **AC de alta potência**: conector `Tipo 2` no cabo do posto. Uma tomada sozinha não chega.
+- **DC, ligeiros**: pelo menos `CCS` (Combo 2).
+- **Motos, ciclomotores e quadriciclos** (categoria L), em postos públicos reservados a eles: até 3,7 kW AC, `Tipo 3A` ou tomada doméstica, regra que no texto não tem data; acima de 3,7 kW AC, `Tipo 2`; em DC, `CCS`.
+
+### A conversa entre o carro e o posto {#comunicacao-carro-posto}
+
+Vale para os postos de ligeiros e pesados:
+
+- **Postos públicos instalados ou renovados desde 8-1-2026**: ISO 15118, partes 1 a 5. A 15118-2 é a que os carros de hoje usam.
+- **Postos públicos instalados ou renovados a partir de 1-1-2027**: também a ISO 15118-20. Se tiverem autenticação automática, como o Plug & Charge, têm de cumprir as duas, a 15118-2 e a 15118-20.
+- **Postos privados (casa, condomínio, empresa) instalados ou renovados a partir de 1-1-2027**: ISO 15118-20 na wallbox (modo 3) e no posto DC (modo 4). Para carregar pela tomada, em modo 2, basta a IEC 61851-1, sem ISO 15118.
+- **Postos que já existem não têm de ser trocados.** Os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) e os privados de modo 2 ficam isentos da ISO 15118. Um posto público instalado entre 8-1-2026 e 31-12-2026 cumpre as partes 1 a 5 e só precisa da 15118-20 se for renovado a partir de 1-1-2027.
+
+:::aviso
+**Comprar em 2026 e instalar em 2027 não te livra da regra nova.** Uma wallbox instalada a partir de 1-1-2027 tem de cumprir a ISO 15118-20, seja qual for a data da fatura. Se já tens em casa um modelo sem ela, a UVE lembra que tens até 31-12-2026 para o instalar.
+:::
+
+Antes de comprar ou instalar a partir de 2027, a UVE recomenda pedir ao vendedor ou ao instalador a declaração UE de conformidade e ver se refere a EN ISO 15118-20:2022. Segundo a UVE, a 15118-20 numa wallbox usa em regra comunicação pelo cabo (PLC), e uma wallbox que só tem PWM em regra não passa a cumprir com uma atualização de software. Confirma com o fabricante.
+
+Cumprir a 15118-20 não quer dizer que o posto faça V2G, V2H ou Plug & Charge. Isso depende do posto, do carro e do serviço: [o que é preciso para o carro alimentar a casa](/carregar-em-casa/#v2l-v2h-e-v2g). O regulamento também não diz quem fiscaliza nem que coimas há em Portugal.
 
 ## Em Portugal, a lei é o DL 93/2025 {#em-portugal-o-dl-93-2025}
 
@@ -106,4 +136,6 @@ A lista completa e atualizada está na página da DGEG [Legislação Aplicável 
 - **"Com a lei nova, os cartões de CEME acabaram."** Ainda não. O modelo antigo, com CEME e MOBI.E, convive com o novo até 31-12-2027 (DL 155/2026).
 - **"Sem contrato, num posto público não se carrega."** O AFIR obriga a permitir o carregamento ad hoc nos postos públicos: sem contrato prévio, pagando só aquele carregamento.
 - **"O preço vê-se depois, na fatura."** O AFIR exige que o preço, por kWh, por minuto ou por sessão, esteja claro antes de o carregamento começar.
+- **"Comprei a wallbox em 2026, por isso vale a regra antiga."** Conta a data da instalação, não a da compra. Instalada a partir de 1-1-2027, tem de cumprir a ISO 15118-20 (Regulamento Delegado (UE) 2025/656).
+- **"Com a regra nova, a minha wallbox tem de ir para o lixo."** Não. Os postos que já existem não têm de ser trocados; a regra vale para os instalados ou renovados.
 - **"As regras do DL 39/2010 ainda servem."** Estão revogadas, tal como as portarias de 2015 e 2016 da tabela acima. Hoje manda o DL 93/2025.

@@ -2,9 +2,9 @@
 title: "Charging at home: is a socket enough? Can your block refuse?"
 description: "Domestic socket or wallbox, who installs it, what paperwork to ask for, and the five cases in which your building can object. With the law in plain sight."
 source: "carregar-em-casa"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "44357bb889e0c4f164a0ec301a75bda43ccdc462ff5655bc59e190ff30428e12"
-updated: "2026-11-07"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
+updated: "2026-12-11"
 ---
 
 You can charge your car from a domestic socket, and the law allows it. If you charge every day, a wallbox on its own circuit is faster and safer. And in a building, your parking space is yours: the condominium (condomínio) is told, it doesn't grant permission, and it can only object in five specific cases.
@@ -50,6 +50,7 @@ A wallbox charges faster and more safely than a domestic socket. It lets you sch
 - **The on-board charger is the boss.** It ranges from 3.7 kW, common in plug-in hybrids, to 22 kW, according to the UVE. Check the one in your car's exact version before choosing: a wallbox more powerful than it doesn't charge any faster.
 - **Three-phase only with a three-phase contract.** A three-phase wallbox on a single-phase contract means changing the contract.
 - **More contracted power means a higher fixed charge** on every bill. If the house's or building's supply line has power available, you just ask your electricity supplier. If it doesn't, the upgrade is work for E-REDES, the grid operator, and it can be expensive. In a building, according to the UVE, the owner who asks for it pays, unless there's an agreement with the condominium.
+- **Wallbox installed from 1 January 2027? It must meet ISO 15118-20.** That's Delegated Regulation (EU) 2025/656. The installation or renovation date counts, not the purchase date, and wallboxes already installed don't have to be replaced. For charging from a socket, in mode 2, communication only has to meet IEC 61851-1. [What changes in 2027 and how to check before you buy](/afir/#normas-obrigatorias-dos-pontos-de-carregamento).
 - **Protection against DC fault currents.** A wallbox with a Type 2 socket or cable needs a type B RCD, or a type A or F one with a DC detector, unless the wallbox already has that protection built in. Check with the installer.
 
 ### Portable charger or wallbox? {#carregador-portatil-ou-wallbox}

@@ -25,7 +25,7 @@ LANGS = ("pt", "en")
 
 # Skills that don't get a page. regime-2010 is the revoked regime: useful to an assistant answering
 # about the old model, noise for someone who wants to charge today.
-SKIP = {"regime-2010"}
+SKIP = {"regime-2010", "metas-de-renovaveis"}
 
 # What this site publishes, by home page group, in order. Voltaria covers more than a driver needs (solar,
 # grid-scale storage...) and grows on its own, so a skill gets a page only when someone puts it here.

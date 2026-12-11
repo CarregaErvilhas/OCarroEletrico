@@ -1,154 +1,178 @@
 ---
-title: "100 % renewable? What a guarantee of origin proves"
-description: "A guarantee of origin proves a purchase of renewable energy, not what reached your car. How to read the green label, what it costs, and what doesn't exist yet."
+title: "100% renewable? What a guarantee of origin proves"
+description: "A guarantee of origin proves a purchase of renewable energy, not what reached your car. How to read the green label, what it costs and what the new law changes."
 source: "garantias-de-origem"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "eeb3ea25883f3b207ba2b94905a342b112a0af60376150277ec324550852bce8"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "7b71ed6244e6cd9ea925c647e0273a95c865c466041ff2d76f551ee4d926ab0a"
+updated: "2026-12-11"
 ---
 
-A guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how an electricity supplier (comercializador) shows, on the bill, that the energy is green. It proves a purchase, not a flow: it doesn't say that this electricity is what reached your car, or that it was produced at the hour you charged, or that the power plant is new. Even so, it's the only legal instrument for proving origin on the bill.
+A guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how a supplier shows, on the bill, that the energy is green. It proves a purchase, not a flow: it doesn't say that this electricity reached your car, that it was produced at the hour you charged, or that the plant is new. The law on GOs changes on 13 December 2026, with DL 219-A/2026.
 
 :::essencial
-- **To check a "100 % renewable" claim**, look at the offer's label and the supplier's mix on the bill and on the website of ERSE, the energy regulator. At a public charger, ask the OPC (charge point operator) where the GOs come from and what period they cover.
+- **To check "100% renewable"**, look at the offer's label and the supplier's mix on the bill and on the ERSE website. At a public charger, ask the operator (OPC) where its GOs come from and which period they cover.
 - **Covering your car with GOs is cheap**: at Portuguese auction prices, the GOs for a year of charging cost very little. A green tariff can cost more, because the supplier adds its margin.
-- **The CO2 credits for electric cars don't exist yet**: they're in DL 93/2025, but the ordinance (portaria) that creates them hasn't been published, and until then nobody issues them and there's no price.
+- **Charging your car earns you no certificates.** The new renewable electricity certificates (títulos de eletricidade renovável, TdE) go to public charger operators, not to drivers, nor to people charging at home.
 :::
+
+## The law changes on 13 December 2026 {#a-lei-muda}
+
+From 13 December 2026, DL 219-A/2026 applies. It transposes RED III (Directive (EU) 2023/2413) and revokes DL 84/2022 (arts. 65.º, c), and 68.º). The GO rules move to arts. 50.º to 55.º of DL 219-A/2026, and those for the issuing body stay in DL 15/2022 (arts. 174.º to 179.º and 294.º).
+
+Until 12 December 2026, DL 84/2022 (arts. 28.º to 33.º) still applies. GOs already issued under it follow the new law from 13 December 2026 (DL 219-A/2026, art. 66.º, n.º 3).
 
 ## A GO proves a purchase, not the energy's path {#o-que-uma-go-prova}
 
-A guarantee of origin is an electronic document that proves to the final customer that 1 MWh was produced from renewable sources (DL 84/2022, art. 29.º, n.º 1). It lets the supplier prove the renewable share of its portfolio (cabaz), the mix of sources behind the energy it sells.
+A guarantee of origin is an electronic document that proves to the final customer that 1 MWh was produced from renewable sources (DL 219-A/2026, art. 51.º, n.º 1). It lets a supplier prove the renewable share of its mix, the set of sources behind the energy it sells (art. 50.º, n.º 3).
 
-When the supplier or the charger's operator sells you renewable energy backed by GOs, this is what it means: they cancelled renewable GOs equal to your consumption, for the period those GOs cover. It doesn't mean the car "charged on solar power".
+When the supplier or the charger operator sells you renewable energy backed by GOs, it means this: it cancelled renewable GOs equal to your consumption, for the period those GOs cover. It doesn't mean your car "charged on solar power".
 
 ### What a GO doesn't prove {#o-que-uma-go-nao-prova}
 
-- **That the plant is new.** A GO from a decades-old dam is worth the same as one from a new solar park. Buying GOs doesn't, by itself, fund new renewable production. If that's what you want (what's called additionality), the way to get it is a contract with a new plant, a PPA, or self-consumption.
-- **That the hour matches.** A GO covers a production period, a month for example, not the hour the car charged. Charging at 3 in the morning with a solar GO is legal, but it doesn't mean the sun was producing.
+- **That the plant is new.** A GO from a decades-old dam is worth the same as one from a new solar farm. Buying GOs doesn't, by itself, fund new renewable production. If that's what you want (called additionality), the route is a contract with a new plant, a PPA, or self-consumption.
+- **That the hour matches.** A GO covers a production period. The new law allows that period, for electricity, to be the market's imbalance settlement period (DL 219-A/2026, art. 51.º, n.º 4), but doesn't require it, and labelling doesn't require the GO's hour to match the consumption. A GO for a whole month is still valid. Charging at 3 a.m. with a solar GO is legal, but it doesn't mean the sun was shining.
 
-None of this makes GOs worthless. They're the only legal instrument for proving origin on the bill, and they stop the same renewable energy from being sold twice as green.
+None of this makes GOs worthless. They are the only legal way to prove origin on the bill, and they stop the same renewable energy being sold twice as green.
 
-### One GO per MWh, and it can only be used once {#uma-go-por-mwh}
+### One GO per MWh, used only once {#uma-go-por-mwh}
 
-- **Each MWh can only have one GO** (art. 29.º, n.º 2).
-- **A GO can be sold separately from the energy** it came from (art. 28.º, n.º 3). In that case, that energy can no longer be counted as renewable in the seller's portfolio (n.º 4). That's what prevents double counting.
-- **It's valid for 12 months** after the MWh is produced, and must be cancelled no later than 6 months after its validity ends (art. 29.º, n.º 5). Once used to prove origin, it's cancelled (n.º 6).
-- **It doesn't count towards the national renewable targets** (art. 28.º, n.º 2).
-- **It works across borders.** GOs issued in other Member States are recognised in Portugal, unless there are well-founded doubts (art. 29.º, n.º 7). REN, which issues GOs on the mainland, is connected to the AIB, the European association of issuing bodies, which allows GOs to be imported and exported.
+- **Each MWh can have only one GO** (DL 219-A/2026, art. 51.º, n.º 2).
+- **A GO can be sold separately from the energy** that produced it (art. 50.º, n.º 4). Then whoever produced that energy can no longer present it as renewable. That's what prevents double counting.
+- **It can be traded for 12 months** after the MWh is produced, and must be cancelled within 6 months of expiring (art. 51.º, n.º 6). Once used to prove origin, it's cancelled (n.º 8). Those that expire unused go into the residual mix (n.º 7).
+- **The residual mix** is the country's mix minus the part covered by cancelled GOs (art. 2.º, q)). It's what's left for anyone who proves nothing with GOs.
+- **It doesn't count towards national renewables targets** (Directive (EU) 2018/2001, art. 19.º, n.º 2).
+- **It works across borders.** GOs issued in other Member States are recognised in Portugal, unless there are well-founded doubts (DL 219-A/2026, art. 51.º, n.º 9). REN is linked to the AIB, the European association of issuing bodies, which lets GOs be imported and exported.
 
-Each GO states its type and source, the start and end dates of production and the installation: identification, location, type and capacity (art. 29.º, n.º 4). It also states whether it received investment aid or other support, its date of entry into service, the country and the issuing body, and it carries a unique number.
+Each GO states the type and source, the start and end dates of production and the installation: identification, location, type and capacity (art. 51.º, n.º 4). It also states whether it had investment or other support, the date it entered service, the country and the issuing body, and carries a unique number. Those from installations under 50 kW may carry simplified information (n.º 5).
 
-There are also GOs for high-efficiency cogeneration, for renewable gases and for low-carbon gases (arts. 30.º a 32.º).
+There are also GOs for high-efficiency cogeneration, low-carbon gases, renewable gases (including renewable hydrogen) and heating and cooling.
 
-## "100 % renewable": how to check {#como-confirmar}
+## "100% renewable": how to check {#como-confirmar}
 
 ### At a public charger {#num-posto-publico}
 
-The OPC, whoever runs the charger, buys its electricity from a supplier (DL 93/2025, art. 9.º). If it advertises 100 % renewable energy, that can only rest on GOs cancelled by it or by its supplier, or on self-consumption on site (art. 15.º, f)).
+The OPC, the charger's operator, buys its electricity from a supplier (DL 93/2025, art. 9.º). If it advertises 100% renewable energy, that can only rest on GOs cancelled by it or by its supplier, or on self-consumption on site (art. 15.º, f)).
 
-Ask the OPC where the GOs come from and what period they cover.
+Ask the OPC where its GOs come from and which period they cover.
 
 ### At home {#em-casa}
 
-At home, the car charges on the energy from your home contract, or from the [sub-CPE, a delivery point just for the car](/sub-cpe/), if you have one. The label that counts is the one from that contract's supplier.
+At home, the car charges with the energy of the home's contract, or with that of the [sub-CPE, a delivery point just for the car](/sub-cpe/), if you have one. The label that counts is that contract's supplier's.
 
 ### On the bill, the label says where the energy comes from {#na-fatura-a-rotulagem}
 
-The supplier must state, on the bill or in the documents that come with it, how much each source contributed to the energy supplied and the associated CO2 emissions (DL 15/2022, art. 136.º, n.º 3, e Anexo VII, n.º 3). This is called labelling (rotulagem), and the rules are in ERSE's Diretiva n.º 16/2018. The label shows:
+The supplier must state, on the bill or the documents that come with it, each source's contribution to the energy supplied and the related CO2 emissions (DL 15/2022, art. 136.º, n.º 3, and Annex VII, n.º 3). This is called labelling, and the rules are in ERSE's Directive n.º 16/2018. The label shows:
 
 - the mix for the quarter, for the last four quarters and for the previous year;
 - the specific emissions for the previous year and for each bill.
 
-ERSE publishes the "system base mix" (mix base do sistema): it's what a supplier shows when it proves nothing with GOs. It also has a labelling simulator.
+ERSE publishes the "system base mix": what a supplier that proves nothing with GOs shows. It also has a labelling simulator. The new law gives ERSE 4 months from 13 December 2026 to regulate the GO information given to customers (DL 219-A/2026, art. 50.º, n.º 10). Until then, the current rules apply.
 
-**A "100 % renewable" offer is only that on the label if the supplier has cancelled GOs, or used physical bilateral contracts, for all of that consumption.** To check, look at the offer's label and the supplier's mix on ERSE's website and on the bill.
+**A "100% renewable" offer is only that on the label if the supplier cancelled GOs, or used physical bilateral contracts, for all of that consumption.** To check, look at the offer's label and the supplier's mix on the ERSE website and on the bill.
 
 ## What it costs to make your car green {#quanto-custa}
 
-Very little, at auction prices. The maths: the price of a GO per MWh, divided by 10, gives the cost in cents per kWh. Multiply by the kWh your car charges in a year. Use the price from the [latest auction](/garantias-de-origem/#os-numeros-dos-leiloes), with its date: GO prices varied more than fortyfold between 2022 and 2025.
+Very little, at auction prices. The sum: the price of a GO per MWh, divided by 10, gives the cost in cents per kWh. Multiply by the kWh your car charges in a year. Use the price from the [latest auction](/garantias-de-origem/#os-numeros-dos-leiloes), with its date: GO prices varied more than fortyfold between 2022 and 2025.
 
-That's the wholesale price in Portugal. A "green" tariff can cost more than that, because the supplier adds its margin.
+That's the wholesale price in Portugal. A "green" tariff can cost more, because the supplier adds its margin.
 
-## Solar panels at home: the car's energy is already yours {#autoconsumo}
+## Solar panels at home: GOs for the surplus, and a grey area {#autoconsumo}
 
-With self-consumption (autoconsumo), the energy you use at home, including what goes into the car, doesn't need GOs: it's already yours. A self-consumer can request GOs for the surplus electricity they feed into the grid (DL 15/2022, art. 88.º, n.º 1, h)).
+A self-consumer can request GOs for the surplus electricity it feeds into the grid (DL 15/2022, art. 88.º, n.º 1, h)). A home isn't obliged to: that obligation doesn't apply to electricity fed in by DL 15/2022 installations of 1 MW or less (DL 219-A/2026, art. 50.º, n.º 11).
+
+The energy you use at home, including what goes into the car, is a grey area. The law tells producers to request GOs for all the energy they produce (art. 50.º, n.º 1), and the exemption only mentions what's fed in. It doesn't say whether a home must request GOs for what it uses. If in doubt, check with the issuing body (EEGO) or the DGEG. You don't need GOs to use that energy at home: they only serve to prove origin to others.
+
+Installations with a feed-in capacity under 50 kW and renewable energy communities can ask the EEGO for a simplified scheme (art. 50.º, n.º 2). The law doesn't say it's cheaper.
 
 :::aviso
-**Do the maths before requesting GOs for your panels.** Compare the registration cost and the fees of the EEGO, the body that issues GOs, which are set by ERSE, with what the GOs for your surplus MWh would earn at the latest auction price. For a home, with few MWh a year, it rarely pays off.
+**Do the maths before requesting GOs for your panels.** Compare the registration cost and the EEGO's service prices, set by ERSE, with what the GOs for your surplus MWh would earn at the latest auction price. For a home, with few MWh a year, it rarely pays.
 :::
 
 How to use surplus solar to charge the car during the day is in [charging at home with solar panels](/carregar-em-casa/#com-paineis-solares).
 
 ## Fleets: GOs go into the emissions report {#frotas}
 
-A company that reports the emissions from its electricity use with the market-based method uses the GOs cancelled in its name to lower the emission factor of that consumption. In a sustainability report, this includes the electricity for fleet cars that is billed to the company.
+A company that reports emissions from electricity use with the market-based method uses the GOs cancelled in its name to lower that consumption's emission factor. In a sustainability report, this includes the electricity for fleet cars that's billed to the company.
 
-Fleet taxation and employees charging at home are covered in [companies and fleets](/empresas-e-frotas/).
+Fleet taxation and charging at employees' homes are in [companies and fleets](/empresas-e-frotas/).
 
-## CO2 credits: in the law, but they don't exist yet {#titulos-de-co2}
+## Renewable electricity certificates: for public chargers, not for you {#titulos-de-co2}
 
-DL 93/2025, art. 5.º, provides for the CO2 emissions avoided with renewable electricity in electric mobility to be given a value. People who use electric mobility and operators would benefit from tradable credits (títulos), which count towards the targets for renewables in fuels and transport.
+From 13 December 2026, DL 219-A/2026 creates **renewable electricity certificates (TdE)** (art. 17.º). They cover renewable electricity supplied to electric cars at publicly accessible chargers.
+
+- **The OPC receives them**, not the driver (art. 17.º, n.º 3). Charging at a charger that isn't publicly accessible, at home, in a building's garage or at another private charger, is also left out.
+- **How many**: each TdE represents 1 toe, a tonne of oil equivalent (n.º 1), but the law has 2 TdE issued for each toe of renewable electricity supplied (n.º 6). Each TdE is valid for 12 months from issue (n.º 7).
+- **How renewability is proved**: the OPC shows the ENSE that it cancelled GOs for the electricity supplied at its public chargers (n.º 4). The exception is a charger connected directly to renewable production, with no connection to the public grid and no GOs issued: then it all counts as renewable (n.º 5).
+- **How to apply**: the OPC registers on the Balcão Único da Energia, the energy one-stop portal, and keeps its renewable electricity data there (n.º 8). It reports to the ENSE, every quarter, the electricity supplied and its origin, by the end of the following month (art. 22.º, n.º 1, g), and n.º 2). Issuing carries a fee per certificate, updated every year; the amount is on the Balcão Único da Energia (art. 18.º).
+- **What they're for**: road fuel suppliers have renewables targets (art. 10.º) and can meet part of them by buying TdE from OPCs (art. 19.º). That's where income for the OPC could come from. The price isn't in the law: the parties negotiate it.
 
 :::aviso
-**There are no CO2 credits to sell yet.** The ordinance that creates them hasn't been published: in November 2026 it wasn't on the list of the DGEG, the energy authority. Until it is, nobody issues them, there's no price and no way to apply for them. Be wary of anyone who tells you otherwise.
+**Nobody knows yet whether the ENSE is issuing TdE, or what they trade for.** For today's situation, check the ENSE and the Balcão Único da Energia. Be wary of anyone promising you credits for charging your car.
 :::
 
-They aren't GOs. A GO proves where electricity comes from; these credits would count towards the transport targets.
+Don't confuse them with the CO2 certificates in DL 93/2025, art. 5.º, which is still in force: it provides tradeable certificates for people using renewable energy in electric mobility, under an ordinance (portaria). When checked on 6 November 2026, that ordinance wasn't on the DGEG's list, and DL 219-A/2026 doesn't say it replaces it. Without the ordinance, drivers get no certificate at all.
 
-## GO-PT auctions: the DGEG sells the GOs you've already paid for in your tariffs {#os-leiloes-go-pt}
+In the transport target, renewable electricity supplied to road vehicles counts four times its energy content (art. 13.º, n.º 2, b)). That's the country's sum for the EU, not money anyone receives.
+
+## GO-PT auctions: the DGEG sells the GOs you already paid for in tariffs {#os-leiloes-go-pt}
 
 ### Where the GOs come from {#de-onde-vem-as-go}
 
-A producer with a guaranteed tariff, other direct price support, an investment incentive, an energy purchase contract (contrato de aquisição de energia, CAE) or an agreement to terminate a CAE **must hand its GOs over to the DGEG**. Without that, it doesn't get paid (DL 84/2022, art. 28.º, n.º 9).
+Renewable electricity producers **must request** GOs for the energy they produce from the EEGO (DL 219-A/2026, art. 50.º, n.º 1). Small production and self-consumption listed in the law are exempt, for electricity fed in, up to 1 MW (n.º 11).
 
-Producers under a subsidised remuneration regime can't sell their GOs separately (n.º 5). The exception is the winners of grid injection capacity auctions, when their regime is a gain for the National Electricity System (SEN), which is checked periodically (n.os 6 a 8).
+A producer with direct price support, a legacy power purchase agreement (contrato de aquisição de energia, CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme deducts their market value. Without that, it doesn't get paid (n.º 8).
 
-In other words: the GOs from wind, hydro, solar and renewable thermal power that consumers already pay for through their tariffs belong to the SEN. The DGEG is the one that sells them.
+Producers on a subsidised remuneration scheme can't sell their GOs separately (n.º 5). The exceptions are those that acquired a grid injection capacity title, and cases where their scheme is a gain for the system, which is checked periodically (n.os 6 and 7).
+
+In other words: GOs from wind, hydro, solar and renewable thermal power that consumers already pay for through tariffs belong to the National Electricity System, and the DGEG sells them.
 
 ### How they work {#como-funcionam-os-leiloes}
 
-- **An electronic auction**, on the OMIP platform, held monthly, quarterly or every six months (Despacho n.º 6560-B/2021, n.º 1). In 2026 there are six a year, and in 2027 there are five.
-- **The call comes out at least 20 days ahead.** The DGEG publishes the date, the quantities per technology and production period (the "lots"), the reserve price, the participation costs and any restrictions (n.os 4 e 5).
-- **Only legal entities can take part**: registered with the EEGO, admitted as participants at OMIP and qualified with a financial guarantee up to two working days before the auction, under OMIP's rules. A private individual doesn't buy GOs at the auction.
-- **Results come out per lot**, at a marginal price. The EEGO transfers the GOs to the winners' accounts (Despacho, n.º 14), and OMIP publishes the history of the results.
-- **Running the auction has a cost.** OMIP and the supplier of last resort (CUR) get a fee per MWh awarded, capped at a percentage of the revenue (Despacho, n.os 11 e 12).
+- **Electronic auction** on the OMIP platform, monthly, quarterly or half-yearly (Despacho n.º 6560-B/2021, n.º 1). Since 2026 there are six a year, and in 2027 there are five.
+- **Notice at least 20 days ahead.** The DGEG publishes the date, the quantities by technology and production period (the "lots"), the reserve price, the participation costs and any restrictions (n.os 4 and 5).
+- **Only legal entities take part**: registered with the EEGO, admitted as OMIP participants and qualified with a financial guarantee up to two working days before the auction, under OMIP's rules. An individual can't buy GOs at auction.
+- **Results come out per lot**, at a marginal price. The EEGO transfers the GOs to the winner's account (Despacho, n.º 14), and OMIP publishes past results.
+- **Running the auction has a cost.** OMIP and the supplier of last resort (CUR) get a fee per MWh awarded, capped at a percentage of revenue (Despacho, n.os 11 and 12).
+
+The despacho was approved under the previous law. The new law keeps the auction (DL 219-A/2026, art. 50.º, n.º 9), but the rules may change: check the DGEG's latest notice and OMIP's rules.
 
 ### Where the money goes {#para-onde-vai-a-receita}
 
-The auctions' net result is **deducted from the extra costs of buying renewable electricity with guaranteed remuneration**, under ERSE's Tariff Regulation (DL 84/2022, art. 28.º, n.º 10; Despacho, n.º 13). Those extra costs go into the [grid access tariffs](/tarifas-de-acesso/#o-que-e-a-tar) that everyone pays. So the auction revenue lowers everyone's bill, a little.
+The auctions' net result is **deducted from the extra costs of buying renewable energy from producers**, under ERSE's Tariff Regulations (DL 219-A/2026, art. 50.º, n.º 9; Despacho, n.º 13). Those extra costs go into the [grid access tariffs](/tarifas-de-acesso/#o-que-e-a-tar) everyone pays. So auction revenue lowers everyone's bill, a little.
 
 How much it lowers a household's bill isn't known: no official per-customer figures are published.
 
-The revenue depends on the European GO price, not on the quantity, which stays steady from auction to auction. It peaked in 2023 and fell sharply in 2024 and 2025, when GO prices fell in Europe.
+Revenue depends on the European GO price, not on quantity, which is steady from auction to auction. It peaked in 2023 and fell sharply in 2024 and 2025, when GO prices fell across Europe.
 
 ### The numbers, auction by auction {#os-numeros-dos-leiloes}
 
-Here are the published results, the calendar of upcoming auctions and the cost of running them, with the source and the date. The yearly totals are a calculation made from OMIP's history (volume sold × marginal price of each lot), not an official figure. These figures are for understanding the market, not a recommendation to buy or sell GOs.
+Here are the published results, the schedule of upcoming auctions and the operating cost, with source and date. The yearly totals are a calculation on OMIP's history (volume sold × marginal price of each lot), not an official figure. They're numbers to understand the market, not a recommendation to buy or sell GOs.
 
 {{factos kind=mercado series=leiloes-go-pt}}
 
 ## Who issues, who regulates, who sells {#quem-faz-o-que}
 
-| Who | Role | Legal basis |
+| Who | Role | Basis |
 |---|---|---|
-| EEGO, the issuing body: REN on the mainland, EDA in the Azores, EEM in Madeira | Registers producers, issues, transfers and cancels GOs, audits installations | DL 15/2022, arts. 176.º e 294.º |
-| ERSE | Regulates the EEGO, approves its procedures manual and budget, sets the EEGO's fees, defines labelling | DL 15/2022, arts. 174.º, n.º 4, 178.º e 179.º; DL 84/2022, art. 28.º, n.º 11 |
-| DGEG | Receives the GOs from supported production and sells them at auction | DL 84/2022, art. 28.º, n.os 9 e 10 |
+| EEGO, the issuing body: REN on the mainland, EDA in the Azores, EEM in Madeira | Registers producers, issues, transfers and cancels GOs, audits installations, publishes a yearly report by 30 April | DL 15/2022, arts. 176.º and 294.º; DL 219-A/2026, art. 55.º, n.os 4 and 5 |
+| ERSE | Regulates the EEGO, approves its procedures manual and budget, sets its service prices, defines labelling and GO information for customers | DL 15/2022, arts. 174.º, n.º 4, 178.º and 179.º; DL 219-A/2026, art. 50.º, n.os 3 and 10 |
+| DGEG | Receives GOs from supported production and auctions them | DL 219-A/2026, arts. 50.º, n.os 8 and 9, and 51.º, n.º 11 |
 | OMIP | Runs the GO-PT auctions and manages participants' financial guarantees | Despacho n.º 6560-B/2021 |
-| SU Eletricidade (CUR) | Invoices and settles the auction revenue | Despacho n.º 6560-B/2021, n.º 13 |
-| ENSE | Supervises the EEGO | DL 84/2022, art. 33.º, n.º 5 |
+| SU Eletricidade (CUR) | Invoices and settles auction revenue | Despacho n.º 6560-B/2021, n.º 13 |
+| ENSE | Supervises the EEGO; issues TdE | DL 219-A/2026, arts. 55.º, n.º 3, and 17.º, n.º 2 |
 
-- **REN is the EEGO on a transitional basis.** The law provides for a tender for the EEGO licence, for a maximum of 10 years (DL 15/2022, arts. 175.º e 294.º). There hasn't been a tender yet.
-- **The EEGO's procedures manual** must comply with the EN 16325 standard (DL 15/2022, art. 174.º, n.º 4, as amended by DL 130/2026).
+- **The DGEG's and the ENSE's roles** under this decree-law pass to the Agência de Geologia e Energia when it succeeds them (DL 219-A/2026, art. 67.º; DL 58/2026).
+- **REN is the EEGO on a transitional basis.** The law provides for a tender for the EEGO licence, for at most 10 years (DL 15/2022, arts. 175.º and 294.º). There hasn't been one yet.
+- **The EEGO's procedures manual** must comply with standard EN 16325 (DL 15/2022, art. 174.º, n.º 4, as worded by DL 130/2026).
 - **To register and request GOs**, a producer uses the EEGO portal, at REN.
 
 ## Myths and mistakes {#mitos-e-enganos}
 
-- **"My car charged on renewable energy."** A GO doesn't prove that. It proves that the OPC or its supplier cancelled renewable GOs equal to your consumption, for the period they cover.
-- **"The GO is solar, so I charged on sunshine."** A GO covers a production period, not the hour you charged. At 3 in the morning, a solar GO is legal, but it doesn't say the sun was producing.
-- **"If I pay more for green, I'm funding new plants."** Not by itself. A GO from a decades-old dam is worth the same as one from a new solar park. For new production, it's a PPA with a new plant or self-consumption.
-- **"GOs are just paper."** They're the only legal instrument for proving origin on the bill, and they stop the same renewable energy from being sold twice as green (DL 84/2022, art. 28.º, n.os 3 e 4).
-- **"GOs count towards the country's renewable targets."** They don't (DL 84/2022, art. 28.º, n.º 2). They let the supplier prove the renewable share of its portfolio.
-- **"With panels at home, I need GOs for the car."** You don't: the energy you use at home is already yours. The GOs you can request are for the surplus you feed into the grid, and for a home they rarely pay off.
-- **"I can already sell my car's CO2 credits."** Not yet. They're in DL 93/2025, art. 5.º, but the ordinance that creates them hasn't been published. And they aren't GOs.
-- **"The rules are on the ENSE page."** ENSE's 2019 page on GOs is out of date: it cites DL 141/2010 and DL 23/2010. Since 2022, the basis is DL 84/2022 (arts. 28.º a 33.º) and DL 15/2022 (arts. 174.º a 179.º e 294.º).
+- **"My car charged on renewable energy."** The GO doesn't prove that. It proves the OPC or the supplier cancelled renewable GOs equal to your consumption, for the period they cover.
+- **"The GO is solar, so I charged on sunshine."** A GO covers a production period, not the hour you charged. At 3 a.m., a solar GO is legal, but it doesn't say the sun was shining.
+- **"Paying more for green funds new plants."** Not by itself. A GO from a decades-old dam is worth the same as one from a new solar farm. For new production, it's a PPA with a new plant, or self-consumption.
+- **"GOs are just paper."** They're the only legal way to prove origin on the bill, and they stop the same renewable energy being sold twice as green (DL 219-A/2026, art. 51.º, n.º 2).
+- **"GOs count towards the country's renewables targets."** They don't (Directive (EU) 2018/2001, art. 19.º, n.º 2). They let a supplier prove the renewable share of its mix.
+- **"I charge my car with green energy, so I get certificates."** No. The TdE in DL 219-A/2026 go to public charger operators. The certificates for users in DL 93/2025, art. 5.º, depend on an ordinance that, in November 2026, hadn't been published.
+- **"TdE and GOs are the same thing."** No. A GO proves where electricity came from; a TdE counts towards road fuels' renewables targets, and to get one, at a grid-connected charger, the OPC must first cancel GOs.
+- **"The rules are on the ENSE's page."** The ENSE's 2019 page on GOs is out of date: it cites DL 141/2010 and DL 23/2010. From 13 December 2026, the basis is DL 219-A/2026 (arts. 50.º to 55.º) and DL 15/2022 (arts. 174.º to 179.º and 294.º).
