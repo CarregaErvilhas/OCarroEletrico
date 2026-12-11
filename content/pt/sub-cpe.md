@@ -103,7 +103,7 @@ Por escalão:
 - **BT até 41,4 kVA.** Possível com a instalação principal em AT, MT, BTE ou BTN. Basta a caixa do contador. Os cabos que chegam ao contador têm no máximo 16 mm² em cobre ou 25 mm² em alumínio.
 - **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE. Além da caixa do contador, é preciso uma caixa para os transformadores de corrente e um **corte telecomandável** a jusante do contador, de preferência no armário do posto e acessível ao ORD. A E-REDES põe um equipamento de comunicação na caixa do contador; da tua parte ficam o relé de potência junto ao corte, a régua de bornes para o estado e para as ordens de abrir e fechar, e a polaridade. As caixas têm de poder ser seladas.
 - **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, armário de contagem junto dela e corte MT telecomandável.
-- **AT.** Caso a caso, entre o ORD e o cliente.
+- **AT.** Só com a instalação principal em AT, e caso a caso, entre o ORD e o cliente.
 
 :::aviso
 **Numa instalação em BTN, o sub-CPE fica-se pelos 41,4 kVA.** Para um sub-CPE acima disso, a instalação principal tem de estar em BTE, MT ou AT.
