@@ -36,7 +36,7 @@ Para a rede de carregamento, são quatro os pontos-chave:
 
 ## A partir de 2027, a wallbox nova tem de falar ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
 
-O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, a parte que diz que fichas e que comunicação entre o carro e o posto são obrigatórias. Aplica-se desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). O que conta é a data em que o posto é **instalado ou renovado**, não a data da compra. Renovar é trocar o equipamento no todo ou em grande parte. Os postos que já existem ficam com as normas antigas até serem renovados.
+O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, a parte que diz que fichas e que comunicação entre o carro e o posto são obrigatórias. Aplica-se desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). O que conta é a data em que o posto é **instalado ou renovado**, não a data da compra. Renovar é trocar o equipamento no todo ou em grande parte. Os postos que já existem ficam com as normas antigas até serem renovados, salvo a regra da categoria L até 3,7 kW, que não tem data.
 
 ### Fichas e tomadas {#fichas-e-tomadas}
 
@@ -54,7 +54,7 @@ Vale para os postos de ligeiros e pesados:
 - **Postos públicos instalados ou renovados desde 8-1-2026**: ISO 15118, partes 1 a 5. A 15118-2 é a que os carros de hoje usam.
 - **Postos públicos instalados ou renovados a partir de 1-1-2027**: também a ISO 15118-20. Se tiverem autenticação automática, como o Plug & Charge, têm de cumprir as duas, a 15118-2 e a 15118-20.
 - **Postos privados (casa, condomínio, empresa) instalados ou renovados a partir de 1-1-2027**: ISO 15118-20 na wallbox (modo 3) e no posto DC (modo 4). Para carregar pela tomada, em modo 2, basta a IEC 61851-1, sem ISO 15118.
-- **Postos que já existem não têm de ser trocados.** Os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) e os privados de modo 2 ficam isentos da ISO 15118. Um posto público instalado em 2026 cumpre as partes 1 a 5 e só precisa da 15118-20 se for renovado a partir de 1-1-2027.
+- **Postos que já existem não têm de ser trocados.** Os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) e os privados de modo 2 ficam isentos da ISO 15118. Um posto público instalado entre 8-1-2026 e 31-12-2026 cumpre as partes 1 a 5 e só precisa da 15118-20 se for renovado a partir de 1-1-2027.
 
 :::aviso
 **Comprar em 2026 e instalar em 2027 não te livra da regra nova.** Uma wallbox instalada a partir de 1-1-2027 tem de cumprir a ISO 15118-20, seja qual for a data da fatura. Se já tens em casa um modelo sem ela, a UVE lembra que tens até 31-12-2026 para o instalar.

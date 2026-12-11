@@ -3,7 +3,7 @@ title: "Sub-CPE: what E-REDES requires before fitting the meter"
 date: "2026-12-11"
 ---
 
-E-REDES has published the technical conditions for a sub-CPE, the charger's own meter. Whoever applies has to prepare the installation first.
+E-REDES has published the technical conditions for a sub-CPE, the internal delivery point, with its own meter, that separates the charger's consumption. Whoever applies has to prepare the installation first.
 
 - **4G coverage** where the meter goes. A basement may have none: check before you apply.
 - **On BTN**, a sub-CPE stops at 41.4 kVA.

@@ -100,7 +100,7 @@ A fiscalidade da frota e o carregamento em casa dos colaboradores estão em [emp
 
 O DL 219-A/2026 cria, a partir de 13 de dezembro de 2026, os **títulos de eletricidade renovável (TdE)** (art. 17.º). São títulos da eletricidade renovável fornecida a carros elétricos em postos acessíveis ao público.
 
-- **Quem recebe é o OPC**, não o condutor (art. 17.º, n.º 3). Quem carrega em casa, no condomínio ou num posto privado também fica de fora.
+- **Quem recebe é o OPC**, não o condutor (art. 17.º, n.º 3). Quem carrega num posto que não é acessível ao público, em casa, na garagem do prédio ou noutro posto privado, também fica de fora.
 - **Quantos**: cada TdE representa 1 tep, uma tonelada equivalente de petróleo (n.º 1), mas a lei manda emitir 2 TdE por cada tep de eletricidade renovável fornecido (n.º 6). Cada TdE vale 12 meses desde a emissão (n.º 7).
 - **Como se prova que é renovável**: o OPC apresenta à ENSE o cancelamento das GO da eletricidade fornecida nos seus postos públicos (n.º 4). A exceção é um posto ligado diretamente a uma produção renovável, sem ligação à rede pública e sem GO emitidas: aí conta toda como renovável (n.º 5).
 - **Como se pede**: o OPC regista-se no Balcão Único da Energia e mantém lá os dados da eletricidade renovável fornecida (n.º 8). Reporta à ENSE, por trimestre, a eletricidade fornecida e a sua origem, até ao fim do mês seguinte (art. 22.º, n.º 1, g), e n.º 2). A emissão paga uma taxa por título, atualizada todos os anos; o valor está no Balcão Único da Energia (art. 18.º).

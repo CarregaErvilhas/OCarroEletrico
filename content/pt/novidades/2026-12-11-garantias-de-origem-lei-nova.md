@@ -7,6 +7,6 @@ A partir de 13 de dezembro de 2026, as garantias de origem passam a seguir o DL 
 
 - **Títulos novos, mas não para o condutor**: os TdE são dos operadores dos postos públicos.
 - **Painéis em casa**: a lei não diz se tens de pedir GO da energia que consomes. Na dúvida, confirma na EEGO ou na DGEG.
-- **Rotulagem**: a ERSE tem 4 meses para regulamentar a informação das GO na fatura.
+- **Rotulagem**: a ERSE tem 4 meses para regulamentar a informação sobre as GO ao cliente.
 
 Tudo em [o que a garantia de origem prova](/garantias-de-origem/#a-lei-muda).

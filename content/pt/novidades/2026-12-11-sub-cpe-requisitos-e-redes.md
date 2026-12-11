@@ -3,7 +3,7 @@ title: "Sub-CPE: o que a E-REDES exige antes de pôr o contador"
 date: "2026-12-11"
 ---
 
-A E-REDES publicou as condições técnicas do sub-CPE, o contador próprio para o posto. Quem o pede tem de preparar a instalação antes.
+A E-REDES publicou as condições técnicas do sub-CPE, o ponto de entrega interno, com contador próprio, que separa o consumo do posto. Quem o pede tem de preparar a instalação antes.
 
 - **Rede 4G** no sítio do contador. Numa cave pode não haver: confirma antes de pedir.
 - **Em BTN**, o sub-CPE fica-se pelos 41,4 kVA.

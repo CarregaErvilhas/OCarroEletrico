@@ -100,7 +100,7 @@ Fleet taxation and charging at employees' homes are in [companies and fleets](/e
 
 From 13 December 2026, DL 219-A/2026 creates **renewable electricity certificates (TdE)** (art. 17.º). They cover renewable electricity supplied to electric cars at publicly accessible chargers.
 
-- **The OPC receives them**, not the driver (art. 17.º, n.º 3). Charging at home, in a condominium or at a private charger is also left out.
+- **The OPC receives them**, not the driver (art. 17.º, n.º 3). Charging at a charger that isn't publicly accessible, at home, in a building's garage or at another private charger, is also left out.
 - **How many**: each TdE represents 1 toe, a tonne of oil equivalent (n.º 1), but the law has 2 TdE issued for each toe of renewable electricity supplied (n.º 6). Each TdE is valid for 12 months from issue (n.º 7).
 - **How renewability is proved**: the OPC shows the ENSE that it cancelled GOs for the electricity supplied at its public chargers (n.º 4). The exception is a charger connected directly to renewable production, with no connection to the public grid and no GOs issued: then it all counts as renewable (n.º 5).
 - **How to apply**: the OPC registers on the Balcão Único da Energia, the energy one-stop portal, and keeps its renewable electricity data there (n.º 8). It reports to the ENSE, every quarter, the electricity supplied and its origin, by the end of the following month (art. 22.º, n.º 1, g), and n.º 2). Issuing carries a fee per certificate, updated every year; the amount is on the Balcão Único da Energia (art. 18.º).
@@ -120,7 +120,7 @@ In the transport target, renewable electricity supplied to road vehicles counts 
 
 Renewable electricity producers **must request** GOs for the energy they produce from the EEGO (DL 219-A/2026, art. 50.º, n.º 1). Small production and self-consumption listed in the law are exempt, for electricity fed in, up to 1 MW (n.º 11).
 
-A producer with direct price support, a power purchase agreement (CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme deducts their market value. Without that, it doesn't get paid (n.º 8).
+A producer with direct price support, a legacy power purchase agreement (contrato de aquisição de energia, CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme deducts their market value. Without that, it doesn't get paid (n.º 8).
 
 Producers on a subsidised remuneration scheme can't sell their GOs separately (n.º 5). The exceptions are those that acquired a grid injection capacity title, and cases where their scheme is a gain for the system, which is checked periodically (n.os 6 and 7).
 

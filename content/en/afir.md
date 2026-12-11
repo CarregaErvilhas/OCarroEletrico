@@ -36,7 +36,7 @@ For the charging network, there are four key points:
 
 ## From 2027, a new wallbox has to speak ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
 
-Delegated Regulation (EU) 2025/656 rewrote Annex II of AFIR, the part that sets which plugs and which car-to-charger communication are mandatory. It has applied since 8 January 2026 and applies directly in Portugal (art. 2.º). What counts is the date the charger is **installed or renovated**, not the purchase date. Renovating means replacing the equipment wholly or largely. Chargers that already exist keep the old standards until they are renovated.
+Delegated Regulation (EU) 2025/656 rewrote Annex II of AFIR, the part that sets which plugs and which car-to-charger communication are mandatory. It has applied since 8 January 2026 and applies directly in Portugal (art. 2.º). What counts is the date the charger is **installed or renovated**, not the purchase date. Renovating means replacing the equipment wholly or largely. Chargers that already exist keep the old standards until they are renovated, except for the category L rule up to 3.7 kW, which has no date.
 
 ### Plugs and sockets {#fichas-e-tomadas}
 
@@ -54,7 +54,7 @@ This applies to chargers for light and heavy vehicles:
 - **Public chargers installed or renovated since 8 January 2026**: ISO 15118, parts 1 to 5. 15118-2 is the one today's cars use.
 - **Public chargers installed or renovated from 1 January 2027**: ISO 15118-20 as well. If they offer automatic authentication, such as Plug & Charge, they must meet both, 15118-2 and 15118-20.
 - **Private chargers (home, condominium, company) installed or renovated from 1 January 2027**: ISO 15118-20 on the wallbox (mode 3) and on DC chargers (mode 4). For charging from a socket, in mode 2, IEC 61851-1 is enough, with no ISO 15118.
-- **Chargers that already exist don't have to be replaced.** Public ones installed before 8 January 2026 with basic communication (PWM) and private mode 2 ones are exempt from ISO 15118. A public charger installed in 2026 meets parts 1 to 5 and only needs 15118-20 if it is renovated from 1 January 2027.
+- **Chargers that already exist don't have to be replaced.** Public ones installed before 8 January 2026 with basic communication (PWM) and private mode 2 ones are exempt from ISO 15118. A public charger installed between 8 January and 31 December 2026 meets parts 1 to 5 and only needs 15118-20 if it is renovated from 1 January 2027.
 
 :::aviso
 **Buying in 2026 and installing in 2027 doesn't get you out of the new rule.** A wallbox installed from 1 January 2027 must meet ISO 15118-20, whatever the date on the invoice. If you already have a model without it at home, UVE points out you have until 31 December 2026 to install it.
