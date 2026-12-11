@@ -1,44 +1,51 @@
 ---
 title: "100 % renovável? O que a garantia de origem prova"
-description: "Uma garantia de origem prova a compra de energia renovável, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que ainda não existe."
+description: "Uma garantia de origem prova a compra de energia renovável, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que muda com a lei nova."
 source: "garantias-de-origem"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "eeb3ea25883f3b207ba2b94905a342b112a0af60376150277ec324550852bce8"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "7b71ed6244e6cd9ea925c647e0273a95c865c466041ff2d76f551ee4d926ab0a"
+updated: "2026-12-11"
 ---
 
-Uma garantia de origem (GO) prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova uma compra, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. Ainda assim, é o único instrumento legal para provar a origem na fatura.
+Uma garantia de origem (GO) prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova uma compra, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. A lei das GO muda a 13 de dezembro de 2026, com o DL 219-A/2026.
 
 :::essencial
 - **Para confirmar o "100 % renovável"**, vê o rótulo da oferta e o mix do comercializador na fatura e no site da ERSE. Num posto público, pergunta ao OPC de onde vêm as GO e de que período são.
 - **Cobrir o carro com GO sai barato**: ao preço dos leilões em Portugal, as GO para um ano de carregamentos custam muito pouco. Uma tarifa verde pode custar mais, porque o comercializador junta a sua margem.
-- **Os títulos de CO2 do carro elétrico ainda não existem**: estão no DL 93/2025, mas a portaria que os cria não saiu, e até lá não há quem os emita nem preço.
+- **Quem carrega o carro não recebe títulos.** Os novos títulos de eletricidade renovável (TdE) são para os operadores dos postos públicos, não para o condutor, nem para quem carrega em casa.
 :::
+
+## A lei muda a 13 de dezembro de 2026 {#a-lei-muda}
+
+A partir de 13 de dezembro de 2026 aplica-se o DL 219-A/2026, que transpõe a RED III (Diretiva (UE) 2023/2413) e revoga o DL 84/2022 (arts. 65.º, c), e 68.º). As regras das GO passam para os arts. 50.º a 55.º do DL 219-A/2026, e as da entidade emissora continuam no DL 15/2022 (arts. 174.º a 179.º e 294.º).
+
+Até 12 de dezembro de 2026 vale ainda o DL 84/2022 (arts. 28.º a 33.º). As GO já emitidas ao abrigo dele passam a seguir a lei nova a partir de 13 de dezembro de 2026 (DL 219-A/2026, art. 66.º, n.º 3).
 
 ## Uma GO prova uma compra, não o caminho da energia {#o-que-uma-go-prova}
 
-A garantia de origem é um documento eletrónico que prova ao cliente final que 1 MWh foi produzido a partir de fontes renováveis (DL 84/2022, art. 29.º, n.º 1). Serve para o comercializador provar a quota de renovável no seu cabaz, o conjunto de fontes da energia que vende.
+A garantia de origem é um documento eletrónico que prova ao cliente final que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Serve para o comercializador provar a quota de renovável no seu cabaz, o conjunto de fontes da energia que vende (art. 50.º, n.º 3).
 
 Quando o comercializador ou o operador do posto te vende energia renovável com GO, quer dizer isto: cancelou GO renováveis em quantidade igual ao teu consumo, no período que essas GO cobrem. Não quer dizer que o carro "carregou com energia solar".
 
 ### O que uma GO não prova {#o-que-uma-go-nao-prova}
 
 - **Que a central é nova.** Uma GO de uma barragem com décadas vale o mesmo que uma de um parque solar novo. Comprar GO não financia, por si só, nova produção renovável. Se é isso que queres (o que se chama adicionalidade), o caminho é um contrato com uma central nova, um PPA, ou o autoconsumo.
-- **Que a hora bate certo.** A GO cobre um período de produção, um mês por exemplo, e não a hora a que o carro carregou. Carregar às 3 da manhã com uma GO solar é legal, mas não quer dizer que o sol estivesse a produzir.
+- **Que a hora bate certo.** A GO cobre um período de produção. A lei nova permite que, na eletricidade, esse período seja o de liquidação de desvios do mercado (DL 219-A/2026, art. 51.º, n.º 4), mas não obriga, e a rotulagem não exige que a hora da GO coincida com a do consumo. Uma GO de um mês inteiro continua válida. Carregar às 3 da manhã com uma GO solar é legal, mas não quer dizer que o sol estivesse a produzir.
 
 Nada disto tira valor às GO. São o único instrumento legal para provar a origem na fatura, e evitam que a mesma energia renovável seja vendida duas vezes como verde.
 
 ### Uma GO por MWh, e só se usa uma vez {#uma-go-por-mwh}
 
-- **Cada MWh só pode ter uma GO** (art. 29.º, n.º 2).
-- **A GO pode ser vendida separada da energia** que a originou (art. 28.º, n.º 3). Nesse caso, essa energia já não pode ser contada como renovável no cabaz de quem a vende (n.º 4). É isto que evita a dupla contagem.
-- **Vale 12 meses** depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 29.º, n.º 5). Depois de usada para provar a origem, é cancelada (n.º 6).
-- **Não conta para as metas nacionais de renováveis** (art. 28.º, n.º 2).
-- **Vale entre países.** As GO emitidas noutros Estados-Membros são reconhecidas em Portugal, salvo suspeita fundada (art. 29.º, n.º 7). A REN está ligada à AIB, a associação europeia das entidades emissoras, o que permite importar e exportar GO.
+- **Cada MWh só pode ter uma GO** (DL 219-A/2026, art. 51.º, n.º 2).
+- **A GO pode ser vendida separada da energia** que a originou (art. 50.º, n.º 4). Nesse caso, quem produziu essa energia já não a pode apresentar como renovável. É isto que evita a dupla contagem.
+- **Vale 12 meses** depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As que caducam sem uso entram no cabaz energético residual (n.º 7).
+- **O cabaz residual** é o mix do país sem a parte coberta por GO canceladas (art. 2.º, q)). É o que fica para quem não prova nada com GO.
+- **Não conta para as metas nacionais de renováveis** (Diretiva (UE) 2018/2001, art. 19.º, n.º 2).
+- **Vale entre países.** As GO emitidas noutros Estados-Membros são reconhecidas em Portugal, salvo suspeita fundada (DL 219-A/2026, art. 51.º, n.º 9). A REN está ligada à AIB, a associação europeia das entidades emissoras, o que permite importar e exportar GO.
 
-Cada GO diz o tipo e a fonte, as datas de início e fim da produção e a instalação: identificação, local, tipo e capacidade (art. 29.º, n.º 4). Diz também se teve apoio ao investimento ou outro apoio, a data de entrada em serviço, o país e a entidade emissora, e traz um número único.
+Cada GO diz o tipo e a fonte, as datas de início e fim da produção e a instalação: identificação, local, tipo e capacidade (art. 51.º, n.º 4). Diz também se teve apoio ao investimento ou outro apoio, a data de entrada em serviço, o país e a entidade emissora, e traz um número único. As de instalações com menos de 50 kW podem ter informação simplificada (n.º 5).
 
-Também há GO de cogeração de elevada eficiência, de gases de origem renovável e de gases de baixo teor de carbono (arts. 30.º a 32.º).
+Também há GO de cogeração de elevada eficiência, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento.
 
 ## "100 % renovável": como confirmar {#como-confirmar}
 
@@ -59,7 +66,7 @@ O comercializador tem de dizer, na fatura ou na documentação que a acompanha, 
 - o mix do trimestre, o dos últimos quatro trimestres e o do ano anterior;
 - as emissões específicas do ano anterior e as de cada fatura.
 
-A ERSE publica o "mix base do sistema": é o que mostra um comercializador que não prova nada com GO. E tem um simulador de rotulagem.
+A ERSE publica o "mix base do sistema": é o que mostra um comercializador que não prova nada com GO. E tem um simulador de rotulagem. A lei nova dá à ERSE 4 meses, a contar de 13 de dezembro de 2026, para regulamentar a informação sobre GO ao cliente (DL 219-A/2026, art. 50.º, n.º 10). Até lá, valem as regras atuais.
 
 **Uma oferta "100 % renovável" só o é no rótulo se o comercializador tiver cancelado GO, ou usado contratos bilaterais físicos, para todo esse consumo.** Para confirmar, vê o rótulo da oferta e o mix do comercializador no site da ERSE e na fatura.
 
@@ -69,9 +76,13 @@ Muito pouco, ao preço dos leilões. A conta: o preço de uma GO por MWh, a divi
 
 Esse é o preço grossista em Portugal. Uma tarifa "verde" pode custar mais do que isso, porque o comercializador junta a sua margem.
 
-## Painéis em casa: a energia do carro já é tua {#autoconsumo}
+## Painéis em casa: GO do excedente, e uma zona cinzenta {#autoconsumo}
 
-Com autoconsumo, a energia que consomes em casa, incluindo a que vai para o carro, não precisa de GO: já é tua. O autoconsumidor pode pedir GO da eletricidade excedente que injeta na rede (DL 15/2022, art. 88.º, n.º 1, h)).
+O autoconsumidor pode pedir GO da eletricidade excedente que injeta na rede (DL 15/2022, art. 88.º, n.º 1, h)). Uma casa não é obrigada a pedi-las: essa obrigação não se aplica à eletricidade injetada por instalações do DL 15/2022 com 1 MW ou menos (DL 219-A/2026, art. 50.º, n.º 11).
+
+A energia que consomes em casa, incluindo a que vai para o carro, é uma zona cinzenta. A lei manda os produtores pedir GO de toda a energia que produzem (art. 50.º, n.º 1), e a isenção só fala da injetada. Não diz se uma casa tem de pedir GO da que consome. Na dúvida, confirma na EEGO ou na DGEG. Para usar essa energia em casa não precisas de GO: ela só serve para provar a origem a terceiros.
+
+Instalações com potência de injeção abaixo de 50 kW e comunidades de energia renovável podem pedir à EEGO um regime simplificado (art. 50.º, n.º 2). A lei não diz que fica mais barato.
 
 :::aviso
 **Faz as contas antes de pedir GO dos painéis.** Compara o custo de registo e os preços dos serviços da EEGO, a entidade que emite as GO, fixados pela ERSE, com o que rendem as GO dos MWh excedentes ao preço do último leilão. Para uma casa, com poucos MWh por ano, raramente compensa.
@@ -85,37 +96,49 @@ Uma empresa que reporta as emissões do consumo de eletricidade pelo método bas
 
 A fiscalidade da frota e o carregamento em casa dos colaboradores estão em [empresas e frotas](/empresas-e-frotas/).
 
-## Títulos de CO2: estão na lei, mas ainda não existem {#titulos-de-co2}
+## Títulos de eletricidade renovável: para os postos públicos, não para ti {#titulos-de-co2}
 
-O DL 93/2025, art. 5.º, prevê que as emissões de CO2 evitadas com eletricidade renovável na mobilidade elétrica possam ser valorizadas. Quem usa a mobilidade elétrica e os operadores beneficiariam de títulos transacionáveis, que contam para as metas de incorporação de renováveis nos combustíveis e nos transportes.
+O DL 219-A/2026 cria, a partir de 13 de dezembro de 2026, os **títulos de eletricidade renovável (TdE)** (art. 17.º). São títulos da eletricidade renovável fornecida a carros elétricos em postos acessíveis ao público.
+
+- **Quem recebe é o OPC**, não o condutor (art. 17.º, n.º 3). Quem carrega em casa, no condomínio ou num posto privado também fica de fora.
+- **Quantos**: cada TdE representa 1 tep, uma tonelada equivalente de petróleo (n.º 1), mas a lei manda emitir 2 TdE por cada tep de eletricidade renovável fornecido (n.º 6). Cada TdE vale 12 meses desde a emissão (n.º 7).
+- **Como se prova que é renovável**: o OPC apresenta à ENSE o cancelamento das GO da eletricidade fornecida nos seus postos públicos (n.º 4). A exceção é um posto ligado diretamente a uma produção renovável, sem ligação à rede pública e sem GO emitidas: aí conta toda como renovável (n.º 5).
+- **Como se pede**: o OPC regista-se no Balcão Único da Energia e mantém lá os dados da eletricidade renovável fornecida (n.º 8). Reporta à ENSE, por trimestre, a eletricidade fornecida e a sua origem, até ao fim do mês seguinte (art. 22.º, n.º 1, g), e n.º 2). A emissão paga uma taxa por título, atualizada todos os anos; o valor está no Balcão Único da Energia (art. 18.º).
+- **Para que serve**: os fornecedores de combustíveis rodoviários têm metas de renováveis (art. 10.º) e podem cumpri-las em parte comprando TdE aos OPC (art. 19.º). É daí que pode vir receita para o OPC. O preço não está na lei: negoceia-se entre as partes.
 
 :::aviso
-**Ainda não há títulos de CO2 para vender.** A portaria que os cria não foi publicada: em novembro de 2026 não estava na lista da DGEG. Até sair, não há quem os emita, nem preço, nem forma de os pedir. Desconfia de quem te garanta o contrário.
+**Ainda não se sabe se a ENSE já emite TdE, nem a que preço se transacionam.** Para o estado de hoje, vê a ENSE e o Balcão Único da Energia. Desconfia de quem te prometa créditos por carregares o carro.
 :::
 
-Não são GO. Uma GO prova a origem da eletricidade; estes títulos serviriam para as metas dos transportes.
+Não confundas com os títulos de CO2 do DL 93/2025, art. 5.º, que continua em vigor: prevê títulos transacionáveis para quem usa energia renovável na mobilidade elétrica, nos termos de uma portaria. Na verificação de 6 de novembro de 2026, essa portaria não estava na lista da DGEG, e o DL 219-A/2026 não diz que a substitui. Sem portaria, o condutor não tem título nenhum.
+
+Na meta dos transportes, a eletricidade renovável fornecida a veículos rodoviários conta quatro vezes o seu teor energético (art. 13.º, n.º 2, b)). É a conta do país perante a UE, não um valor que alguém receba.
 
 ## Leilões GO-PT: a DGEG vende as GO que já pagaste nas tarifas {#os-leiloes-go-pt}
 
 ### De onde vêm as GO {#de-onde-vem-as-go}
 
-Um produtor com tarifa garantida, outro apoio direto ao preço, incentivo ao investimento, contrato de aquisição de energia (CAE) ou acordo de cessação de CAE **tem de entregar as GO à DGEG**. Sem essa entrega, não recebe a remuneração (DL 84/2022, art. 28.º, n.º 9).
+Os produtores de eletricidade renovável **têm de pedir à EEGO** as GO da energia que produzem (DL 219-A/2026, art. 50.º, n.º 1). Ficam isentas as pequenas produções e o autoconsumo que a lei lista, na eletricidade injetada, até 1 MW (n.º 11).
 
-Os produtores com regime remuneratório bonificado não podem vender as GO à parte (n.º 5). A exceção são os vencedores dos leilões de capacidade de injeção, quando o regime deles constitui um ganho para o Sistema Elétrico Nacional (SEN), o que é verificado periodicamente (n.os 6 a 8).
+Um produtor com apoio direto ao preço, contrato de aquisição de energia (CAE) ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio desconta o valor de mercado delas. Sem isso, não recebe a remuneração (n.º 8).
 
-Ou seja: as GO da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas são do SEN. Quem as vende é a DGEG.
+Os produtores com regime remuneratório bonificado não podem vender as GO à parte (n.º 5). A exceção são os que adquiriram título de capacidade de injeção, e os casos em que o regime deles é um ganho para o sistema, o que é verificado periodicamente (n.os 6 e 7).
+
+Ou seja: as GO da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas são do Sistema Elétrico Nacional, e quem as vende é a DGEG.
 
 ### Como funcionam {#como-funcionam-os-leiloes}
 
-- **Leilão eletrónico**, na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Em 2026 são seis por ano, e em 2027 são cinco.
+- **Leilão eletrónico**, na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Desde 2026 são seis por ano, e em 2027 são cinco.
 - **Convocatória pelo menos 20 dias antes.** A DGEG publica a data, as quantidades por tecnologia e por período de produção (os "lotes"), o preço de reserva, os custos de participação e eventuais restrições (n.os 4 e 5).
 - **Só entram pessoas coletivas**, registadas na EEGO, admitidas como participantes no OMIP e qualificadas com garantia financeira até dois dias úteis antes do leilão, segundo as regras do OMIP. Um particular não compra GO no leilão.
 - **O resultado sai por lote**, com um preço marginal. A EEGO transfere as GO para a conta de quem ganhou (Despacho, n.º 14), e o OMIP publica o histórico dos resultados.
 - **Operar o leilão tem um custo.** O OMIP e o comercializador de último recurso (CUR) recebem uma retribuição por MWh adjudicado, com um teto em percentagem da receita (Despacho, n.os 11 e 12).
 
+O despacho foi aprovado ao abrigo da lei anterior. A lei nova mantém o leilão (DL 219-A/2026, art. 50.º, n.º 9), mas as regras podem mudar: vê a convocatória mais recente da DGEG e as regras do OMIP.
+
 ### Para onde vai o dinheiro {#para-onde-vai-a-receita}
 
-O resultado líquido dos leilões é **deduzido aos sobrecustos com a aquisição de eletricidade renovável com remuneração garantida**, nos termos do Regulamento Tarifário da ERSE (DL 84/2022, art. 28.º, n.º 10; Despacho, n.º 13). Esses sobrecustos entram nas [tarifas de acesso às redes](/tarifas-de-acesso/#o-que-e-a-tar), que todos pagam. Por isso, a receita dos leilões baixa, um pouco, a fatura de todos os consumidores.
+O resultado líquido dos leilões é **deduzido aos sobrecustos com a aquisição de energia renovável aos produtores**, nos termos dos Regulamentos Tarifários da ERSE (DL 219-A/2026, art. 50.º, n.º 9; Despacho, n.º 13). Esses sobrecustos entram nas [tarifas de acesso às redes](/tarifas-de-acesso/#o-que-e-a-tar), que todos pagam. Por isso, a receita dos leilões baixa, um pouco, a fatura de todos os consumidores.
 
 Quanto baixa a fatura de uma casa não se sabe: não há números oficiais publicados por cliente.
 
@@ -131,13 +154,14 @@ Aqui estão os resultados publicados, o calendário dos próximos leilões e o c
 
 | Quem | Papel | Base |
 |---|---|---|
-| EEGO, a entidade emissora: a REN no continente, a EDA nos Açores, a EEM na Madeira | Regista produtores, emite, transfere e cancela as GO, audita as instalações | DL 15/2022, arts. 176.º e 294.º |
-| ERSE | Regula a EEGO, aprova o manual de procedimentos e o orçamento, fixa os preços dos serviços da EEGO, define a rotulagem | DL 15/2022, arts. 174.º, n.º 4, 178.º e 179.º; DL 84/2022, art. 28.º, n.º 11 |
-| DGEG | Recebe as GO da produção apoiada e vende-as em leilão | DL 84/2022, art. 28.º, n.os 9 e 10 |
+| EEGO, a entidade emissora: a REN no continente, a EDA nos Açores, a EEM na Madeira | Regista produtores, emite, transfere e cancela as GO, audita as instalações, publica um relatório anual até 30 de abril | DL 15/2022, arts. 176.º e 294.º; DL 219-A/2026, art. 55.º, n.os 4 e 5 |
+| ERSE | Regula a EEGO, aprova o manual de procedimentos e o orçamento, fixa os preços dos serviços da EEGO, define a rotulagem e a informação das GO ao cliente | DL 15/2022, arts. 174.º, n.º 4, 178.º e 179.º; DL 219-A/2026, art. 50.º, n.os 3 e 10 |
+| DGEG | Recebe as GO da produção apoiada e vende-as em leilão | DL 219-A/2026, arts. 50.º, n.os 8 e 9, e 51.º, n.º 11 |
 | OMIP | Opera os leilões GO-PT e gere as garantias financeiras dos participantes | Despacho n.º 6560-B/2021 |
 | SU Eletricidade (CUR) | Fatura e liquida as receitas dos leilões | Despacho n.º 6560-B/2021, n.º 13 |
-| ENSE | Fiscaliza a EEGO | DL 84/2022, art. 33.º, n.º 5 |
+| ENSE | Fiscaliza a EEGO; emite os TdE | DL 219-A/2026, arts. 55.º, n.º 3, e 17.º, n.º 2 |
 
+- **As funções da DGEG e da ENSE** neste decreto-lei passam para a Agência de Geologia e Energia quando esta lhes suceder (DL 219-A/2026, art. 67.º; DL 58/2026).
 - **A REN é EEGO a título transitório.** A lei prevê um concurso para a licença de EEGO, por um máximo de 10 anos (DL 15/2022, arts. 175.º e 294.º). Ainda não houve concurso.
 - **O manual de procedimentos da EEGO** tem de cumprir a norma EN 16325 (DL 15/2022, art. 174.º, n.º 4, na redação do DL 130/2026).
 - **Para se registar e pedir GO**, um produtor usa o portal da EEGO, na REN.
@@ -147,8 +171,8 @@ Aqui estão os resultados publicados, o calendário dos próximos leilões e o c
 - **"O meu carro carregou com energia renovável."** A GO não prova isso. Prova que o OPC ou o comercializador cancelou GO renováveis em quantidade igual ao teu consumo, no período que elas cobrem.
 - **"A GO é solar, por isso carreguei com sol."** A GO cobre um período de produção, não a hora da carga. Às 3 da manhã, uma GO solar é legal, mas não diz que o sol estivesse a produzir.
 - **"Se pago mais por verde, financio centrais novas."** Não por si só. Uma GO de uma barragem com décadas vale o mesmo que a de um parque solar novo. Para nova produção, é um PPA com uma central nova ou o autoconsumo.
-- **"As GO são só papel."** São o único instrumento legal para provar a origem na fatura, e impedem que a mesma energia renovável seja vendida duas vezes como verde (DL 84/2022, art. 28.º, n.os 3 e 4).
-- **"As GO contam para as metas de renováveis do país."** Não contam (DL 84/2022, art. 28.º, n.º 2). Servem para o comercializador provar a quota de renovável no seu cabaz.
-- **"Com painéis em casa, preciso de GO para o carro."** Não precisas: a energia que consomes em casa já é tua. As GO que podes pedir são as do excedente que injetas na rede, e numa casa raramente compensam.
-- **"Já posso vender os títulos de CO2 do meu carro."** Ainda não. Estão no DL 93/2025, art. 5.º, mas a portaria que os cria não saiu. E não são GO.
-- **"As regras estão na página da ENSE."** A página da ENSE sobre GO, de 2019, está desatualizada: cita o DL 141/2010 e o DL 23/2010. Desde 2022, a base é o DL 84/2022 (arts. 28.º a 33.º) e o DL 15/2022 (arts. 174.º a 179.º e 294.º).
+- **"As GO são só papel."** São o único instrumento legal para provar a origem na fatura, e impedem que a mesma energia renovável seja vendida duas vezes como verde (DL 219-A/2026, art. 51.º, n.º 2).
+- **"As GO contam para as metas de renováveis do país."** Não contam (Diretiva (UE) 2018/2001, art. 19.º, n.º 2). Servem para o comercializador provar a quota de renovável no seu cabaz.
+- **"Carrego o carro com energia verde, por isso recebo títulos."** Não. Os TdE do DL 219-A/2026 são do OPC dos postos públicos. Os títulos para utilizadores do DL 93/2025, art. 5.º, dependem de uma portaria que, em novembro de 2026, não tinha saído.
+- **"TdE e GO são a mesma coisa."** Não. A GO prova a origem da eletricidade; o TdE serve para as metas de renováveis dos combustíveis rodoviários, e para o receber o OPC tem primeiro de cancelar GO.
+- **"As regras estão na página da ENSE."** A página da ENSE sobre GO, de 2019, está desatualizada: cita o DL 141/2010 e o DL 23/2010. A partir de 13 de dezembro de 2026, a base é o DL 219-A/2026 (arts. 50.º a 55.º) e o DL 15/2022 (arts. 174.º a 179.º e 294.º).

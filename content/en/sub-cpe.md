@@ -2,9 +2,9 @@
 title: "A contract just for the car: when a sub-CPE pays off"
 description: "A sub-CPE gives a charger its own meter, code and contract, with no second connection. It's optional. Who asks, how, what it costs, what changes in a building."
 source: "sub-cpe"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "10700426db7da76c1934d7aad2dd6366f6bca9873c8bf41643079d96922c1658"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "e4fe6b25d75c870da4ca1cff8f935e0ddf95d67a0144019b9871f0ba6b500a3f"
+updated: "2026-12-11"
 ---
 
 A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the apartment building, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.
@@ -60,32 +60,56 @@ You don't ask as an owner in the building: the request belongs to the charger's 
 
 If there's a dispute with the condominium or the installation's account holder, get legal support.
 
-## How to ask for one, in eight steps {#como-se-pede}
+## How to ask for one, in nine steps {#como-se-pede}
 
-The process runs at the ORD, but whoever asks is the one who drives it. Follow this order.
+The process runs through the DSO (ORD), but whoever asks has to push it along. This is E-REDES's order; with another DSO, check.
 
-1. **Check that it fits.** The installation is permanent, isn't only for electric mobility, and has a charger. The internal meter goes downstream of the main one, not in series.
-2. **Get written authorisation** from the account holder of the grid-connected installation. Without it, the request goes nowhere.
-3. **Submit the request to the ORD**, on its online portal or at a service point. At E-REDES, the grid operator, it's called a submetering request (pedido de submedição, PSUB). The documents come right after this list.
-4. **Pay the regulated price** for the request and the meter. According to E-REDES, it's calculated from the voltage level of the secondary installation.
-5. **The ORD creates the sub-CPE and fits the meter**, within two months of the request at most, as long as it has access to the installation (GMLDD, art. 11.º-A, n.º 7). According to E-REDES, the secondary installation gets a new code.
-6. **Certify the installation** with the DGEG, the energy authority, or a certification body. It's mandatory, and it's up to you.
-7. **Sign a supply contract** with the supplier the sub-CPE's holder chooses. The contract stays at the same voltage level as the main installation.
-8. **Up and running**: readings every quarter of an hour, data for each contract holder and a separate bill for the sub-CPE.
+1. **Check it fits.** The installation is permanent, isn't only for electric mobility, and has a charging point. The internal meter sits downstream of the main one, not in series. Look at the [technical requirements](/sub-cpe/#requisitos-tecnicos-da-ligacao) now, especially 4G coverage and, above 41.4 kVA, the remote-controlled switch.
+2. **Get written authorisation** from the holder of the installation connected to the grid. Without it, the request goes nowhere.
+3. **Prepare the installation** before the request: the meter box and whatever else the tier requires. That's the applicant's job, not the DSO's (GMLDD, art. 11.º-A, n.º 4).
+4. **Send the request to the DSO**, online or at a service point. At E-REDES it's called a sub-metering request (PSUB). The documents are listed below.
+5. **Pay the regulated price** for the request and the meter. According to E-REDES, it's calculated from the voltage level of the secondary installation.
+6. **The DSO assigns the sub-CPE**, a new code for the secondary installation.
+7. **Certify the installation** with the DGEG or a certification body, once the sub-CPE has been assigned. It's mandatory, and it's on you.
+8. **Sign a supply contract** with the supplier the sub-CPE holder chooses. The contract stays at the same voltage level as the main installation. At E-REDES, this contract is what triggers the order to install the meter and connect the point.
+9. **It goes live**: quarter-hourly readings, data for each contract holder and a separate bill for the sub-CPE.
 
-Two months is the only deadline the law sets, and it's only for the meter. From step 3 to step 6, not everything is the ORD's: adapting the installation and certifying it are up to whoever asks, and they're usually what holds things up. The contract with the supplier runs separately too.
+The DSO has at most two months to install the meter, counted from the request, as long as it has access to the installation and the meter sits downstream of the main one, not in series (GMLDD, art. 11.º-A, n.º 7). But in E-REDES's order the meter only goes in after the supply contract: ask the DSO when the clock starts. Preparing the installation and certifying it are the applicant's job, and they're usually what slows things down.
 
 ### What to bring to the request {#documentos}
 
-According to E-REDES's submetering conditions, the usual paperwork is:
+According to E-REDES, the usual documents are:
 
-- identification of whoever is asking, and the main installation's CPE;
-- the maximum power wanted and the voltage level of the submetering connection;
-- the installation's single-line diagram;
-- the main installation holder's statement authorising the internal delivery point;
-- photos of where the meter will go.
+- the applicant's identification and the CPE of the main installation;
+- the maximum power wanted and the voltage level of the sub-metering connection;
+- the single-line diagram of the installation;
+- a statement from the holder of the main installation authorising the internal delivery point;
+- photos of where you want the meter.
 
-Above 41.4 kVA, add a technical description of the equipment, including the remote-controlled cut-off. This is E-REDES's practice and paperwork, not law, and it can change.
+Above 41.4 kVA, add a technical description of the equipment, including the specifications of the remote-controlled switch. This is E-REDES practice and documentation, not law, and it can change.
+
+## Before the meter arrives: what E-REDES requires {#requisitos-tecnicos-da-ligacao}
+
+E-REDES sets technical conditions for each tier of sub-metering connection. These are the grid operator's rules, not law, and another DSO may have its own. The installation has to be ready before the meter arrives.
+
+At every tier:
+
+- the meter box or cabinet is accessible to the DSO and labelled with the sub-CPE, marked visibly and permanently;
+- **there has to be 4G mobile coverage** where the meter goes. A basement or underground car park may have none: check before you apply;
+- the installation follows the low-voltage technical rules (RTIEBT) and the [DGEG technical guide](/instalacao-eletrica/), or the safety rules for substations and transformer stations at MV and HV.
+
+By tier:
+
+- **LV up to 41.4 kVA.** Possible with the main installation at HV, MV, BTE or BTN. A meter box is enough. Cables into the meter are at most 16 mm² copper or 25 mm² aluminium.
+- **LV above 41.4 kVA and up to 630 kVA.** Only with the main installation at HV, MV or BTE. Besides the meter box, you need a box for the current transformers and a **remote-controlled switch** downstream of the meter, preferably in the charger's cabinet and accessible to the DSO. E-REDES puts a communication device in the meter box; you provide the power relay next to the switch, the terminal strip for its status and for the open and close commands, and the polarity. The boxes must be sealable.
+- **MV.** Only at 10, 15 or 30 kV, and only with the main installation at HV or MV. A metering cell approved by E-REDES, a metering cabinet next to it and a remote-controlled MV switch.
+- **HV.** Case by case, between the DSO and the customer.
+
+:::aviso
+**On a BTN installation, the sub-CPE stops at 41.4 kVA.** For a fast charger on a sub-CPE, the main installation has to be on BTE, MV or HV.
+:::
+
+The remote-controlled switch above 41.4 kVA is the technical side of the [non-payment rule](/sub-cpe/#falta-de-pagamento): the DSO has to be able to cut the internal point remotely.
 
 ## What it costs: the meter has a regulated price, the rest is a quote {#quanto-custa}
 
@@ -134,6 +158,8 @@ Installations that already existed when the regulation came into force have up t
 
 ## Myths and mistakes {#mitos-e-enganos}
 
+- **"There's no signal in the garage, but the meter is E-REDES's problem."** No. 4G coverage where the meter goes is an E-REDES connection condition, and the applicant has to provide it.
+- **"I'm on BTN and want a 50 kVA sub-CPE for a fast charger."** At E-REDES, above 41.4 kVA a sub-CPE is only possible with the main installation on BTE, MV or HV.
 - **"I'll get a sub-CPE to have more power at the charger."** It doesn't work that way. Power is still limited by the main connection (Regulamento n.º 7/2026, art. 99.º). More power takes an upgrade.
 - **"The sub-CPE is the MOBI.E meter."** It isn't. It's a delivery point of the electricity sector, with its own CPE.
 - **"From 2027, a sub-CPE is mandatory."** It isn't. ERSE frames it as an option. What ends on 31 December 2027 is the transition period of the EGME model.

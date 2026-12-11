@@ -2,9 +2,9 @@
 title: "Carregar em casa: a tomada chega? O condomínio pode recusar?"
 description: "Tomada doméstica ou wallbox, quem instala, que papéis pedir e os cinco casos em que o condomínio se pode opor. Com a lei à vista."
 source: "carregar-em-casa"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "44357bb889e0c4f164a0ec301a75bda43ccdc462ff5655bc59e190ff30428e12"
-updated: "2026-11-07"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
+updated: "2026-12-11"
 ---
 
 Podes carregar o carro numa tomada doméstica, e a lei deixa. Se carregas todos os dias, uma wallbox num circuito próprio é mais rápida e mais segura. E num prédio o lugar é teu: o condomínio é avisado, não dá licença, e só se pode opor em cinco casos contados.
@@ -50,6 +50,7 @@ A wallbox carrega mais depressa e com mais segurança do que a tomada doméstica
 - **O carregador de bordo manda.** Vai de 3,7 kW, comum nos híbridos plug-in, até 22 kW, segundo a UVE. Vê o da versão exata do teu carro antes de escolher: uma wallbox mais potente do que ele não carrega mais depressa.
 - **Trifásica só com contrato trifásico.** Uma wallbox trifásica num contrato monofásico obriga a mudar o contrato.
 - **Mais potência contratada é mais custo fixo** na fatura todos os meses. Se o ramal da casa ou do prédio tem potência disponível, basta pedir ao comercializador de eletricidade. Se não tem, o reforço é obra da E-REDES, e pode sair caro. Num prédio, segundo a UVE, paga-o o condómino que o pede, salvo acordo com o condomínio.
+- **Wallbox instalada a partir de 1-1-2027? Tem de cumprir a ISO 15118-20.** Diz o Regulamento Delegado (UE) 2025/656. Conta a data da instalação ou da renovação, não a da compra, e as wallboxes que já estão instaladas não têm de ser trocadas. Carregar pela tomada, em modo 2, só exige a IEC 61851-1. [O que muda em 2027 e como confirmar antes de comprar](/afir/#normas-obrigatorias-dos-pontos-de-carregamento).
 - **Proteção contra correntes contínuas.** Uma wallbox com tomada ou cabo Tipo 2 precisa de um diferencial do tipo B, ou de um do tipo A ou F com detetor de corrente contínua, a não ser que a própria wallbox já traga essa proteção. Confirma com o instalador.
 
 ### Carregador portátil ou wallbox? {#carregador-portatil-ou-wallbox}

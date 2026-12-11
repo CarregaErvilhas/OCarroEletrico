@@ -2,9 +2,9 @@
 title: "Um contrato só para o carro: quando compensa o sub-CPE"
 description: "O sub-CPE dá ao posto contador, código e contrato próprios, sem segunda ligação. É opcional. Quem o pede, como, quanto custa e o que muda no condomínio."
 source: "sub-cpe"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "10700426db7da76c1934d7aad2dd6366f6bca9873c8bf41643079d96922c1658"
-updated: "2026-11-08"
+sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
+sourceSha: "e4fe6b25d75c870da4ca1cff8f935e0ddf95d67a0144019b9871f0ba6b500a3f"
+updated: "2026-12-11"
 ---
 
 O sub-CPE é um contador com código e contrato de eletricidade próprios para o posto de carregamento, dentro da instalação que já existe: a casa, o prédio, a empresa. É opcional, e compensa quando queres escolher o comercializador e a potência do posto e ter uma fatura à parte. Se só queres dividir a conta com o condomínio, um acordo entre as partes chega, e muitas vezes é o mais simples.
@@ -60,32 +60,56 @@ Não pedes como condómino: o pedido é do OPC ou do DPC do posto (Guia de Medi�
 
 Se houver conflito com o condomínio ou com o titular da instalação, procura apoio jurídico.
 
-## Como se pede, em oito passos {#como-se-pede}
+## Como se pede, em nove passos {#como-se-pede}
 
-O processo corre no ORD, mas quem o empurra é quem pede. Segue esta ordem.
+O processo corre no ORD, mas quem o empurra é quem pede. Esta é a ordem da E-REDES; noutro ORD, confirma.
 
-1. **Confirma que cabe.** A instalação é permanente, não é só para a mobilidade elétrica e tem um posto de carregamento. O contador interno fica a jusante do principal, não em série.
+1. **Confirma que cabe.** A instalação é permanente, não é só para a mobilidade elétrica e tem um posto de carregamento. O contador interno fica a jusante do principal, não em série. Vê já os [requisitos técnicos](/sub-cpe/#requisitos-tecnicos-da-ligacao), sobretudo a rede 4G e, acima de 41,4 kVA, o corte telecomandável.
 2. **Obtém a autorização escrita** do titular da instalação ligada à rede. Sem ela, o pedido não anda.
-3. **Faz o pedido ao ORD**, no balcão digital ou num ponto de atendimento. Na E-REDES chama-se pedido de submedição (PSUB). Os documentos vêm já a seguir.
-4. **Paga o preço regulado** do pedido e do contador. Segundo a E-REDES, é calculado pelo nível de tensão da instalação secundária.
-5. **O ORD cria o sub-CPE e instala o contador**, no máximo dois meses depois do pedido, se tiver acesso à instalação (GMLDD, art. 11.º-A, n.º 7). Segundo a E-REDES, a instalação secundária recebe um código novo.
-6. **Certifica a instalação** junto da DGEG ou de uma entidade certificadora. É obrigatório, e é contigo.
-7. **Contrata o fornecimento** com o comercializador que o titular do sub-CPE escolher. O contrato fica no mesmo nível de tensão da instalação principal.
-8. **Começa a funcionar**: leituras de quarto em quarto de hora, dados para o titular de cada contrato e uma fatura do sub-CPE à parte.
+3. **Prepara a instalação** antes do pedido: a caixa do contador e o resto que o escalão exige. É trabalho de quem pede, não do ORD (GMLDD, art. 11.º-A, n.º 4).
+4. **Faz o pedido ao ORD**, no balcão digital ou num ponto de atendimento. Na E-REDES chama-se pedido de submedição (PSUB). Os documentos vêm já a seguir.
+5. **Paga o preço regulado** do pedido e do contador. Segundo a E-REDES, é calculado pelo nível de tensão da instalação secundária.
+6. **O ORD atribui o sub-CPE**, um código novo para a instalação secundária.
+7. **Certifica a instalação** junto da DGEG ou de uma entidade certificadora, já com o sub-CPE atribuído. É obrigatório, e é contigo.
+8. **Contrata o fornecimento** com o comercializador que o titular do sub-CPE escolher. O contrato fica no mesmo nível de tensão da instalação principal. Na E-REDES, é este contrato que dá a ordem para instalar o contador e ligar o ponto.
+9. **Começa a funcionar**: leituras de quarto em quarto de hora, dados para o titular de cada contrato e uma fatura do sub-CPE à parte.
 
-Dois meses é o único prazo que a lei fixa, e é só para o contador. Do passo 3 ao 6, nem tudo é do ORD: a adaptação da instalação e a certificação são de quem pede, e costumam ser o que atrasa o processo. O contrato com o comercializador também corre por fora.
+O ORD tem no máximo dois meses para instalar o contador, a contar do pedido, desde que tenha acesso à instalação e o contador fique a jusante do principal, sem estar em série (GMLDD, art. 11.º-A, n.º 7). Mas, na ordem da E-REDES, o contador só entra depois do contrato com o comercializador: pergunta ao ORD a partir de quando conta o prazo. A preparação da instalação e a certificação são de quem pede, e costumam ser o que atrasa o processo.
 
 ### O que levar ao pedido {#documentos}
 
-Segundo as condições de submedição da E-REDES, a documentação habitual é esta:
+Segundo a E-REDES, a documentação habitual é esta:
 
 - a identificação de quem pede e o CPE da instalação principal;
 - a potência máxima pretendida e o nível de tensão da ligação de submedição;
 - o esquema unifilar da instalação;
 - a declaração do titular da instalação principal a autorizar o ponto de entrega interno;
-- fotografias do local do contador.
+- fotografias do local onde queres o contador.
 
-Acima de 41,4 kVA, junta-se uma memória descritiva com os equipamentos, incluindo o corte telecomandável. Isto é prática e documentação da E-REDES, não lei, e pode mudar.
+Acima de 41,4 kVA, junta-se uma memória descritiva com os equipamentos, incluindo as características do corte telecomandável. Isto é prática e documentação da E-REDES, não lei, e pode mudar.
+
+## Antes de o contador chegar: o que a E-REDES exige {#requisitos-tecnicos-da-ligacao}
+
+A E-REDES fixa condições técnicas por escalão da ligação de submedição. São regras do operador de rede, não lei, e outro ORD pode ter as suas. A instalação tem de estar pronta antes de o contador chegar.
+
+Em todos os escalões:
+
+- a caixa ou o armário do contador fica acessível ao ORD e identificado com o sub-CPE, marcado de forma visível e que não se apague;
+- **tem de haver rede móvel 4G** no sítio do contador. Numa cave ou garagem subterrânea pode não haver: confirma antes de pedir;
+- a instalação segue as regras técnicas de baixa tensão (RTIEBT) e o [guia técnico da DGEG](/instalacao-eletrica/), ou o regulamento de segurança de subestações e postos de transformação em MT e AT.
+
+Por escalão:
+
+- **BT até 41,4 kVA.** Possível com a instalação principal em AT, MT, BTE ou BTN. Basta a caixa do contador. Os cabos que chegam ao contador têm no máximo 16 mm² em cobre ou 25 mm² em alumínio.
+- **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE. Além da caixa do contador, é preciso uma caixa para os transformadores de corrente e um **corte telecomandável** a jusante do contador, de preferência no armário do posto e acessível ao ORD. A E-REDES põe um equipamento de comunicação na caixa do contador; da tua parte ficam o relé de potência junto ao corte, a régua de bornes para o estado e para as ordens de abrir e fechar, e a polaridade. As caixas têm de poder ser seladas.
+- **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, armário de contagem junto dela e corte MT telecomandável.
+- **AT.** Caso a caso, entre o ORD e o cliente.
+
+:::aviso
+**Numa instalação em BTN, o sub-CPE fica-se pelos 41,4 kVA.** Para um carregador rápido num sub-CPE, a instalação principal tem de estar em BTE, MT ou AT.
+:::
+
+O corte telecomandável acima de 41,4 kVA é o lado técnico da regra da [falta de pagamento](/sub-cpe/#falta-de-pagamento): o ORD tem de conseguir cortar o ponto interno à distância.
 
 ## Quanto custa: o contador tem preço regulado, o resto é orçamento {#quanto-custa}
 
@@ -134,6 +158,8 @@ As instalações que já existiam quando o regulamento entrou em vigor têm até
 
 ## Mitos e enganos {#mitos-e-enganos}
 
+- **"Na garagem não há rede, mas o contador é da E-REDES, eles resolvem."** Não. A rede 4G no local do contador é condição de ligação da E-REDES, e é quem pede que a tem de garantir.
+- **"Tenho BTN e quero um sub-CPE de 50 kVA para um carregador rápido."** Na E-REDES, acima de 41,4 kVA o sub-CPE só é possível com a instalação principal em BTE, MT ou AT.
 - **"Vou pedir um sub-CPE para ter mais potência no posto."** Não dá. A potência continua limitada pela ligação principal (Regulamento n.º 7/2026, art. 99.º). Para mais potência, é preciso reforço.
 - **"O sub-CPE é o contador da MOBI.E."** Não é. É um ponto de entrega do setor elétrico, com CPE próprio.
 - **"A partir de 2027 é obrigatório ter sub-CPE."** Não é. A ERSE enquadra-o como opção. O que acaba a 31-12-2027 é o período transitório do modelo da EGME.
