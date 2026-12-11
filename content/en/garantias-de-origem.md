@@ -38,7 +38,7 @@ None of this makes GOs worthless. They are the only legal way to prove origin on
 
 - **Each MWh can have only one GO** (DL 219-A/2026, art. 51.º, n.º 2).
 - **A GO can be sold separately from the energy** that produced it (art. 50.º, n.º 4). Then whoever produced that energy can no longer present it as renewable. That's what prevents double counting.
-- **It's valid for 12 months** after the MWh is produced, and must be cancelled within 6 months of expiring (art. 51.º, n.º 6). Once used to prove origin, it's cancelled (n.º 8). Those that expire unused go into the residual mix (n.º 7).
+- **It can be traded for 12 months** after the MWh is produced, and must be cancelled within 6 months of expiring (art. 51.º, n.º 6). Once used to prove origin, it's cancelled (n.º 8). Those that expire unused go into the residual mix (n.º 7).
 - **The residual mix** is the country's mix minus the part covered by cancelled GOs (art. 2.º, q)). It's what's left for anyone who proves nothing with GOs.
 - **It doesn't count towards national renewables targets** (Directive (EU) 2018/2001, art. 19.º, n.º 2).
 - **It works across borders.** GOs issued in other Member States are recognised in Portugal, unless there are well-founded doubts (DL 219-A/2026, art. 51.º, n.º 9). REN is linked to the AIB, the European association of issuing bodies, which lets GOs be imported and exported.
@@ -174,5 +174,5 @@ Here are the published results, the schedule of upcoming auctions and the operat
 - **"GOs are just paper."** They're the only legal way to prove origin on the bill, and they stop the same renewable energy being sold twice as green (DL 219-A/2026, art. 51.º, n.º 2).
 - **"GOs count towards the country's renewables targets."** They don't (Directive (EU) 2018/2001, art. 19.º, n.º 2). They let a supplier prove the renewable share of its mix.
 - **"I charge my car with green energy, so I get certificates."** No. The TdE in DL 219-A/2026 go to public charger operators. The certificates for users in DL 93/2025, art. 5.º, depend on an ordinance that, in November 2026, hadn't been published.
-- **"TdE and GOs are the same thing."** No. A GO proves where electricity came from; a TdE counts towards road fuels' renewables targets, and to get one the OPC must first cancel GOs.
+- **"TdE and GOs are the same thing."** No. A GO proves where electricity came from; a TdE counts towards road fuels' renewables targets, and to get one, at a grid-connected charger, the OPC must first cancel GOs.
 - **"The rules are on the ENSE's page."** The ENSE's 2019 page on GOs is out of date: it cites DL 141/2010 and DL 23/2010. From 13 December 2026, the basis is DL 219-A/2026 (arts. 50.º to 55.º) and DL 15/2022 (arts. 174.º to 179.º and 294.º).

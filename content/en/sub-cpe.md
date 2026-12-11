@@ -94,7 +94,7 @@ E-REDES sets technical conditions for each tier of sub-metering connection. Thes
 
 At every tier:
 
-- the meter box or cabinet is accessible to the DSO and labelled with the sub-CPE, marked visibly and permanently;
+- the meter box or cabinet is accessible to the DSO; once the sub-CPE is assigned, and before the meter arrives, label it with that code, visibly and permanently;
 - **there has to be 4G mobile coverage** where the meter goes. A basement or underground car park may have none: check before you apply;
 - the installation follows the low-voltage technical rules (RTIEBT) and the [DGEG technical guide](/instalacao-eletrica/), or the safety rules for substations and transformer stations at MV and HV.
 
@@ -106,7 +106,7 @@ By tier:
 - **HV.** Case by case, between the DSO and the customer.
 
 :::aviso
-**On a BTN installation, the sub-CPE stops at 41.4 kVA.** For a fast charger on a sub-CPE, the main installation has to be on BTE, MV or HV.
+**On a BTN installation, the sub-CPE stops at 41.4 kVA.** For a sub-CPE above that, the main installation has to be on BTE, MV or HV.
 :::
 
 The remote-controlled switch above 41.4 kVA is the technical side of the [non-payment rule](/sub-cpe/#falta-de-pagamento): the DSO has to be able to cut the internal point remotely.

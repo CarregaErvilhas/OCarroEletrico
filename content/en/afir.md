@@ -40,7 +40,7 @@ Delegated Regulation (EU) 2025/656 rewrote Annex II of AFIR, the part that sets 
 
 ### Plugs and sockets {#fichas-e-tomadas}
 
-For chargers installed or renovated since 8 January 2026:
+For chargers installed or renovated since 8 January 2026, with one exception: the category L rule up to 3.7 kW has no date.
 
 - **AC, light vehicles, normal power**: at least a `Type 2` socket or connector. An AC charger up to 3.7 kW built for mode 2 charging may have just a household socket.
 - **High-power AC**: a `Type 2` connector on the charger's cable. A socket alone isn't enough.

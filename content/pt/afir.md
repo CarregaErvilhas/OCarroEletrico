@@ -40,7 +40,7 @@ O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, a parte que 
 
 ### Fichas e tomadas {#fichas-e-tomadas}
 
-Para os postos instalados ou renovados desde 8-1-2026:
+Para os postos instalados ou renovados desde 8-1-2026, com uma exceção: a regra da categoria L até 3,7 kW não tem data.
 
 - **AC, ligeiros, potência normal**: pelo menos tomada ou conector `Tipo 2`. Um posto AC até 3,7 kW feito para carregar em modo 2 pode ter só uma tomada doméstica.
 - **AC de alta potência**: conector `Tipo 2` no cabo do posto. Uma tomada sozinha não chega.

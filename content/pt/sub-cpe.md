@@ -94,7 +94,7 @@ A E-REDES fixa condições técnicas por escalão da ligação de submedição. 
 
 Em todos os escalões:
 
-- a caixa ou o armário do contador fica acessível ao ORD e identificado com o sub-CPE, marcado de forma visível e que não se apague;
+- a caixa ou o armário do contador fica acessível ao ORD; quando o sub-CPE for atribuído, e antes de o contador chegar, identifica-a com ele, de forma visível e que não se apague;
 - **tem de haver rede móvel 4G** no sítio do contador. Numa cave ou garagem subterrânea pode não haver: confirma antes de pedir;
 - a instalação segue as regras técnicas de baixa tensão (RTIEBT) e o [guia técnico da DGEG](/instalacao-eletrica/), ou o regulamento de segurança de subestações e postos de transformação em MT e AT.
 
@@ -106,7 +106,7 @@ Por escalão:
 - **AT.** Caso a caso, entre o ORD e o cliente.
 
 :::aviso
-**Numa instalação em BTN, o sub-CPE fica-se pelos 41,4 kVA.** Para um carregador rápido num sub-CPE, a instalação principal tem de estar em BTE, MT ou AT.
+**Numa instalação em BTN, o sub-CPE fica-se pelos 41,4 kVA.** Para um sub-CPE acima disso, a instalação principal tem de estar em BTE, MT ou AT.
 :::
 
 O corte telecomandável acima de 41,4 kVA é o lado técnico da regra da [falta de pagamento](/sub-cpe/#falta-de-pagamento): o ORD tem de conseguir cortar o ponto interno à distância.

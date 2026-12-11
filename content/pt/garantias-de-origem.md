@@ -38,7 +38,7 @@ Nada disto tira valor às GO. São o único instrumento legal para provar a orig
 
 - **Cada MWh só pode ter uma GO** (DL 219-A/2026, art. 51.º, n.º 2).
 - **A GO pode ser vendida separada da energia** que a originou (art. 50.º, n.º 4). Nesse caso, quem produziu essa energia já não a pode apresentar como renovável. É isto que evita a dupla contagem.
-- **Vale 12 meses** depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As que caducam sem uso entram no cabaz energético residual (n.º 7).
+- **Pode ser transacionada durante 12 meses** depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As que caducam sem uso entram no cabaz energético residual (n.º 7).
 - **O cabaz residual** é o mix do país sem a parte coberta por GO canceladas (art. 2.º, q)). É o que fica para quem não prova nada com GO.
 - **Não conta para as metas nacionais de renováveis** (Diretiva (UE) 2018/2001, art. 19.º, n.º 2).
 - **Vale entre países.** As GO emitidas noutros Estados-Membros são reconhecidas em Portugal, salvo suspeita fundada (DL 219-A/2026, art. 51.º, n.º 9). A REN está ligada à AIB, a associação europeia das entidades emissoras, o que permite importar e exportar GO.
@@ -174,5 +174,5 @@ Aqui estão os resultados publicados, o calendário dos próximos leilões e o c
 - **"As GO são só papel."** São o único instrumento legal para provar a origem na fatura, e impedem que a mesma energia renovável seja vendida duas vezes como verde (DL 219-A/2026, art. 51.º, n.º 2).
 - **"As GO contam para as metas de renováveis do país."** Não contam (Diretiva (UE) 2018/2001, art. 19.º, n.º 2). Servem para o comercializador provar a quota de renovável no seu cabaz.
 - **"Carrego o carro com energia verde, por isso recebo títulos."** Não. Os TdE do DL 219-A/2026 são do OPC dos postos públicos. Os títulos para utilizadores do DL 93/2025, art. 5.º, dependem de uma portaria que, em novembro de 2026, não tinha saído.
-- **"TdE e GO são a mesma coisa."** Não. A GO prova a origem da eletricidade; o TdE serve para as metas de renováveis dos combustíveis rodoviários, e para o receber o OPC tem primeiro de cancelar GO.
+- **"TdE e GO são a mesma coisa."** Não. A GO prova a origem da eletricidade; o TdE serve para as metas de renováveis dos combustíveis rodoviários, e para o receber, num posto ligado à rede, o OPC tem primeiro de cancelar GO.
 - **"As regras estão na página da ENSE."** A página da ENSE sobre GO, de 2019, está desatualizada: cita o DL 141/2010 e o DL 23/2010. A partir de 13 de dezembro de 2026, a base é o DL 219-A/2026 (arts. 50.º a 55.º) e o DL 15/2022 (arts. 174.º a 179.º e 294.º).
