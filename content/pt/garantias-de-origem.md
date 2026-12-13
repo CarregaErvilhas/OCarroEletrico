@@ -1,13 +1,13 @@
 ---
 title: "100 % renovável? O que a garantia de origem prova"
-description: "Uma garantia de origem prova a origem renovável do que foi produzido, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que muda com a lei nova."
+description: "Uma garantia de origem renovável prova a origem do que foi produzido, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que muda com a lei nova."
 source: "garantias-de-origem"
 sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
 sourceSha: "6b0f352035a1c0894f3977e5d7aa41dcc7ca5379e638f24e1e0aeec33bd9273a"
 updated: "2026-12-13"
 ---
 
-Uma garantia de origem (GO) prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova a origem da produção, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. A lei das GO muda a 13 de dezembro de 2026, com o DL 219-A/2026.
+Uma garantia de origem (GO) renovável prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova a origem da produção, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. A lei das GO muda a 13 de dezembro de 2026, com o DL 219-A/2026.
 
 :::essencial
 - **Para confirmar o "100 % renovável"**, vê o rótulo da oferta e o mix do comercializador na fatura e no site da ERSE. Num posto público, pergunta ao OPC de onde vêm as GO e de que período são.

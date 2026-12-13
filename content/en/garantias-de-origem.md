@@ -7,7 +7,7 @@ sourceSha: "6b0f352035a1c0894f3977e5d7aa41dcc7ca5379e638f24e1e0aeec33bd9273a"
 updated: "2026-12-13"
 ---
 
-A guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how a supplier shows, on the bill, that the energy is green. It proves where production came from, not a flow: it doesn't say that this electricity reached your car, that it was produced at the hour you charged, or that the plant is new. The law on GOs changes on 13 December 2026, with DL 219-A/2026.
+A renewable guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how a supplier shows, on the bill, that the energy is green. It proves where production came from, not a flow: it doesn't say that this electricity reached your car, that it was produced at the hour you charged, or that the plant is new. The law on GOs changes on 13 December 2026, with DL 219-A/2026.
 
 :::essencial
 - **To check "100% renewable"**, look at the offer's label and the supplier's mix on the bill and on the ERSE website. At a public charger, ask the operator (OPC) where its GOs come from and which period they cover.
