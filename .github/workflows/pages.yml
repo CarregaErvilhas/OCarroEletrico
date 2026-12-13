@@ -23,7 +23,7 @@ jobs:
           submodules: true
       - run: scripts/check.py --no-build
       - run: scripts/build.py --out _site
-      - run: python3 brand/check.py --against _site grupo fonts
+      - run: python3 brand/check.py --against _site grupo fonts vizinho
       - run: scripts/check_links.py --site _site --no-external
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

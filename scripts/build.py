@@ -814,6 +814,8 @@ class Site:
         # The group's shared files, at the paths this site serves them from.
         shutil.copytree(oce.BRAND / "grupo", self.out / "grupo")
         shutil.copytree(oce.BRAND / "fonts", self.out / "fonts")
+        for name in ("vizinho.js", "vizinho.css", "group.json"):
+            shutil.copy2(oce.BRAND / name, self.out / name)
         for lang in oce.LANGS:
             for slug in self.pages[lang]:
                 self.article(lang, slug)
