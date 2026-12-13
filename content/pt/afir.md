@@ -43,7 +43,7 @@ O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, a parte que 
 Para os postos instalados ou renovados desde 8-1-2026, com uma exceção: a regra da categoria L até 3,7 kW não tem data.
 
 - **AC, ligeiros, potência normal**: pelo menos tomada ou conector `Tipo 2`. Um posto AC até 3,7 kW feito para carregar em modo 2 pode ter só uma tomada doméstica.
-- **AC de alta potência**: conector `Tipo 2` no cabo do posto. Uma tomada sozinha não chega.
+- **AC de alta potência, ligeiros**: conector `Tipo 2` no cabo do posto. Uma tomada sozinha não chega.
 - **DC, ligeiros**: pelo menos `CCS` (Combo 2).
 - **Motos, ciclomotores e quadriciclos** (categoria L), em postos públicos reservados a eles: até 3,7 kW AC, `Tipo 3A` ou tomada doméstica, regra que no texto não tem data; acima de 3,7 kW AC, `Tipo 2`; em DC, `CCS`.
 

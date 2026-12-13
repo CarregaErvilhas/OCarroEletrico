@@ -1,13 +1,13 @@
 ---
 title: "100% renewable? What a guarantee of origin proves"
-description: "A guarantee of origin proves a purchase of renewable energy, not what reached your car. How to read the green label, what it costs and what the new law changes."
+description: "A guarantee of origin proves where production came from, not what reached your car. How to read the green label, what it costs and what the new law changes."
 source: "garantias-de-origem"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "7b71ed6244e6cd9ea925c647e0273a95c865c466041ff2d76f551ee4d926ab0a"
-updated: "2026-12-11"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "6b0f352035a1c0894f3977e5d7aa41dcc7ca5379e638f24e1e0aeec33bd9273a"
+updated: "2026-12-13"
 ---
 
-A guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how a supplier shows, on the bill, that the energy is green. It proves a purchase, not a flow: it doesn't say that this electricity reached your car, that it was produced at the hour you charged, or that the plant is new. The law on GOs changes on 13 December 2026, with DL 219-A/2026.
+A renewable guarantee of origin (garantia de origem, GO) proves that 1 MWh was produced from renewable sources, and it's how a supplier shows, on the bill, that the energy is green. It proves where production came from, not a flow: it doesn't say that this electricity reached your car, that it was produced at the hour you charged, or that the plant is new. The law on GOs changes on 13 December 2026, with DL 219-A/2026.
 
 :::essencial
 - **To check "100% renewable"**, look at the offer's label and the supplier's mix on the bill and on the ERSE website. At a public charger, ask the operator (OPC) where its GOs come from and which period they cover.
@@ -21,9 +21,9 @@ From 13 December 2026, DL 219-A/2026 applies. It transposes RED III (Directive (
 
 Until 12 December 2026, DL 84/2022 (arts. 28.º to 33.º) still applies. GOs already issued under it follow the new law from 13 December 2026 (DL 219-A/2026, art. 66.º, n.º 3).
 
-## A GO proves a purchase, not the energy's path {#o-que-uma-go-prova}
+## A GO proves where production came from, not the energy's path {#o-que-uma-go-prova}
 
-A guarantee of origin is an electronic document that proves to the final customer that 1 MWh was produced from renewable sources (DL 219-A/2026, art. 51.º, n.º 1). It lets a supplier prove the renewable share of its mix, the set of sources behind the energy it sells (art. 50.º, n.º 3).
+A guarantee of origin is an electronic document that certifies energy production. It lets the supplier tell customers where what it sells comes from, but it doesn't prove the physical origin of the energy they receive. For electricity, a renewable GO proves that 1 MWh was produced from renewable sources (DL 219-A/2026, art. 51.º, n.º 1). It lets a supplier prove the renewable share of its mix, the set of sources behind the energy it sells (art. 50.º, n.º 3).
 
 When the supplier or the charger operator sells you renewable energy backed by GOs, it means this: it cancelled renewable GOs equal to your consumption, for the period those GOs cover. It doesn't mean your car "charged on solar power".
 
@@ -45,7 +45,7 @@ None of this makes GOs worthless. They are the only legal way to prove origin on
 
 Each GO states the type and source, the start and end dates of production and the installation: identification, location, type and capacity (art. 51.º, n.º 4). It also states whether it had investment or other support, the date it entered service, the country and the issuing body, and carries a unique number. Those from installations under 50 kW may carry simplified information (n.º 5).
 
-There are also GOs for high-efficiency cogeneration, low-carbon gases, renewable gases (including renewable hydrogen) and heating and cooling.
+There are also GOs for high-efficiency cogeneration, which prove that origin but not that the energy is renewable, low-carbon gases, renewable gases (including renewable hydrogen) and heating and cooling.
 
 ## "100% renewable": how to check {#como-confirmar}
 
@@ -120,7 +120,7 @@ In the transport target, renewable electricity supplied to road vehicles counts 
 
 Renewable electricity producers **must request** GOs for the energy they produce from the EEGO (DL 219-A/2026, art. 50.º, n.º 1). Small production and self-consumption listed in the law are exempt, for electricity fed in, up to 1 MW (n.º 11).
 
-A producer with direct price support, a legacy power purchase agreement (contrato de aquisição de energia, CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme deducts their market value. Without that, it doesn't get paid (n.º 8).
+A producer with direct price support, a legacy power purchase agreement (contrato de aquisição de energia, CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme must have another mechanism that takes their market value into account. Without one of the two, it doesn't get paid (n.º 8).
 
 Producers on a subsidised remuneration scheme can't sell their GOs separately (n.º 5). The exceptions are those that acquired a grid injection capacity title, and cases where their scheme is a gain for the system, which is checked periodically (n.os 6 and 7).
 

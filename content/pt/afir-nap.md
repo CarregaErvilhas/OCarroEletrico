@@ -2,9 +2,9 @@
 title: "NAP: que dados os postos têm de publicar, e como lá chegam"
 description: "O Ponto de Acesso Nacional sem rodeios: o que o AFIR obriga os OPC a publicar, como os dados chegam à EADME e como se lê o NAP português."
 source: "afir-nap"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "11a89e96e44a17c638c579f325252883ce702772b2f2f7d4fe7f7fd419a65843"
-updated: "2026-11-08"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
+updated: "2026-12-13"
 ---
 
 Cada Estado-membro tem um Ponto de Acesso Nacional (NAP), onde se publicam os dados dos postos de carregamento: onde estão, que fichas têm, se estão livres e quanto custam. O AFIR obriga os OPC, quem opera os postos públicos e semipúblicos, a pôr lá esses dados. Em Portugal, o NAP é gerido pelo IMT-IP e alimentado pela MOBI.E, que recebe os dados dos OPC como EADME.
@@ -118,7 +118,7 @@ As classes de potência do AFIR (anexo III) são as do reporte: até 22 kW é po
 - **Acesso**: aberto, com chave ou com contrato formal, conforme o NAP.
 - **Hierarquia típica**: site (o local) → EVSE (o ponto de carregamento) → conector.
 
-A [documentação e os schemas da versão 3](https://datex2.eu) estão no sítio do DATEX II. Há também o [portal DATEX@NAPs](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
+A [documentação e os schemas da versão 3](https://datex2.eu) estão no sítio do DATEX II. Há também o [portal de consulta dos NAPs em DATEX II](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
 
 ## Mitos e enganos {#mitos-e-enganos}
 
