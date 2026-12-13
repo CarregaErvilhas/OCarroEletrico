@@ -2,9 +2,9 @@
 title: "Carregar na rua: como pagar, quanto demora e a quem reclamar"
 description: "Posto normal ou rápido, os dois modelos de pagamento até 2027, o ad hoc sem contrato, a fila, as fichas e o que fazer quando o posto falha."
 source: "carregamento-publico"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "cea6be4d4ee931fd8055ae0adeb65a8ed935fc37d414de768fee41852f96a6db"
-updated: "2026-11-22"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
+updated: "2026-12-13"
 ---
 
 Para carregar na rua chega um cartão ou uma app, e nos postos instalados ou renovados nem isso: têm de aceitar pagamento ad hoc, sem contrato. Até 31-12-2027 convivem dois modelos, o antigo, da MOBI.E, e o novo, do DL 93/2025, e o preço e a fatura mudam de um para o outro. Se o posto falhar, quem responde é o OPC, a empresa que o opera, não a MOBI.E.

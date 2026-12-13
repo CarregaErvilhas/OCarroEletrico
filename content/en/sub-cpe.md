@@ -2,9 +2,9 @@
 title: "A contract just for the car: when a sub-CPE pays off"
 description: "A sub-CPE gives a charger its own meter, code and contract, with no second connection. It's optional. Who asks, how, what it costs, what changes in a building."
 source: "sub-cpe"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "e4fe6b25d75c870da4ca1cff8f935e0ddf95d67a0144019b9871f0ba6b500a3f"
-updated: "2026-12-11"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "972ab68f0317d8f64faec0f52285efc6ac3bd0cf0655ae0b250c6c323b80c5a3"
+updated: "2026-12-13"
 ---
 
 A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the apartment building, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.
@@ -101,9 +101,11 @@ At every tier:
 By tier:
 
 - **LV up to 41.4 kVA.** Possible with the main installation at HV, MV, BTE or BTN (normal low voltage). A meter box is enough. Cables into the meter are at most 16 mm² copper or 25 mm² aluminium.
-- **LV above 41.4 kVA and up to 630 kVA.** Only with the main installation at HV, MV or BTE. Besides the meter box, you need a box for the current transformers and a **remote-controlled switch** downstream of the meter, preferably in the charger's cabinet and accessible to the DSO. E-REDES puts a communication device in the meter box; you provide the power relay next to the switch, the terminal strip for its status and for the open and close commands, and the polarity. The boxes must be sealable.
-- **MV.** Only at 10, 15 or 30 kV, and only with the main installation at HV or MV. A metering cell approved by E-REDES, a metering cabinet next to it and a remote-controlled MV switch connected to E-REDES equipment.
-- **HV.** Only with the main installation at HV, and case by case, between the DSO and the customer: space for current and voltage transformers, a metering cabinet and a remote-controlled switch.
+- **LV above 41.4 kVA and up to 630 kVA.** Only with the main installation at HV, MV or BTE. Besides the meter box, you need a box for the current transformers and a **remote-controlled switch** downstream of the meter, preferably in the charger's cabinet and accessible to the DSO. The boxes must be sealable.
+- **MV.** Only at 10, 15 or 30 kV, and only with the main installation at HV or MV. A metering cell approved by E-REDES, which must be sealable, a metering cabinet next to it and a remote-controlled MV switch downstream of the cell, preferably on the MV floor and accessible to the DSO.
+- **HV.** Only with the main installation at HV. Space for current and voltage transformers, with sealable secondary terminals, a metering cabinet and a remote-controlled switch downstream of the transformers, preferably on the HV floor and accessible to the DSO. Other configurations can be agreed case by case between E-REDES and the developer.
+
+At LV above 41.4 kVA, at MV and at HV, the switch is controlled remotely. E-REDES puts a communication device in the meter box, with two inputs to read the switch's status and two outputs to open and close it. You provide the power relay next to the switch, which isolates the control circuit, the terminal strip in the meter box for its status and for the open and close commands, and the polarity.
 
 :::aviso
 **On a BTN installation, the sub-CPE stops at 41.4 kVA.** For a sub-CPE above that, the main installation has to be on BTE, MV or HV.

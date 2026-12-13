@@ -2,9 +2,9 @@
 title: "Um contrato só para o carro: quando compensa o sub-CPE"
 description: "O sub-CPE dá ao posto contador, código e contrato próprios, sem segunda ligação. É opcional. Quem o pede, como, quanto custa e o que muda no condomínio."
 source: "sub-cpe"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "e4fe6b25d75c870da4ca1cff8f935e0ddf95d67a0144019b9871f0ba6b500a3f"
-updated: "2026-12-11"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "972ab68f0317d8f64faec0f52285efc6ac3bd0cf0655ae0b250c6c323b80c5a3"
+updated: "2026-12-13"
 ---
 
 O sub-CPE é um contador com código e contrato de eletricidade próprios para o posto de carregamento, dentro da instalação que já existe: a casa, o prédio, a empresa. É opcional, e compensa quando queres escolher o comercializador e a potência do posto e ter uma fatura à parte. Se só queres dividir a conta com o condomínio, um acordo entre as partes chega, e muitas vezes é o mais simples.
@@ -101,9 +101,11 @@ Em todos os escalões:
 Por escalão:
 
 - **BT até 41,4 kVA.** Possível com a instalação principal em AT, MT, BTE ou BTN (baixa tensão normal). Basta a caixa do contador. Os cabos que chegam ao contador têm no máximo 16 mm² em cobre ou 25 mm² em alumínio.
-- **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE. Além da caixa do contador, é preciso uma caixa para os transformadores de corrente e um **corte telecomandável** a jusante do contador, de preferência no armário do posto e acessível ao ORD. A E-REDES põe um equipamento de comunicação na caixa do contador; da tua parte ficam o relé de potência junto ao corte, a régua de bornes para o estado e para as ordens de abrir e fechar, e a polaridade. As caixas têm de poder ser seladas.
-- **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, armário de contagem junto dela e corte MT telecomandável ligado ao equipamento da E-REDES.
-- **AT.** Só com a instalação principal em AT, e caso a caso, entre o ORD e o cliente: espaço para transformadores de corrente e de tensão, armário de contagem e corte telecomandável.
+- **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE. Além da caixa do contador, é preciso uma caixa para os transformadores de corrente e um **corte telecomandável** a jusante do contador, de preferência no armário do posto e acessível ao ORD. As caixas têm de poder ser seladas.
+- **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, que tem de poder ser selada, armário de contagem junto dela e corte MT telecomandável a jusante da cela, de preferência no andar MT e acessível ao ORD.
+- **AT.** Só com a instalação principal em AT. Espaço para transformadores de corrente e de tensão, com bornes secundários que possam ser selados, armário de contagem e corte telecomandável a jusante dos transformadores, de preferência no andar AT e acessível ao ORD. Outras configurações podem ser acordadas caso a caso entre a E-REDES e o promotor.
+
+Em BT acima de 41,4 kVA, em MT e em AT, o corte comanda-se à distância. A E-REDES põe um equipamento de comunicação na caixa do contador, com duas entradas para ler o estado do corte e duas saídas para o abrir e fechar. Da tua parte ficam o relé de potência junto ao corte, que isola o comando, a régua de bornes na caixa do contador para o estado e para as ordens de abrir e fechar, e a polaridade.
 
 :::aviso
 **Numa instalação em BTN, o sub-CPE fica-se pelos 41,4 kVA.** Para um sub-CPE acima disso, a instalação principal tem de estar em BTE, MT ou AT.

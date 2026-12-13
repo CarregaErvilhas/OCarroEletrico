@@ -1,13 +1,13 @@
 ---
 title: "100 % renovável? O que a garantia de origem prova"
-description: "Uma garantia de origem prova a compra de energia renovável, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que muda com a lei nova."
+description: "Uma garantia de origem prova a origem renovável do que foi produzido, não o que chegou ao carro. Como ler o rótulo verde, quanto custa e o que muda com a lei nova."
 source: "garantias-de-origem"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "7b71ed6244e6cd9ea925c647e0273a95c865c466041ff2d76f551ee4d926ab0a"
-updated: "2026-12-11"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "6b0f352035a1c0894f3977e5d7aa41dcc7ca5379e638f24e1e0aeec33bd9273a"
+updated: "2026-12-13"
 ---
 
-Uma garantia de origem (GO) prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova uma compra, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. A lei das GO muda a 13 de dezembro de 2026, com o DL 219-A/2026.
+Uma garantia de origem (GO) prova que 1 MWh foi produzido a partir de fontes renováveis, e é com ela que um comercializador mostra, na fatura, que a energia é verde. Prova a origem da produção, não um fluxo: não diz que foi essa eletricidade que chegou ao teu carro, nem que foi produzida à hora a que carregaste, nem que a central é nova. A lei das GO muda a 13 de dezembro de 2026, com o DL 219-A/2026.
 
 :::essencial
 - **Para confirmar o "100 % renovável"**, vê o rótulo da oferta e o mix do comercializador na fatura e no site da ERSE. Num posto público, pergunta ao OPC de onde vêm as GO e de que período são.
@@ -21,9 +21,9 @@ A partir de 13 de dezembro de 2026 aplica-se o DL 219-A/2026, que transpõe a RE
 
 Até 12 de dezembro de 2026 vale ainda o DL 84/2022 (arts. 28.º a 33.º). As GO já emitidas ao abrigo dele passam a seguir a lei nova a partir de 13 de dezembro de 2026 (DL 219-A/2026, art. 66.º, n.º 3).
 
-## Uma GO prova uma compra, não o caminho da energia {#o-que-uma-go-prova}
+## Uma GO prova a origem da produção, não o caminho da energia {#o-que-uma-go-prova}
 
-A garantia de origem é um documento eletrónico que prova ao cliente final que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Serve para o comercializador provar a quota de renovável no seu cabaz, o conjunto de fontes da energia que vende (art. 50.º, n.º 3).
+A garantia de origem é um documento eletrónico que certifica a produção de energia. Serve para o fornecedor informar o cliente da origem do que vende, mas não prova a origem física da energia que lhe chega. Na eletricidade, uma GO renovável prova que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Serve para o comercializador provar a quota de renovável no seu cabaz, o conjunto de fontes da energia que vende (art. 50.º, n.º 3).
 
 Quando o comercializador ou o operador do posto te vende energia renovável com GO, quer dizer isto: cancelou GO renováveis em quantidade igual ao teu consumo, no período que essas GO cobrem. Não quer dizer que o carro "carregou com energia solar".
 
@@ -45,7 +45,7 @@ Nada disto tira valor às GO. São o único instrumento legal para provar a orig
 
 Cada GO diz o tipo e a fonte, as datas de início e fim da produção e a instalação: identificação, local, tipo e capacidade (art. 51.º, n.º 4). Diz também se teve apoio ao investimento ou outro apoio, a data de entrada em serviço, o país e a entidade emissora, e traz um número único. As de instalações com menos de 50 kW podem ter informação simplificada (n.º 5).
 
-Também há GO de cogeração de elevada eficiência, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento.
+Também há GO de cogeração de elevada eficiência, que provam essa origem mas não que a energia seja renovável, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento.
 
 ## "100 % renovável": como confirmar {#como-confirmar}
 
@@ -120,7 +120,7 @@ Na meta dos transportes, a eletricidade renovável fornecida a veículos rodovi�
 
 Os produtores de eletricidade renovável **têm de pedir à EEGO** as GO da energia que produzem (DL 219-A/2026, art. 50.º, n.º 1). Ficam isentas as pequenas produções e o autoconsumo que a lei lista, na eletricidade injetada, até 1 MW (n.º 11).
 
-Um produtor com apoio direto ao preço, contrato de aquisição de energia (CAE) ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio desconta o valor de mercado delas. Sem isso, não recebe a remuneração (n.º 8).
+Um produtor com apoio direto ao preço, contrato de aquisição de energia (CAE) ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio tem de ter outro mecanismo que tenha em consideração o valor de mercado delas. Sem uma das duas, não recebe a remuneração (n.º 8).
 
 Os produtores com regime remuneratório bonificado não podem vender as GO à parte (n.º 5). A exceção são os que adquiriram título de capacidade de injeção, e os casos em que o regime deles é um ganho para o sistema, o que é verificado periodicamente (n.os 6 e 7).
 

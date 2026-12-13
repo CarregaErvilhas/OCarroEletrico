@@ -2,9 +2,9 @@
 title: "The NAP: what data chargers must publish, and how"
 description: "The National Access Point, plainly: what AFIR requires charge point operators to publish, how data reaches the EADME and how to read Portugal's NAP."
 source: "afir-nap"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "11a89e96e44a17c638c579f325252883ce702772b2f2f7d4fe7f7fd419a65843"
-updated: "2026-11-08"
+sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
+sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
+updated: "2026-12-13"
 ---
 
 Every Member State has a National Access Point (NAP), where charger data is published: where the chargers are, which plugs they have, whether they're free and what they cost. AFIR requires charge point operators (OPC, operador de pontos de carregamento), who run public and semi-public chargers, to put that data there. In Portugal, the NAP is managed by IMT-IP and fed by MOBI.E, which collects the operators' data as the EADME.
@@ -118,7 +118,7 @@ AFIR's power classes (annex III) are the ones used for reporting: up to 22 kW is
 - **Access**: open, with a key, or under a formal contract, depending on the NAP.
 - **Typical hierarchy**: site (the location) → EVSE (the charging point) → connector.
 
-The [documentation and schemas for version 3](https://datex2.eu) are on the DATEX II website. There is also the [DATEX@NAPs portal](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
+The [documentation and schemas for version 3](https://datex2.eu) are on the DATEX II website. There is also the [portal for browsing the NAPs in DATEX II](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
 
 ## Myths and mistakes {#mitos-e-enganos}
 
