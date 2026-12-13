@@ -2,8 +2,8 @@
 title: "Um contrato só para o carro: quando compensa o sub-CPE"
 description: "O sub-CPE dá ao posto contador, código e contrato próprios, sem segunda ligação. É opcional. Quem o pede, como, quanto custa e o que muda no condomínio."
 source: "sub-cpe"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "972ab68f0317d8f64faec0f52285efc6ac3bd0cf0655ae0b250c6c323b80c5a3"
+sourceCommit: "409dfdfff30d31d9fb5b8854a84a89124cd6c484"
+sourceSha: "f78fd03d67ed7a5f7e43af4fb24c16c8a55422dc248b779733974c43d74ca1fa"
 updated: "2026-12-13"
 ---
 
