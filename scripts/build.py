@@ -32,9 +32,12 @@ SITE = oce.ROOT / "site"
 KEY_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 OG_LOCALE = {"pt": "pt_PT", "en": "en_GB"}
 HTML_LANG = {"pt": "pt-PT", "en": "en"}
-# Pages that exist in both languages under the same slug without being a Voltaria skill.
-EXTRA_PAGES = ("novidades", "privacidade", "grupo", "sobre")
+# Pages that exist in both languages without being a Voltaria skill.
+EXTRA_PAGES = ("novidades", "privacidade", "condicoes", "grupo", "sobre")
+# Extra pages whose English URL uses a translated slug (others keep the same slug).
+EXTRA_SLUGS = {"condicoes": {"pt": "condicoes", "en": "terms"}}
 PRIVACY_DATE = "2026-11-08"
+TERMS_DATE = "2026-12-16"
 GRUPO_DATE = "2026-11-26"
 INLINE_RE = re.compile(r"<(script|style)>(.*?)</\1>", re.S)
 
@@ -52,8 +55,15 @@ def lang_prefix(lang):
     return "" if lang == "pt" else "/en"
 
 
+def slug_for(lang, slug):
+    if slug is None:
+        return None
+    return EXTRA_SLUGS.get(slug, {}).get(lang, slug)
+
+
 def url_for(lang, slug=None):
-    path = f"{lang_prefix(lang)}/" + (f"{slug}/" if slug else "")
+    s = slug_for(lang, slug)
+    path = f"{lang_prefix(lang)}/" + (f"{s}/" if s else "")
     return oce.SITE_URL + path
 
 
@@ -120,8 +130,9 @@ class Site:
             "page.og.locale": OG_LOCALE[lang],
             "page.jsonld": json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c"),
             "page.home": f"{lang_prefix(lang)}/",
-            "page.href.pt": "/" + (f"{other_slug}/" if other_slug and self.has_page("pt", other_slug) else ""),
-            "page.href.en": "/en/" + (f"{other_slug}/" if other_slug and self.has_page("en", other_slug) else ""),
+            "page.href.pt": "/" + (f"{slug_for('pt', other_slug)}/" if other_slug and self.has_page("pt", other_slug) else ""),
+            "page.href.en": "/en/" + (f"{slug_for('en', other_slug)}/" if other_slug and self.has_page("en", other_slug) else ""),
+            "page.href.terms": f"{lang_prefix(lang)}/{slug_for(lang, 'condicoes')}/",
             "page.feed": f'<link rel="alternate" type="application/atom+xml" href="{lang_prefix(lang)}/novidades/feed.xml" title="{esc(self.s(lang, "news.title"))}">',
             "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
@@ -583,6 +594,25 @@ class Site:
         self.write(f"{lang_prefix(lang).lstrip('/')}/privacidade/index.html".lstrip("/"), page)
         self.sitemap["privacidade"] = PRIVACY_DATE
 
+    def terms_page(self, lang):
+        S = lambda k: self.s(lang, k)  # noqa: E731
+        out_slug = slug_for(lang, "condicoes")
+        main = f"""<div class="wrap legal">
+  <header class="art-head">
+    <h1>{S("terms.title")}</h1>
+    <p class="lead">{S("terms.lead")}</p>
+    <p class="meta">{S("terms.date")}</p>
+  </header>
+  <div class="prose">{S("terms.body")}</div>
+  <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
+</div>"""
+        jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": S("terms.title"),
+                  "url": url_for(lang, "condicoes"), "inLanguage": HTML_LANG[lang]}
+        page = self.render(lang, main, title=f'{S("terms.title")} | O Carro Elétrico', desc=S("terms.meta"),
+                           slug="condicoes", jsonld=jsonld)
+        self.write(f"{lang_prefix(lang).lstrip('/')}/{out_slug}/index.html".lstrip("/"), page)
+        self.sitemap["condicoes"] = TERMS_DATE
+
     def about_page(self, lang):
         """/sobre/: who we are, what we want, how each site helps. Written by hand in
         content/<lang>/paginas/sobre.md, not from a skill, so check.py's honesty rules don't cover it."""
@@ -765,7 +795,7 @@ class Site:
         # The pages outside the skill pages (news, privacy, the group, about), when they were built: the same
         # ones the sitemap lists.
         extra = {"novidades": ("news.title", "news.lead"), "privacidade": ("privacy.title", "privacy.meta"),
-                 "grupo": ("meta.grupo.title", "meta.grupo.desc")}
+                 "condicoes": ("terms.title", "terms.meta"), "grupo": ("meta.grupo.title", "meta.grupo.desc")}
         lines += ["## Other pages", ""]
         for lang in oce.LANGS:
             for slug in EXTRA_PAGES:
@@ -821,6 +851,7 @@ class Site:
                 self.article(lang, slug)
             self.news_page(lang)
             self.privacy_page(lang)
+            self.terms_page(lang)
             self.group_page(lang)
             self.about_page(lang)
             self.home(lang)
