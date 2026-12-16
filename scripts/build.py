@@ -22,6 +22,7 @@ import json
 import re
 import shutil
 import sys
+import urllib.parse
 import datetime as dt
 from pathlib import Path
 
@@ -33,11 +34,15 @@ KEY_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 OG_LOCALE = {"pt": "pt_PT", "en": "en_GB"}
 HTML_LANG = {"pt": "pt-PT", "en": "en"}
 # Pages that exist in both languages without being a Voltaria skill.
-EXTRA_PAGES = ("novidades", "privacidade", "condicoes", "grupo", "sobre")
+EXTRA_PAGES = ("novidades", "privacidade", "condicoes", "licenciamento", "grupo", "sobre")
 # Extra pages whose English URL uses a translated slug (others keep the same slug).
-EXTRA_SLUGS = {"condicoes": {"pt": "condicoes", "en": "terms"}}
+EXTRA_SLUGS = {
+    "condicoes": {"pt": "condicoes", "en": "terms"},
+    "licenciamento": {"pt": "licenciamento", "en": "licensing"},
+}
 PRIVACY_DATE = "2026-11-08"
 TERMS_DATE = "2026-12-16"
+LICENSING_DATE = "2026-12-16"
 GRUPO_DATE = "2026-11-26"
 INLINE_RE = re.compile(r"<(script|style)>(.*?)</\1>", re.S)
 
@@ -133,6 +138,7 @@ class Site:
             "page.href.pt": "/" + (f"{slug_for('pt', other_slug)}/" if other_slug and self.has_page("pt", other_slug) else ""),
             "page.href.en": "/en/" + (f"{slug_for('en', other_slug)}/" if other_slug and self.has_page("en", other_slug) else ""),
             "page.href.terms": f"{lang_prefix(lang)}/{slug_for(lang, 'condicoes')}/",
+            "page.href.licensing": f"{lang_prefix(lang)}/{slug_for(lang, 'licenciamento')}/",
             "page.feed": f'<link rel="alternate" type="application/atom+xml" href="{lang_prefix(lang)}/novidades/feed.xml" title="{esc(self.s(lang, "news.title"))}">',
             "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
@@ -315,6 +321,16 @@ class Site:
         tools = "".join(
             f'<li><a href="{oce.TOOLS[t]}" target="_blank" rel="noopener"><b>{self.s(lang, f"tool.{t}.name")}</b><span>{self.s(lang, f"tool.{t}.desc")}</span></a></li>'
             for t in oce.PAGE_TOOLS.get(slug, ["ohmigo"]))
+        b2b_html = ""
+        if slug in oce.B2B_PAGES:
+            lic_href = f"{lang_prefix(lang)}/{slug_for(lang, 'licenciamento')}/"
+            b2b_html = (
+                f'    <aside class="box box-aviso art-b2b" aria-label="{esc(self.s(lang, "art.b2b.title"))}">'
+                f'<p class="box-title"><svg aria-hidden="true"><use href="#i-warn"/></svg>'
+                f'<span>{esc(self.s(lang, "art.b2b.title"))}</span></p>'
+                f'<p>{self.s(lang, "art.b2b.text", href=lic_href)}</p>'
+                f'</aside>\n'
+            )
         updated = fields.get("updated") or self.today
         pages_list = self.pages[lang]
         idx = pages_list.index(slug)
@@ -345,7 +361,7 @@ class Site:
       <p>{self.s(lang, "art.tools.lead")}</p>
       <ul>{tools}</ul>
     </aside>
-{next_html}
+{b2b_html}{next_html}
     <a class="back" href="{lang_prefix(lang)}/#temas">← {self.s(lang, "art.home")}</a>
   </div>
 </div>
@@ -613,6 +629,29 @@ class Site:
         self.write(f"{lang_prefix(lang).lstrip('/')}/{out_slug}/index.html".lstrip("/"), page)
         self.sitemap["condicoes"] = TERMS_DATE
 
+    def licensing_page(self, lang):
+        S = lambda k: self.s(lang, k)  # noqa: E731
+        out_slug = slug_for(lang, "licenciamento")
+        subject = urllib.parse.quote(S("licensing.mail.subject"))
+        main = f"""<div class="wrap legal">
+  <header class="art-head">
+    <h1>{S("licensing.title")}</h1>
+    <p class="lead">{S("licensing.lead")}</p>
+    <p class="meta">{S("licensing.date")}</p>
+  </header>
+  <div class="prose">{S("licensing.body")}</div>
+  <div class="ctas">
+    <a class="btn btn-main" href="mailto:info@ocarroeletrico.com?subject={esc(subject)}">{S("licensing.cta")}</a>
+  </div>
+  <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
+</div>"""
+        jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": S("licensing.title"),
+                  "url": url_for(lang, "licenciamento"), "inLanguage": HTML_LANG[lang]}
+        page = self.render(lang, main, title=f'{S("licensing.title")} | O Carro Elétrico', desc=S("licensing.meta"),
+                           slug="licenciamento", jsonld=jsonld)
+        self.write(f"{lang_prefix(lang).lstrip('/')}/{out_slug}/index.html".lstrip("/"), page)
+        self.sitemap["licenciamento"] = LICENSING_DATE
+
     def about_page(self, lang):
         """/sobre/: who we are, what we want, how each site helps. Written by hand in
         content/<lang>/paginas/sobre.md, not from a skill, so check.py's honesty rules don't cover it."""
@@ -795,7 +834,8 @@ class Site:
         # The pages outside the skill pages (news, privacy, the group, about), when they were built: the same
         # ones the sitemap lists.
         extra = {"novidades": ("news.title", "news.lead"), "privacidade": ("privacy.title", "privacy.meta"),
-                 "condicoes": ("terms.title", "terms.meta"), "grupo": ("meta.grupo.title", "meta.grupo.desc")}
+                 "condicoes": ("terms.title", "terms.meta"), "licenciamento": ("licensing.title", "licensing.meta"),
+                 "grupo": ("meta.grupo.title", "meta.grupo.desc")}
         lines += ["## Other pages", ""]
         for lang in oce.LANGS:
             for slug in EXTRA_PAGES:
@@ -852,6 +892,7 @@ class Site:
             self.news_page(lang)
             self.privacy_page(lang)
             self.terms_page(lang)
+            self.licensing_page(lang)
             self.group_page(lang)
             self.about_page(lang)
             self.home(lang)

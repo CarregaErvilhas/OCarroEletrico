@@ -76,6 +76,9 @@ PAGE_TOOLS = {
     "tecnologia-de-carregamento": ["ohmigo"],
 }
 
+# Pages covering fleets or business taxation that show a contextual B2B licensing notice.
+B2B_PAGES = {"empresas-e-frotas", "incentivos"}
+
 FACT_KINDS = {"apoio", "fiscal", "municipal", "mercado"}
 FACT_STATES = {"aberto", "anunciado", "fechado", "futuro", "todos"}
 STALE_DAYS = 180
