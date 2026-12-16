@@ -156,7 +156,7 @@
     "art.myths.label": "Mitos e enganos",
     "art.ext": "abre noutro separador",
     "art.b2b.title": "Uso empresarial ou comercial?",
-    "art.b2b.text": "Ler estes guias é livre (CC-BY-4.0 com crédito), e um condutor com carro de empresa usa as ferramentas gratuitamente para uso pessoal. Para usares as ferramentas do grupo no teu negócio, precisas de licença. <a href=\"{href}\">Vê como licenciar</a>."
+    "art.b2b.text": "Ler estes guias é livre (CC-BY-4.0 com crédito), e um condutor com carro de empresa usa as ferramentas gratuitamente para uso pessoal. Para usares as ferramentas do grupo no teu negócio, precisas de licença, com poucas exceções. <a href=\"{href}\">Vê quais são e como licenciar</a>."
   },
   "en": {
     "site.name": "O Carro Elétrico",
@@ -315,6 +315,6 @@
     "art.myths.label": "Myths and mistakes",
     "art.ext": "opens in a new tab",
     "art.b2b.title": "Using this for a business?",
-    "art.b2b.text": "Reading these guides is free (CC-BY-4.0 with credit), and an individual driver with a company car can use the tools for personal charging for free. To use the group’s tools in your business, you need a licence. <a href=\"{href}\">See licensing terms</a>."
+    "art.b2b.text": "Reading these guides is free (CC-BY-4.0 with credit), and an individual driver with a company car can use the tools for personal charging for free. To use the group’s tools in your business, you need a licence, with few exceptions. <a href=\"{href}\">See which, and how to get one</a>."
   }
 }
