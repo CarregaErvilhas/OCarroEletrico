@@ -56,7 +56,7 @@ BANNED = {
     "pt": ["neste artigo", "nesta página vamos", "é importante referir", "é importante notar", "é de salientar",
            "em suma", "em conclusão", "vamos ver", "sem dúvida", "você", "de forma a", "tudo o que precisa"],
     "en": ["in this article", "it is important to note", "it's important to note", "in conclusion",
-           "in summary", "delve", "everything you need to know", "without a doubt"],
+           "in summary", "delve", "everything you need to know", "without a doubt", "foresees", "free line"],
 }
 BOX_RE = re.compile(r"^:::essencial\s*$(.*?)^:::\s*$", re.M | re.S)
 

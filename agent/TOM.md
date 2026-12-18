@@ -10,6 +10,8 @@ Moderno e jovem, sem ser infantil. Confiante, sem ser arrogante. Nunca vende nad
 
 ## As regras
 
+Português europeu, com as regras de língua do `brand/VOZ.md`. Escreve-se de raiz: se uma frase soa a traduzida, reescreve-a.
+
 **1. Lide primeiro.** O primeiro parágrafo responde à pergunta da página. Quem só ler esse parágrafo sai com a resposta. O resto é o porquê, o detalhe e a exceção (pirâmide invertida).
 
 **2. Títulos com gancho, sem clickbait.** Concretos, com verbo ou com uma pergunta que a página responde. "Wallbox ou tomada? Depende de três coisas", não "Tudo sobre o carregamento doméstico". Intertítulos também: "O condomínio só pode dizer não em cinco casos" diz mais do que "Oposição do condomínio".
