@@ -7,7 +7,7 @@ sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
 updated: "2026-12-13"
 ---
 
-To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, the one who answers is the OPC, the company that operates it, not MOBI.E.
+To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, it is the OPC, the company that operates it, that answers for it, not MOBI.E.
 
 :::essencial
 - **Which charger**: day to day, a normal charger while the car is parked anyway; on a trip, a rapid one up to about 80 %, then on to the next.
@@ -24,7 +24,7 @@ The answers tell you which charger to look for and how you'll pay.
 3. **How do you pay today?** A CEME card or app, an OPC's or an eMSP's app, or nothing (ad hoc).
 4. **Are you in a hurry?** The cheapest charger is often a normal one, and slow.
 
-Prices and times aren't something you know by heart. The price of a charge is worked out with the tools at the end of the page. The time, with the specs of the car's exact version: the maximum AC and DC power and the charging curve.
+Don't go by memory for prices or times. The price of a charge is worked out with the tools at the end of the page. The time, with the specs of the car's exact version: the maximum AC and DC power and the charging curve.
 
 ## Normal or rapid charger: the difference is the current {#tipos-de-posto}
 
@@ -181,7 +181,7 @@ The OPC first, always. If it doesn't sort it out, it depends on the problem:
 | Problem | Who | How |
 |---|---|---|
 | Invoice, price charged, poor service, an OPC that doesn't answer | ERSE, through a complaint | In the OPC's complaints book, on site or the [electronic one](https://www.livroreclamacoes.pt/). According to ENSE, the OPC must reply within 15 working days |
-| Dangerous charger, uninspected or unlicensed; price or mandatory information not displayed; refusal to charge with no technical reason | ENSE, through a report | ENSE's [reporting form](https://www.ense-epe.pt/denuncias/), the email denuncias@ense-epe.pt or the free line 800 914 146 |
+| Dangerous charger, uninspected or unlicensed; price or mandatory information not displayed; refusal to charge with no technical reason | ENSE, through a report | ENSE's [reporting form](https://www.ense-epe.pt/denuncias/), the email denuncias@ense-epe.pt or the freephone line 800 914 146 |
 | Electrical accident or incident at a charger | 112, if there's a risk; then the OPC, which must report it to the DGEG and ENSE | ENSE has a line for accidents and incidents in the energy sector, 91 20 20 020, and the email acidentes@ense-epe.pt |
 | Wrong data in apps and maps: a charger that doesn't exist, wrong availability or price | The OPC; the AMT, the mobility and transport authority, oversees data sharing | The data come from the OPC, through the EADME, the data aggregator, and the National Access Point |
 
@@ -264,7 +264,7 @@ Electromaps covers the Iberian Peninsula. Check in the network's app before you 
 
 ## Electric or combustion: the comparison comes out every month {#custo-face-a-combustao}
 
-There's no right number to know by heart. Every month the UVE publishes a [comparison of the cost of driving 100 km](https://www.uve.pt/page/quanto-custa-100-km/) in electric and combustion cars, in Portuguese. The [Electric Mobility Observatory](https://observatorio.uve.pt/) shows the average cost of charging in Portugal. Always check which month the comparison is from. For the price of a specific charge, use the tools at the end of the page.
+There's no single figure to memorise. Every month the UVE publishes a [comparison of the cost of driving 100 km](https://www.uve.pt/page/quanto-custa-100-km/) in electric and combustion cars, in Portuguese. The [Electric Mobility Observatory](https://observatorio.uve.pt/) shows the average cost of charging in Portugal. Always check which month the comparison is from. For the price of a specific charge, use the tools at the end of the page.
 
 ## Myths and mistakes {#mitos-e-enganos}
 

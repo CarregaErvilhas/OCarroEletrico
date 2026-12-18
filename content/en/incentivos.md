@@ -11,7 +11,7 @@ It depends on the day. The money for buying an electric car or a charging point 
 
 :::essencial
 - **Fundo Ambiental**: it funds the purchase of new vehicles and of charging points through calls with a fixed budget, and you apply online only, until the deadline or until the money runs out.
-- **Announced isn't open**: the Social Climate Plan foresees support for vulnerable households and micro-enterprises, but without a call there are no rules, amounts or dates.
+- **Announced isn't open**: the Social Climate Plan provides for support for vulnerable households and micro-enterprises, but without a call there are no rules, amounts or dates.
 - **Taxes**: a fully electric car pays neither IUC nor ISV and, at a company, up to the ordinance's limit, it deducts the purchase VAT and escapes autonomous taxation.
 :::
 
@@ -53,7 +53,7 @@ These answers tell you whether a grant is for you, and which one.
 
 An announced grant doesn't exist yet for applications. The rules only apply once the call or the law is published. Until then, it's an announcement.
 
-On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, which the Government submitted to the European Commission. It foresees support for vulnerable households, to electrify their mobility, and for micro-enterprises, to electrify their fleets. It still depends on the Commission's approval. What's official so far, with who announced it and when:
+On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, which the Government submitted to the European Commission. It provides for support to vulnerable households, to electrify their mobility, and for micro-enterprises, to electrify their fleets. It still depends on the Commission's approval. What's official so far, with who announced it and when:
 
 {{factos kind=apoio estado=anunciado}}
 
