@@ -2,9 +2,9 @@
 title: "AFIR and DL 93/2025: what's European and what's Portuguese"
 description: "AFIR applies directly; DL 93/2025 and its ordinances are the Portuguese part. What each requires, what was revoked and where to check."
 source: "afir"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "2ef72fbbc9605230bc4decdb88bf8f9c08c41184cd8fc6aa8e5bf85b8a70c2bc"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "de11154f04d52e0cb9c45b945f851b224d8369068d42591bbded8164a8f4e9b7"
+updated: "2026-12-18"
 ---
 
 Charging points in Portugal answer to two layers of law. AFIR, Regulation (EU) 2023/1804, applies directly across the EU and sets minimum requirements for the network. DL 93/2025 and its ordinances (portarias) are the Portuguese regime, and the old MOBI.E model runs alongside it until 31 December 2027.

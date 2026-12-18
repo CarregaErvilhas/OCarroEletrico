@@ -2,9 +2,9 @@
 title: "Range: why your car does fewer kilometres than advertised"
 description: "How to work out your range, why the WLTP figure sits above real use, what cuts your kilometres and how to save energy at the wheel."
 source: "autonomia"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "e4377a4ac4aa3cb36215876556e635ffc4b2b25ef03d8b5b145768ae767d4b5f"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d73f668d43c701e790029ee0ec7e2483d0fe41a10daa3a01ac21ffe240c200ea"
+updated: "2026-12-18"
 ---
 
 Your car does fewer kilometres than advertised because that number comes from the WLTP, a laboratory test made for comparing cars, not for predicting a trip. On the road, range is usually lower, especially on the motorway and in the cold. To know what to count on, do the maths with the battery's usable capacity and the real consumption of your version.

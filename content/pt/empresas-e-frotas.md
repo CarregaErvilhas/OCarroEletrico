@@ -2,9 +2,9 @@
 title: "Elétrico na empresa: deduz o IVA do carro, não o da wallbox"
 description: "O que a empresa deduz num carro 100 % elétrico, o que não deduz, e três maneiras de pagar o carregamento em casa de quem conduz."
 source: "empresas-e-frotas"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "570b115bbd355127a968243079f23ef49c472fb7d974473579308351b771f401"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "b373341f8726c209e1422f277f482a737465979b65aa9056e7c4dc4e118a7452"
+updated: "2026-12-18"
 ---
 
 Numa empresa com direito à dedução do IVA, um carro 100 % elétrico dentro do limite de custo da portaria deduz o IVA da compra e o da eletricidade, e não paga tributação autónoma, IUC nem ISV. O IVA da wallbox, esse, não se deduz, segundo a AT. E quando o carro carrega em casa de quem conduz, o que decide o IVA é o nome na fatura.

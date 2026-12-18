@@ -2,9 +2,9 @@
 title: "The NAP: what data chargers must publish, and how"
 description: "The National Access Point, plainly: what AFIR requires charge point operators to publish, how data reaches the EADME and how to read Portugal's NAP."
 source: "afir-nap"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "624a982d9452f5f023d9e56478f27b76da5dec9015a9d60c87d4046205bdf38f"
+updated: "2026-12-18"
 ---
 
 Every Member State has a National Access Point (NAP), where charger data is published: where the chargers are, which plugs they have, whether they're free and what they cost. AFIR requires charge point operators (OPC, operador de pontos de carregamento), who run public and semi-public chargers, to put that data there. In Portugal, the NAP is managed by IMT-IP and fed by MOBI.E, which collects the operators' data as the EADME.

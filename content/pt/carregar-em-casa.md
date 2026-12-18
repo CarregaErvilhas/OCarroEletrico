@@ -2,9 +2,9 @@
 title: "Carregar em casa: a tomada chega? O condomínio pode recusar?"
 description: "Tomada doméstica ou wallbox, quem instala, que papéis pedir e os cinco casos em que o condomínio se pode opor. Com a lei à vista."
 source: "carregar-em-casa"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "38f9eefe86b01fc59b10cfc966f874889860c61c6ecdd63805f8325f5f0c4ac1"
+updated: "2026-12-18"
 ---
 
 Podes carregar o carro numa tomada doméstica, e a lei deixa. Se carregas todos os dias, uma wallbox num circuito próprio é mais rápida e mais segura. E num prédio o lugar é teu: o condomínio é avisado, não dá licença, e só se pode opor em cinco casos contados.

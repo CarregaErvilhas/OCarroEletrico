@@ -2,9 +2,9 @@
 title: "AFIR e DL 93/2025: o que é europeu e o que é português"
 description: "O AFIR vale diretamente; o DL 93/2025 e as suas portarias fazem a parte portuguesa. O que exige cada um, o que foi revogado e onde confirmar."
 source: "afir"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "2ef72fbbc9605230bc4decdb88bf8f9c08c41184cd8fc6aa8e5bf85b8a70c2bc"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "de11154f04d52e0cb9c45b945f851b224d8369068d42591bbded8164a8f4e9b7"
+updated: "2026-12-18"
 ---
 
 Os postos de carregamento em Portugal obedecem a duas camadas de lei. O AFIR, o Regulamento (UE) 2023/1804, aplica-se diretamente em toda a UE e fixa requisitos mínimos para a rede. O DL 93/2025 e as suas portarias são o regime português, e o modelo antigo da MOBI.E convive com ele até 31-12-2027.
@@ -73,7 +73,7 @@ O RJME traz normas para:
 - a instalação e a operação dos postos;
 - a energia renovável;
 - o carregamento inteligente e bidirecional ([o que a lei diz sobre o carro que dá energia](/carregar-em-casa/#v2x-o-que-diz-a-lei));
-- a transmissão de dados segundo os padrões europeus ([o que é o NAP, o Ponto de Acesso Nacional (PAN), e que dados publica](/afir-nap/)).
+- a transmissão de dados segundo as normas europeias ([o que é o NAP, o Ponto de Acesso Nacional (PAN), e que dados publica](/afir-nap/)).
 
 E reforça três coisas: a responsabilização dos operadores, a fiscalização do Estado e a proteção de quem carrega.
 

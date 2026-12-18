@@ -2,9 +2,9 @@
 title: "Um contrato só para o carro: quando compensa o sub-CPE"
 description: "O sub-CPE dá ao posto contador, código e contrato próprios, sem segunda ligação. É opcional. Quem o pede, como, quanto custa e o que muda no condomínio."
 source: "sub-cpe"
-sourceCommit: "409dfdfff30d31d9fb5b8854a84a89124cd6c484"
-sourceSha: "f78fd03d67ed7a5f7e43af4fb24c16c8a55422dc248b779733974c43d74ca1fa"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "58a1591cec50d9bc20a73813930aa537bb25a769e035bd4f446a6677b05c1a07"
+updated: "2026-12-18"
 ---
 
 O sub-CPE é um contador com código e contrato de eletricidade próprios para o posto de carregamento, dentro da instalação que já existe: a casa, o prédio, a empresa. É opcional, e compensa quando queres escolher o comercializador e a potência do posto e ter uma fatura à parte. Se só queres dividir a conta com o condomínio, um acordo entre as partes chega, e muitas vezes é o mais simples.

@@ -2,9 +2,9 @@
 title: "Do cartão ao Plug & Charge: o que corre por trás do posto"
 description: "Porque o teu cartão funciona no posto de outro operador, o que fazem o OCPP e o OCPI, o Plug & Charge, e porque o posto rápido dá menos do que a placa."
 source: "tecnologia-de-carregamento"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "83bdaa28c7a53c559cd2e34f2518b727ebb66c6035b15f3096930ab347446e30"
-updated: "2026-11-22"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
+updated: "2026-12-18"
 ---
 
 Carregar com o cartão de uma empresa no posto de outra, com quem não tens contrato, é roaming: as duas trocam por trás a autorização, os dados da sessão e a faturação. Por baixo correm dois protocolos abertos: o OCPP liga o posto ao sistema do operador, o OCPI liga esses sistemas entre si. O Plug & Charge dispensa o cartão, mas só quando o carro, o posto e quem te vende o serviço o suportam.

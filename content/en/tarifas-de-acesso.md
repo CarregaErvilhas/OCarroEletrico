@@ -2,9 +2,9 @@
 title: "Access tariffs: an unused charger still pays for the grid"
 description: "On MOBI.E, the TAR ME charges per kWh only. Off it, and for everyone from 2028, power enters the bill. What changes for operators and how to cut the cost."
 source: "tarifas-de-acesso"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "5481f2e4abf5cfee0cae95e055a94921f3dea6156ddad65e3d619fc418c36d39"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d57c8ca2b80cc938b8c1db93c905974c1b37dcc083fe76af40de6d613425efa0"
+updated: "2026-12-18"
 ---
 
 At MOBI.E chargers, the grid access tariff (TAR, tarifa de acesso às redes) is charged per kWh only, and the driver pays it, until 31 December 2027. Off MOBI.E, and for everyone from 1 January 2028, the OPC (the charge point operator) pays the normal TAR, which has power terms. A fast charger with little use ends up paying for the grid even on days when nobody charges.

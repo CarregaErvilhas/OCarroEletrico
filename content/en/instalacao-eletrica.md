@@ -2,9 +2,9 @@
 title: "Socket or wallbox: what the electrician has to get right"
 description: "Dedicated circuit, breaker, RCD, sockets and which board feeds each space in a building: the DGEG technical guide's rules, so you know what to ask and check."
 source: "instalacao-eletrica"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "c4876ef1a8e081b0e5e8f654467f3159b476b67035c51a9f82bb421581fdb69c"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "2cc1422ce07fd27d7ec161e82fdbc6167f126cbea021c727333aa2ac74142721"
+updated: "2026-12-18"
 ---
 
 To charge at home or in your building's garage, the car needs a circuit of its own, with its own circuit breaker and residual-current device, coming from the right board for the space. That's what the Technical Guide from the DGEG, the energy authority, asks for: it explains how to apply the RTIEBT, the technical rules for low-voltage electrical installations. The installer designs and does the work; your part is knowing what to ask for and what to check.

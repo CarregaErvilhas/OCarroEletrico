@@ -2,9 +2,9 @@
 title: "A company EV: VAT back on the car, not on the wallbox"
 description: "What a company can deduct on a 100% electric car, what it can't, and three ways to pay for charging at the driver's home."
 source: "empresas-e-frotas"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "570b115bbd355127a968243079f23ef49c472fb7d974473579308351b771f401"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "b373341f8726c209e1422f277f482a737465979b65aa9056e7c4dc4e118a7452"
+updated: "2026-12-18"
 ---
 
 A company entitled to deduct VAT (IVA) can deduct it on a 100% electric car within the cost limit set by the portaria (a ministerial order), and on the car's electricity. Such a car also attracts no autonomous taxation (tributação autónoma), IUC or ISV. The VAT on the wallbox, though, can't be deducted, according to the AT, the tax authority. And when the car charges at the driver's home, what decides the VAT is the name on the bill.

@@ -2,9 +2,9 @@
 title: "From card to Plug & Charge: what runs behind the charger"
 description: "Why your card works at another operator's charger, what OCPP and OCPI do, Plug & Charge, and why a fast charger gives less than its nameplate."
 source: "tecnologia-de-carregamento"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "83bdaa28c7a53c559cd2e34f2518b727ebb66c6035b15f3096930ab347446e30"
-updated: "2026-11-22"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
+updated: "2026-12-18"
 ---
 
 Charging with one company's card at another company's charger, one you have no contract with, is roaming: behind the scenes, the two exchange the authorisation, the session data and the billing. Underneath run two open protocols: OCPP connects the charger to the operator's system, OCPI connects those systems to each other. Plug & Charge does away with the card, but only when the car, the charger and whoever sells you the service all support it.

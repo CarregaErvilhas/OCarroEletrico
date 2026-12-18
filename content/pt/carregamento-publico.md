@@ -2,9 +2,9 @@
 title: "Carregar na rua: como pagar, quanto demora e a quem reclamar"
 description: "Posto normal ou rápido, os dois modelos de pagamento até 2027, o ad hoc sem contrato, a fila, as fichas e o que fazer quando o posto falha."
 source: "carregamento-publico"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "551688a905f22c6df3615aca011cdf4b9c8a24f7424f9e8b26f12bbfab718832"
+updated: "2026-12-18"
 ---
 
 Para carregar na rua chega um cartão ou uma app, e nos postos instalados ou renovados nem isso: têm de aceitar pagamento ad hoc, sem contrato. Até 31-12-2027 convivem dois modelos, o antigo, da MOBI.E, e o novo, do DL 93/2025, e o preço e a fatura mudam de um para o outro. Se o posto falhar, quem responde é o OPC, a empresa que o opera, não a MOBI.E.
@@ -219,11 +219,11 @@ Ao viajar, confirma sempre a ficha do posto e a do carro: não são todas compat
 
 ### Tomadas CEE: a cor diz a potência {#tomadas-cee}
 
-As tomadas industriais CEE (IEC 60309) são de corrente alterna. Aparecem em postos públicos lentos, em campings e em instalações particulares.
+As tomadas industriais CEE (IEC 60309) são de corrente alterna. Aparecem em postos públicos lentos, em parques de campismo e em instalações particulares.
 
 | Cor | Fases | Tensão | Corrente e potência | Onde |
 |---|---|---|---|---|
-| Azul | monofásica | 230 V | 16 A (3,7 kW) ou 32 A (7,4 kW) | Comum em campings e marinas |
+| Azul | monofásica | 230 V | 16 A (3,7 kW) ou 32 A (7,4 kW) | Comum em parques de campismo e marinas |
 | Vermelha | trifásica | 400 V | 16 A (11 kW) ou 32 A (22 kW) | Postos e instalações industriais |
 | Amarela | | 110 V | | Rara em Portugal |
 
@@ -231,7 +231,7 @@ A vermelha dá a potência máxima em AC aos carros com carregador de bordo trif
 
 ### Na América do Norte {#fichas-na-america-do-norte}
 
-O sistema elétrico é outro: 120 V / 240 V, a 60 Hz. A tomada doméstica (NEMA 5-15) não dá para carregar depressa. Em casa e nos campings usa-se a **NEMA 14-50** (240 V, 50 A).
+O sistema elétrico é outro: 120 V / 240 V, a 60 Hz. A tomada doméstica (NEMA 5-15) não dá para carregar depressa. Em casa e nos parques de campismo usa-se a **NEMA 14-50** (240 V, 50 A).
 
 - **J1772 (Tipo 1)**: a ficha AC padrão nos EUA e no Canadá, monofásica, até 7,7 kW. Sem adaptador, não é compatível com o Tipo 2 europeu.
 - **CCS1 (Combo 1)**: a ficha DC norte-americana, equivalente à CCS2 mas com J1772 em vez de Tipo 2. Foi o padrão DC nos EUA até há pouco.

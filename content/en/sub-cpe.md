@@ -2,9 +2,9 @@
 title: "A contract just for the car: when a sub-CPE pays off"
 description: "A sub-CPE gives a charger its own meter, code and contract, with no second connection. It's optional. Who asks, how, what it costs, what changes in a building."
 source: "sub-cpe"
-sourceCommit: "409dfdfff30d31d9fb5b8854a84a89124cd6c484"
-sourceSha: "f78fd03d67ed7a5f7e43af4fb24c16c8a55422dc248b779733974c43d74ca1fa"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "58a1591cec50d9bc20a73813930aa537bb25a769e035bd4f446a6677b05c1a07"
+updated: "2026-12-18"
 ---
 
 A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the block of flats, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.

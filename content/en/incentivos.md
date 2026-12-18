@@ -2,9 +2,9 @@
 title: "A grant for buying an electric car? What's open today"
 description: "The Fundo Ambiental grants in force, what has been announced but isn't open yet, the taxes an electric car doesn't pay and where it parks for free."
 source: "incentivos"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "1f8dd30a77d38f01efebc1949d76d3a73807b95db308a0c8bb12671d7be9bd8f"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "7b714450648564034372efd8e839bfd5b1775ea204494ac7ae10780a6bb8b8a2"
+updated: "2026-12-18"
 ---
 
 It depends on the day. The money for buying an electric car or a charging point comes mostly from the Fundo Ambiental, the public environmental fund, through calls that open and close, with a deadline and a fixed budget. What's open today comes right below, with the amounts from the official notice. And some things don't depend on calls at all: a fully electric car pays neither IUC nor ISV and, in some towns, parks for free or at a discount.

@@ -2,9 +2,9 @@
 title: "Tomada ou wallbox: o que o eletricista tem de cumprir"
 description: "Circuito dedicado, disjuntor, diferencial, tomadas e de que quadro sai cada lugar num prédio: as regras do guia técnico da DGEG, para pedires e verificares."
 source: "instalacao-eletrica"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "c4876ef1a8e081b0e5e8f654467f3159b476b67035c51a9f82bb421581fdb69c"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "2cc1422ce07fd27d7ec161e82fdbc6167f126cbea021c727333aa2ac74142721"
+updated: "2026-12-18"
 ---
 
 Para carregar em casa ou na garagem do prédio, o carro precisa de um circuito só para ele, com disjuntor e diferencial próprios, a sair do quadro certo para o lugar. É o que pede o Guia Técnico da DGEG, que diz como aplicar as RTIEBT, as regras técnicas das instalações elétricas de baixa tensão. Quem projeta e executa é o técnico; tu ficas a saber o que pedir e o que verificar.

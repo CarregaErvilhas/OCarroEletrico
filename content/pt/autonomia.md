@@ -2,9 +2,9 @@
 title: "Autonomia: porque o teu carro faz menos do que o anunciado"
 description: "As contas da autonomia, porque o valor WLTP fica acima do real, o que encurta os quilómetros e como poupar energia ao volante."
 source: "autonomia"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "e4377a4ac4aa3cb36215876556e635ffc4b2b25ef03d8b5b145768ae767d4b5f"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d73f668d43c701e790029ee0ec7e2483d0fe41a10daa3a01ac21ffe240c200ea"
+updated: "2026-12-18"
 ---
 
 O teu carro faz menos quilómetros do que o anunciado porque esse número vem do WLTP, um ensaio em laboratório que serve para comparar carros, não para prever uma viagem. Na estrada, a autonomia costuma ser menor, sobretudo em autoestrada e com frio. Para saber com o que contar, faz as contas com a capacidade útil da bateria e o consumo real da tua versão.
@@ -95,7 +95,7 @@ O China Light-duty Vehicle Test Cycle é o ensaio chinês.
 - **Do EPA para o WLTP**, multiplica por 1,12 a 1,15. Ou seja, WLTP ≈ EPA × 1,14.
 - **O CLTC** costuma ficar cerca de 35 % acima do EPA, e alguns pontos acima do NEDC, que já está obsoleto.
 
-São regras de bolso. A diferença real varia de fabricante para fabricante e de modelo para modelo.
+São regras práticas. A diferença real varia de fabricante para fabricante e de modelo para modelo.
 
 ## Cinco coisas que encurtam a autonomia {#o-que-reduz-a-autonomia}
 

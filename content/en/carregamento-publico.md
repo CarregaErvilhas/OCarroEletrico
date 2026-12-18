@@ -2,9 +2,9 @@
 title: "Public charging: how to pay, how long, who to complain to"
 description: "Normal or rapid chargers, the two payment models until 2027, ad hoc with no contract, queues, plugs, and what to do when a charger fails."
 source: "carregamento-publico"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "551688a905f22c6df3615aca011cdf4b9c8a24f7424f9e8b26f12bbfab718832"
+updated: "2026-12-18"
 ---
 
 To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, the responsibility lies with the OPC, the company that operates it, not MOBI.E.

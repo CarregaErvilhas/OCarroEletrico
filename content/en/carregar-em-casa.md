@@ -2,9 +2,9 @@
 title: "Charging at home: is a socket enough? Can your block refuse?"
 description: "Domestic socket or wallbox, who installs it, what paperwork to ask for, and the five cases in which your building can object. With the law in plain sight."
 source: "carregar-em-casa"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "38f9eefe86b01fc59b10cfc966f874889860c61c6ecdd63805f8325f5f0c4ac1"
+updated: "2026-12-18"
 ---
 
 You can charge your car from a domestic socket, and the law allows it. If you charge every day, a wallbox on its own circuit is faster and safer. And in a building, your parking space is yours: the condominium (condomínio) is told, it doesn't grant permission, and it can only object in five specific cases.

@@ -2,9 +2,9 @@
 title: "NAP: que dados os postos têm de publicar, e como lá chegam"
 description: "O Ponto de Acesso Nacional sem rodeios: o que o AFIR obriga os OPC a publicar, como os dados chegam à EADME e como se lê o NAP português."
 source: "afir-nap"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "624a982d9452f5f023d9e56478f27b76da5dec9015a9d60c87d4046205bdf38f"
+updated: "2026-12-18"
 ---
 
 Cada Estado-membro tem um NAP, o Ponto de Acesso Nacional (PAN), onde se publicam os dados dos postos de carregamento: onde estão, que fichas têm, se estão livres e quanto custam. O AFIR obriga os OPC, quem opera os postos públicos e semipúblicos, a pôr lá esses dados. Em Portugal, o NAP é gerido pelo IMT-IP e alimentado pela MOBI.E, que recebe os dados dos OPC como EADME.
