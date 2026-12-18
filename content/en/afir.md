@@ -57,10 +57,10 @@ This applies to chargers for light and heavy vehicles:
 - **Chargers that already exist don't have to be replaced.** Public ones installed before 8 January 2026 with basic communication (PWM) and private mode 2 ones are exempt from ISO 15118. A public charger installed between 8 January and 31 December 2026 meets parts 1 to 5 and only needs 15118-20 if it is renovated from 1 January 2027.
 
 :::aviso
-**Buying in 2026 and installing in 2027 doesn't get you out of the new rule.** A wallbox installed from 1 January 2027 must meet ISO 15118-20, whatever the date on the invoice. If you already have a model without it at home, UVE points out you have until 31 December 2026 to install it.
+**Buying in 2026 and installing in 2027 doesn't get you out of the new rule.** A wallbox installed from 1 January 2027 must meet ISO 15118-20, whatever the date on the invoice. If you already have a model without it at home, the UVE points out you have until 31 December 2026 to install it.
 :::
 
-Before buying or installing from 2027, UVE recommends asking the seller or installer for the EU declaration of conformity and checking that it mentions EN ISO 15118-20:2022. According to UVE, 15118-20 on a wallbox usually means communication over the cable (PLC), and a wallbox with only PWM usually can't be made compliant with a software update. Check with the manufacturer.
+Before buying or installing from 2027, the UVE recommends asking the seller or installer for the EU declaration of conformity and checking that it mentions EN ISO 15118-20:2022. According to the UVE, 15118-20 on a wallbox usually means communication over the cable (PLC), and a wallbox with only PWM usually can't be made compliant with a software update. Check with the manufacturer.
 
 Meeting 15118-20 doesn't mean the charger does V2G, V2H or Plug & Charge. That depends on the charger, the car and the service: [what it takes for the car to power your home](/carregar-em-casa/#v2l-v2h-e-v2g). The regulation also doesn't say who enforces it or what fines apply in Portugal.
 
@@ -73,7 +73,7 @@ The RJME sets rules for:
 - installing and operating chargers;
 - renewable energy;
 - smart and bidirectional charging ([what the law says about a car that gives energy back](/carregar-em-casa/#v2x-o-que-diz-a-lei));
-- data transmission to European standards ([what the National Access Point is and what data it publishes](/afir-nap/)).
+- data transmission to European standards ([what the National Access Point (NAP) is and what data it publishes](/afir-nap/)).
 
 And it strengthens three things: operators' accountability, State oversight and protection for those who charge.
 
@@ -90,14 +90,14 @@ The detail of DL 93/2025 sits in 2026 ordinances (portarias). Each one ties to a
 | Portaria | What it covers | DL 93/2025 |
 |---|---|---|
 | n.º 16/2026/1, of 12 January | The licence to operate charging points and the prior notification regime | arts. 9.º a 11.º |
-| n.º 31/2026/1, of 23 January | The data OPCs make available to the EADME and its transmission to the National Access Point | art. 19.º |
+| n.º 31/2026/1, of 23 January | The data OPCs make available to the EADME and its transmission to the NAP | art. 19.º |
 | n.º 118/2026/1, of 19 March | OPCs' mandatory civil liability insurance | art. 27.º, n.ºs 2 e 3 |
 | n.º 128/2026/1, of 26 March | Minimum power levels and technical rules | art. 22.º |
 | n.º 130/2026/1, of 27 March | Licences for private use of the public domain | art. 8.º |
 | n.º 133/2026/1, of 30 March | Fees | art. 39.º |
 
 - **An OPC** is a charge point operator: it runs and operates chargers and sells charging to drivers.
-- **The EADME** is the data aggregator for electric mobility (entidade agregadora de dados para a mobilidade elétrica): it receives the charger data from every OPC. [What that data is and how it reaches the National Access Point](/afir-nap/).
+- **The EADME** is the data aggregator for electric mobility (entidade agregadora de dados para a mobilidade elétrica): it receives the charger data from every OPC. [What that data is and how it reaches the NAP](/afir-nap/).
 - **The minimum power levels** in Portaria n.º 128/2026/1 show up, for example, in the [minimums for new buildings](/carregar-em-casa/#predios-novos).
 
 ## Installations, inspections and the DGEG guide {#outros-diplomas-aplicaveis}
@@ -120,7 +120,7 @@ Before DL 93/2025, the legal framework for electric mobility was DL 39/2010. It 
 | Portaria n.º 240/2015, of 12 August | Fees |
 | Portaria n.º 231/2016, of 29 August | Mandatory civil liability insurance |
 
-On the European side, AFIR revoked Directive 2014/94/EU. All of these help you understand the history, not comply today. If a contract or an opinion still cites them, check what DL 93/2025 says now.
+On the European side, AFIR revoked Directive 2014/94/EU. All of these help with the history, not with complying today. If a contract or an opinion still cites them, check what DL 93/2025 says now.
 
 ## Before you state an obligation, ask two questions {#antes-de-afirmar-uma-obrigacao}
 

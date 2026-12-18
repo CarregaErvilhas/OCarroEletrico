@@ -46,7 +46,7 @@ AFIR also provides for a Common European Access Point (CEAP), hosted by the [Eur
 Operators running public or semi-public chargers must make two kinds of data available, via API, through the national NAP (AFIR, art. 20.º). The obligation applies from 14 April 2025, for the Member States with the applicable deadlines.
 
 - **Static data**: the charger's location; the number of connectors; spaces for people with reduced mobility; contact details; opening hours; the operator code; connector types; current type (AC or DC); the maximum power of the charger and of the EVSE, the charging point; and compatible vehicle types.
-- **Dynamic data**: operational status (in service or out of order); real-time availability; the ad hoc price, the one paid by someone charging without a contract; and whether the electricity is 100 % renewable.
+- **Dynamic data**: operational status (in service or out of order); real-time availability; the ad hoc price, the one paid by someone charging without a contract; and whether the electricity is 100% renewable.
 
 The publishing can be done by the operator itself or by an intermediary, such as a charger management platform. The responsibility is the operator's. In Portugal, MOBI.E publishes the static inventory and the dynamic status, with prices, on the NAP.
 

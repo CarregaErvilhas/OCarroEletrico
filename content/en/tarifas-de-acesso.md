@@ -42,9 +42,9 @@ It has up to four terms, depending on the voltage level (Regulamento Tarifário,
 
 On BTE there are no tiers: you can contract any power above 41.4 kVA. But the contracted power can't exceed the connection's requested power (potência requisitada), according to the E-REDES connections manual.
 
-### The quarter of an hour that rules {#potencia-tomada}
+### The quarter of an hour that matters most {#potencia-tomada}
 
-On BTE and MT, what you pay as contracted power is the maximum power drawn. And power drawn (potência tomada) is the highest average active power in any uninterrupted 15-minute period (Regulamento Tarifário, art. 44.º). What counts is the average over those 15 minutes, not the instantaneous peak: a short session weighs what it drew, on average, in that quarter of an hour.
+On BTE and MT, what you pay as contracted power is the maximum power drawn. And power drawn (potência tomada) is the highest average active power in any uninterrupted 15-minute period (Regulamento Tarifário, art. 44.º). What counts is the average over those 15 minutes, not the instantaneous peak: a short session counts for what it drew, on average, in that quarter of an hour.
 
 :::aviso
 **One quarter of an hour stays on the bill for a year.** On BTE and MT, a single 15-minute period at full power in a month sets the contracted power for the next 12 months.
@@ -58,9 +58,9 @@ On the mainland's weekly cycle, peak hours are 5 h per working day in winter tim
 
 At chargers connected to MOBI.E, Portugal's public charging network, the energy for charging pays a TAR of its own, the electric mobility TAR (TAR ME). It has **per-kWh prices only**, as a two-period or three-period option, with no contracted power and no peak-hours power (Regulamento Tarifário, arts. 57.º e 58.º).
 
-- **How it gets to per kWh.** ERSE converts the power prices of the BTN TAR into per-kWh prices, per time period, based on the consumption profile of the electric mobility network. The reason, according to ERSE: the load, the cars, varies in time and space.
-- **There are four variants**, depending on the voltage level of the charger's connection: BT, MT, AT and MAT. All start from the BTN TAR, and the higher-voltage ones take out the use of grids they don't use.
-- **Who bills whom.** The ORD bills the TAR ME to the supplier that supplies the CEME (Regulamento n.º 7/2026, art. 10.º). The CEME, the company that sells energy to the driver on MOBI.E, passes it on in the driver's invoice, separately from the OPC's tariff.
+- **How it becomes a per-kWh price.** ERSE converts the power prices of the BTN TAR into per-kWh prices, per time period, based on the consumption profile of the electric mobility network. The reason, according to ERSE: the load, the cars, varies in time and space.
+- **There are four variants**, depending on the voltage level of the charger's connection: BT, MT, AT and MAT. All start from the BTN TAR, and the higher-voltage ones strip out the grids they don't use.
+- **Who bills whom.** The ORD bills the TAR ME to the CEME's electricity supplier (Regulamento n.º 7/2026, art. 10.º). The CEME, the company that sells energy to the driver on MOBI.E, passes it on in the driver's invoice, separately from the OPC's tariff.
 
 **What this gives the OPC:** the fixed grid cost of a MOBI.E charger is paid by the driver, per kWh. A fast charger that's hardly used doesn't pay for the power it has. There's only a grid cost when there are charging sessions.
 
@@ -76,12 +76,12 @@ Off MOBI.E, the OPC buys the charger's electricity from a supplier, like any con
 
 **On BTE and MT**, for DC chargers and car parks with many chargers, both power terms come in:
 
-- **Contracted power**: the highest quarter of an hour of the last 12 months. A 150 kW charger that once reaches 150 kW as a 15-minute average pays for 150 kW a day for a year, sessions or not.
+- **Contracted power**: the highest quarter of an hour of the last 12 months. A 150 kW charger that once reaches 150 kW as a 15-minute average pays for 150 kW every day for a year, sessions or not.
 - **Peak-hours power**: each kWh sold in those hours weighs heavily, because the price per kW is several times that of contracted power.
 
 The result: the grid's fixed cost moves from the driver, who paid it per kWh, to the OPC, who pays it per kW. The OPC has to recover it in the price it charges. At a charger with few sessions, that's a lot per kWh.
 
-## And the driver? Always pays, only where changes {#e-o-condutor}
+## And the driver? Always pays, just in a different place {#e-o-condutor}
 
 The TAR isn't just a matter for those who run or own chargers: it always ends up in the price of charging. On MOBI.E, it comes on the CEME's invoice, separately from the OPC's tariff. Off MOBI.E, you don't pay it separately: it's inside the price of the OPC or the eMSP, the company that sells you charging by card or app at chargers from several OPCs. And at a charger with few sessions, after 2027, the grid's fixed cost has to fit into the price of each kWh.
 
@@ -89,7 +89,7 @@ How you pay for charging at a public charger is in [charging on the road](/carre
 
 ## The maths for a little-used charger {#a-conta}
 
-To see how much the normal TAR weighs at a charger on BTE or MT, do the maths for a month of 30 days, with that year's prices:
+To see how heavily the normal TAR weighs on a charger on BTE or MT, do the maths for a month of 30 days, with that year's prices:
 
 1. **Fixed term** = contracted power (kW) × contracted power price × 30.
 2. **Peak-hours power** = (kWh in peak hours ÷ peak hours in the month) × peak-hours power price × 30.
@@ -104,7 +104,7 @@ This year's TAR prices, published by ERSE, and a worked example with them for a 
 
 {{factos kind=mercado series=tar}}
 
-The maths is an estimate, and it's only as good as its assumptions: the peak power, the kWh per month and the share of consumption in peak hours. The real figure depends on the cycle, the tariff option and the supplier. And it doesn't tell you whether to invest: it shows what weighs and what changes it. To do it with your own numbers, use the tools at the end of the page.
+The maths is an estimate, and it's only as good as its assumptions: the peak power, the kWh per month and the share of consumption in peak hours. The real figure depends on the cycle, the tariff option and the supplier. And it doesn't tell you whether to invest: it shows what matters and what changes it. To do it with your own numbers, use the tools at the end of the page.
 
 ### Who feels the change most {#quem-mais-sente-a-mudanca}
 
@@ -120,7 +120,7 @@ Each one works on a different part of the bill. Which one pays off depends on th
 - **Shave the peaks with a battery (BESS).** The battery supplies the peaks and the grid sees a lower power.
 - **Stay out of peak hours.** Higher prices or limited power in those hours lower the peak-hours power.
 - **Stay on MOBI.E until the end of the transition period**, on 31 December 2027, while the TAR ME exists.
-- **Join the charger to an installation with other loads**, a supermarket, for example. The fixed term is shared, but the charger's peak adds to the installation's, and the power drawn is the total's.
+- **Connect the charger to an installation with other loads**, a supermarket, for example. The fixed term is shared, but the charger's peak adds to the installation's, and the power drawn is the total's.
 - **On BTN, choose the tier by actual use**, not by the chargers' maximum power.
 
 How load management, OCPP and stationary batteries work is in [charging technology](/tecnologia-de-carregamento/).
@@ -137,7 +137,7 @@ A sub-CPE is an internal delivery point, with its own code, inside an installati
 - **On BTE and MT**, the contracted power is the maximum power drawn measured at the internal point. **On BTN**, it's the tier contracted with the sub-CPE's supplier, which can't be higher than the main installation's.
 - **The main installation pays the TAR on consumption by difference**, the so-called virtual metering point. On BTN, the main installation sits on the tier equal to or just above the maximum power drawn at that virtual point over the last 12 months (art. 98.º).
 
-[Who asks for a sub-CPE, how, and what it costs](/sub-cpe/).
+[Who applies for a sub-CPE, how, and what it costs](/sub-cpe/).
 
 ## Myths and mistakes {#mitos-e-enganos}
 

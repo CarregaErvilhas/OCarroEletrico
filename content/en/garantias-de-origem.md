@@ -37,7 +37,7 @@ None of this makes GOs worthless. They are the only legal way to prove origin on
 ### One GO per MWh, used only once {#uma-go-por-mwh}
 
 - **Each MWh can have only one GO** (DL 219-A/2026, art. 51.º, n.º 2).
-- **A GO can be sold separately from the energy** that produced it (art. 50.º, n.º 4). Then whoever produced that energy can no longer present it as renewable. That's what prevents double counting.
+- **A GO can be sold separately from the energy** it was issued for (art. 50.º, n.º 4). Then whoever produced that energy can no longer present it as renewable. That's what prevents double counting.
 - **It can be traded for 12 months** after the MWh is produced, and must be cancelled within 6 months of expiring (art. 51.º, n.º 6). Once used to prove origin, it's cancelled (n.º 8). Those that expire unused go into the residual mix (n.º 7).
 - **The residual mix** is the country's mix minus the part covered by cancelled GOs (art. 2.º, q)). It's what's left for anyone who proves nothing with GOs.
 - **It doesn't count towards national renewables targets** (Directive (EU) 2018/2001, art. 19.º, n.º 2).
@@ -100,7 +100,7 @@ Fleet taxation and charging at employees' homes are in [companies and fleets](/e
 
 From 13 December 2026, DL 219-A/2026 creates **renewable electricity certificates (TdE)** (art. 17.º). They cover renewable electricity supplied to electric cars at publicly accessible chargers.
 
-- **The OPC receives them**, not the driver (art. 17.º, n.º 3). Charging at a charger that isn't publicly accessible, at home, in a building's garage or at another private charger, is also left out.
+- **The OPC receives them**, not the driver (art. 17.º, n.º 3). Anyone charging at a charger that isn't publicly accessible, whether at home, in a building's garage or at another private charger, is left out too.
 - **How many**: each TdE represents 1 toe, a tonne of oil equivalent (n.º 1), but the law has 2 TdE issued for each toe of renewable electricity supplied (n.º 6). Each TdE is valid for 12 months from issue (n.º 7).
 - **How renewability is proved**: the OPC shows the ENSE that it cancelled GOs for the electricity supplied at its public chargers (n.º 4). The exception is a charger connected directly to renewable production, with no connection to the public grid and no GOs issued: then it all counts as renewable (n.º 5).
 - **How to apply**: the OPC registers on the Balcão Único da Energia, the energy one-stop portal, and keeps its renewable electricity data there (n.º 8). It reports to the ENSE, every quarter, the electricity supplied and its origin, by the end of the following month (art. 22.º, n.º 1, g), and n.º 2). Issuing carries a fee per certificate, updated every year; the amount is on the Balcão Único da Energia (art. 18.º).
@@ -118,7 +118,7 @@ In the transport target, renewable electricity supplied to road vehicles counts 
 
 ### Where the GOs come from {#de-onde-vem-as-go}
 
-Renewable electricity producers **must request** GOs for the energy they produce from the EEGO (DL 219-A/2026, art. 50.º, n.º 1). Small production and self-consumption listed in the law are exempt, for electricity fed in, up to 1 MW (n.º 11).
+Renewable electricity producers **must request** GOs for the energy they produce from the EEGO (DL 219-A/2026, art. 50.º, n.º 1). The small generators and self-consumption listed in the law are exempt for the electricity they feed in, up to 1 MW (n.º 11).
 
 A producer with direct price support, a legacy power purchase agreement (contrato de aquisição de energia, CAE) or a CAE termination agreement **must hand its GOs to the DGEG**, or the support scheme must have another mechanism that takes their market value into account. Without one of the two, it doesn't get paid (n.º 8).
 
@@ -128,7 +128,7 @@ In other words: GOs from wind, hydro, solar and renewable thermal power that con
 
 ### How they work {#como-funcionam-os-leiloes}
 
-- **Electronic auction** on the OMIP platform, monthly, quarterly or half-yearly (Despacho n.º 6560-B/2021, n.º 1). Since 2026 there are six a year, and in 2027 there are five.
+- **Electronic auction** on the OMIP platform, monthly, quarterly or half-yearly (Despacho n.º 6560-B/2021, n.º 1). There were six in 2026, and the 2027 calendar has five.
 - **Notice at least 20 days ahead.** The DGEG publishes the date, the quantities by technology and production period (the "lots"), the reserve price, the participation costs and any restrictions (n.os 4 and 5).
 - **Only legal entities take part**: registered with the EEGO, admitted as OMIP participants and qualified with a financial guarantee up to two working days before the auction, under OMIP's rules. An individual can't buy GOs at auction.
 - **Results come out per lot**, at a marginal price. The EEGO transfers the GOs to the winner's account (Despacho, n.º 14), and OMIP publishes past results.

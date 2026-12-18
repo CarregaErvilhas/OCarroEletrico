@@ -152,7 +152,7 @@ No fim do período transitório, a 31-12-2027, todos os postos passam a desinteg
 
 Se as faturas do sub-CPE ficarem por pagar, aplicam-se as regras de interrupção do Regulamento de Relações Comerciais, como em qualquer ponto de entrega. Por isso, o ORD tem de conseguir cortar o ponto interno, de preferência à distância.
 
-As instalações que já existiam quando o regulamento entrou em vigor têm até **12 meses** para se adaptar a isso, e a responsabilidade é do titular do sub-CPE. Não há uma data-limite clara: o artigo só produz efeitos desde 6-7-2026 e a contagem não está definida. Confirma no ORD.
+As instalações que já existiam quando o regulamento entrou em vigor têm até **12 meses** para se adaptar a isso, e a responsabilidade é do titular do sub-CPE. Não há uma data-limite clara: o artigo só produziu efeitos a partir de 6-7-2026 e a contagem não está definida. Confirma no ORD.
 
 :::aviso
 **Nesse prazo, a dívida do posto pode cortar a instalação principal.** Se o ORD não conseguir cortar o ponto interno por facto imputável ao cliente, pode cortar a instalação principal, com o pré-aviso regulamentar. Num condomínio, isto quer dizer que uma dívida do sub-CPE pode afetar os serviços comuns. Sem adaptação no prazo, a instalação deixa de poder ter ponto de entrega interno (Regulamento n.º 7/2026, art. 103.º).

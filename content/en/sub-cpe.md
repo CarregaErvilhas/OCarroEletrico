@@ -7,7 +7,7 @@ sourceSha: "f78fd03d67ed7a5f7e43af4fb24c16c8a55422dc248b779733974c43d74ca1fa"
 updated: "2026-12-13"
 ---
 
-A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the apartment building, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.
+A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the block of flats, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.
 
 :::essencial
 - **It's optional**: it isn't required to charge at home or in a building, and it won't become so in 2027.
@@ -50,9 +50,9 @@ The big difference is who pays whom. In the agreed model, the money for the ener
 - **It doesn't fix a lack of power.** That takes an upgrade.
 - **In a building with chargers on MOBI.E, it weighs more.** A sub-CPE forces all of them off the platform, as explained [under the building section](/sub-cpe/#no-condominio).
 
-## Who asks, and who has to say yes {#quem-pede}
+## Who applies, and who has to agree {#quem-pede}
 
-You don't ask as an owner in the building: the request belongs to the charger's OPC or DPC (Guia de Medição, Leitura e Disponibilização de Dados, ERSE's metering and data guide, or GMLDD, art. 11.º-A, n.º 1). If the wallbox is yours, you're its DPC and you can be the one who asks.
+You don't apply as a flat owner: the request belongs to the charger's OPC or DPC (Guia de Medição, Leitura e Disponibilização de Dados, ERSE's metering and data guide, or GMLDD, art. 11.º-A, n.º 1). If the wallbox is yours, you're its DPC and you can apply yourself.
 
 - **With express authorisation from the account holder** of the installation connected to the public grid (n.º 2). In a house, that's whoever holds the contract. In a building it's, as a rule, the condominium, through the common services contract. In a company, it's whoever holds the electricity contract.
 - **Right after the main meter.** The internal meter goes immediately downstream of the meter of the installation the charger connects to, and can't be in series with other internal meters already there (n.º 3). In a building, this is decided by the wiring diagram, not by conversation: first check [which board the charger is fed from](/carregar-em-casa/#de-que-quadro-sai-a-eletricidade).
@@ -62,19 +62,19 @@ If there's a dispute with the condominium or the installation's account holder, 
 
 ## How to ask for one, in nine steps {#como-se-pede}
 
-The process runs through the DSO (ORD), but whoever asks has to push it along. This is E-REDES's order; with another DSO, check.
+The process runs through the ORD, but the applicant has to push it along. This is the sequence at E-REDES; with another ORD, check.
 
 1. **Check it fits.** The installation is permanent, isn't only for electric mobility, and has a charging point. The internal meter sits downstream of the main one, not in series. Look at the [technical requirements](/sub-cpe/#requisitos-tecnicos-da-ligacao) now, especially 4G coverage and, above 41.4 kVA, the remote-controlled switch.
 2. **Get written authorisation** from the holder of the installation connected to the grid. Without it, the request goes nowhere.
-3. **Prepare the installation** before the request: the meter box and whatever else the tier requires. That's the applicant's job, not the DSO's (GMLDD, art. 11.º-A, n.º 4).
-4. **Send the request to the DSO**, online or at a service point. At E-REDES it's called a sub-metering request (PSUB). The documents are listed below.
+3. **Prepare the installation** before the request: the meter box and whatever else the tier requires. That's the applicant's job, not the ORD's (GMLDD, art. 11.º-A, n.º 4).
+4. **Send the request to the ORD**, online or at a service point. At E-REDES it's called a sub-metering request (PSUB). The documents are listed below.
 5. **Pay the regulated price** for the request and the meter. According to E-REDES, it's calculated from the voltage level of the secondary installation.
-6. **The DSO assigns the sub-CPE**, a new code for the secondary installation.
+6. **The ORD assigns the sub-CPE**, a new code for the secondary installation.
 7. **Certify the installation** with the DGEG or a certification body, once the sub-CPE has been assigned. It's mandatory, and it's on you.
 8. **Sign a supply contract** with the supplier the sub-CPE holder chooses. The contract stays at the same voltage level as the main installation. At E-REDES, this contract is what triggers the order to install the meter and connect the point.
 9. **It goes live**: quarter-hourly readings, data for each contract holder and a separate bill for the sub-CPE.
 
-The DSO has at most two months to install the meter, counted from the request, as long as it has access to the installation and the meter sits downstream of the main one, not in series (GMLDD, art. 11.º-A, n.º 7). But in E-REDES's order the meter only goes in after the supply contract: ask the DSO when the clock starts. Preparing the installation and certifying it are the applicant's job, and they're usually what slows things down.
+The ORD has at most two months to install the meter, counted from the request, as long as it has access to the installation and the meter sits downstream of the main one, not in series (GMLDD, art. 11.º-A, n.º 7). But in the E-REDES sequence the meter only goes in after the supply contract: ask the ORD when the clock starts. Preparing the installation and certifying it are the applicant's job, and they're usually what slows things down.
 
 ### What to bring to the request {#documentos}
 
@@ -90,20 +90,20 @@ Above 41.4 kVA, add a technical description of the equipment, including the spec
 
 ## Before the meter arrives: what E-REDES requires {#requisitos-tecnicos-da-ligacao}
 
-E-REDES sets technical conditions for each tier of sub-metering connection. These are the grid operator's rules, not law, and another DSO may have its own. The installation has to be ready before the meter arrives.
+E-REDES sets technical conditions for each tier of sub-metering connection. These are the grid operator's rules, not law, and another ORD may have its own. The installation has to be ready before the meter arrives.
 
 At every tier:
 
-- the meter box or cabinet is accessible to the DSO; once the sub-CPE is assigned, and before the meter arrives, label it with that code, visibly and permanently;
+- the meter box or cabinet is accessible to the ORD; once the sub-CPE is assigned, and before the meter arrives, label it with that code, visibly and permanently;
 - **there has to be 4G mobile coverage** where the meter goes. A basement or underground car park may have none: check before you apply;
 - the installation follows the low-voltage technical rules (RTIEBT) and the [DGEG technical guide](/instalacao-eletrica/), or the safety rules for substations and transformer stations at MV and HV.
 
 By tier:
 
 - **LV up to 41.4 kVA.** Possible with the main installation at HV, MV, BTE or BTN (normal low voltage). A meter box is enough. Cables into the meter are at most 16 mm² copper or 25 mm² aluminium.
-- **LV above 41.4 kVA and up to 630 kVA.** Only with the main installation at HV, MV or BTE. Besides the meter box, you need a box for the current transformers and a **remote-controlled switch** downstream of the meter, preferably in the charger's cabinet and accessible to the DSO. The boxes must be sealable.
-- **MV.** Only at 10, 15 or 30 kV, and only with the main installation at HV or MV. A metering cell approved by E-REDES, which must be sealable, a metering cabinet next to it and a remote-controlled MV switch downstream of the cell, preferably on the MV floor and accessible to the DSO.
-- **HV.** Only with the main installation at HV, and always assessed case by case between the DSO and the customer. Space for current and voltage transformers, with sealable secondary terminals, a metering cabinet and a remote-controlled switch downstream of the transformers, preferably on the HV floor and accessible to the DSO. Other configurations can also be agreed between E-REDES and the developer.
+- **LV above 41.4 kVA and up to 630 kVA.** Only with the main installation at HV, MV or BTE. Besides the meter box, you need a box for the current transformers and a **remote-controlled switch** downstream of the meter, preferably in the charger's cabinet and accessible to the ORD. The boxes must be sealable.
+- **MV.** Only at 10, 15 or 30 kV, and only with the main installation at HV or MV. A metering cell approved by E-REDES, which must be sealable, a metering cabinet next to it and a remote-controlled MV switch downstream of the cell, preferably on the MV floor and accessible to the ORD.
+- **HV.** Only with the main installation at HV, and always assessed case by case between the ORD and the customer. Space for current and voltage transformers, with sealable secondary terminals, a metering cabinet and a remote-controlled switch downstream of the transformers, preferably on the HV floor and accessible to the ORD. Other configurations can also be agreed between E-REDES and the developer.
 
 At LV above 41.4 kVA, at MV and at HV, the switch is controlled remotely. E-REDES puts a communication device in the meter box, with two inputs to read the switch's status and two outputs to open and close it. You provide the power relay next to the switch, which isolates the control circuit, the terminal strip in the meter box for its status and for the open and close commands, and the polarity.
 
@@ -111,7 +111,7 @@ At LV above 41.4 kVA, at MV and at HV, the switch is controlled remotely. E-REDE
 **On a BTN installation, the sub-CPE stops at 41.4 kVA.** For a sub-CPE above that, the main installation has to be on BTE, MV or HV.
 :::
 
-The remote-controlled switch above 41.4 kVA is the technical side of the [non-payment rule](/sub-cpe/#falta-de-pagamento): the DSO has to be able to cut the internal point remotely.
+The remote-controlled switch above 41.4 kVA is the technical side of the [non-payment rule](/sub-cpe/#falta-de-pagamento): the ORD has to be able to cut the internal point remotely.
 
 ## What it costs: the meter has a regulated price, the rest is a quote {#quanto-custa}
 
@@ -119,7 +119,7 @@ There are three parts: the meter, the work and the energy. Nobody should quote y
 
 - **The meter** has a regulated price per unit, approved every year by ERSE, covering purchase, installation, operation and maintenance. The ORDs propose the amount by 15 September. Without a proposal, the self-consumption price for generation or storage equipment applies (Regulamento n.º 7/2026, art. 100.º). Ask the ORD for the figure at your voltage level.
 - **The work**: adapting the installation, certification, the certified technician and, if needed, the cut-off equipment. Each case gets its own quote.
-- **At E-REDES**, according to E-REDES itself, the metering equipment becomes the property of whoever asked and is renewed after ten years. During that time, maintenance is E-REDES's. It's each operator's own practice: check with the ORD in your area.
+- **At E-REDES**, according to E-REDES itself, the metering equipment becomes the applicant's property and is renewed after ten years. During that time, maintenance is E-REDES's. It's each operator's own practice: check with the ORD in your area.
 - **The energy** is paid at the sub-CPE contract's price, plus the grid access tariffs (tarifas de acesso às redes, TAR). As anywhere in the electricity sector, it isn't just the kWh: the power charge counts too. The internal point pays every TAR component except reactive energy (Regulamento n.º 7/2026, art. 99.º). The detail is in [grid access tariffs](/tarifas-de-acesso/).
 
 ### You don't pay for the energy twice {#sem-duplicar}
@@ -128,13 +128,13 @@ The charger's energy is no longer billed on the main contract and moves to the s
 
 ## In a building: who signs, and what changes for the neighbours {#no-condominio}
 
-- **The management authorises it.** The main contract's holder is, as a rule, the condominium, through the common services contract. The building's management signs the authorisation, and the owners' meeting should agree, because the sub-CPE creates a new meter inside a shared installation. As for the majority needed, ask the management. If there's a dispute, get legal support.
+- **The building's management authorises it.** The main contract's holder is, as a rule, the condominium, through the common services contract. The building's management signs the authorisation, and the owners' meeting should agree, because the sub-CPE creates a new meter inside a shared installation. Ask the management what majority is needed. If there's a dispute, get legal support.
 - **It doesn't replace the notice to install the charger.** A sub-CPE doesn't do away with the prior notice to the management to install the charger in the parking space (DL 93/2025, art. 23.º). They're two separate procedures: one is the right to install the charger, the other is separating the consumption. The first is covered in [how to notify the building](/carregar-em-casa/#comunicacao-previa).
 - **A building can have several sub-CPEs**, one per charger or one per group of chargers, as long as each meets the technical conditions. What can't happen is an internal meter in series with another.
 - **The agreement still works.** If the condominium doesn't want to touch the common services contract, the agreed model is still valid, and it's often the simplest solution. ERSE says explicitly that joining the sub-CPE scheme is optional.
 
 :::aviso
-**Chargers on MOBI.E in the building? They all come off.** A sub-CPE forces every charger in the installation off the EGME's platform, not just the requester's (Regulamento n.º 7/2026, art. 101.º, n.º 2). In a building where several owners are on MOBI.E, this affects the neighbours.
+**Chargers on MOBI.E in the building? They all come off.** A sub-CPE forces every charger in the installation off the EGME's platform, not just the applicant's (Regulamento n.º 7/2026, art. 101.º, n.º 2). In a building where several owners are on MOBI.E, this affects the neighbours.
 :::
 
 At the end of the transition period, on 31 December 2027, every charger comes off the platform anyway (Regulamento n.º 7/2026, art. 101.º, n.º 4, and DL 93/2025, art. 44.º, as amended by DL 155/2026). A charger connected to MOBI.E is the previous regime's model, and it only lasts until then. How it works until that date is in [on MOBI.E or not](/carregar-em-casa/#ligado-a-mobi-e-ou-nao).
@@ -152,7 +152,7 @@ At the end of the transition period, on 31 December 2027, every charger comes of
 
 If the sub-CPE's bills go unpaid, the interruption rules of the Commercial Relations Regulation apply, as at any delivery point. So the ORD must be able to cut off the internal point, preferably remotely.
 
-Installations that already existed when the regulation came into force have up to **12 months** to adapt to this, and the responsibility lies with the sub-CPE's holder. There's no clear deadline: the article only takes effect from 6 July 2026 and how to count isn't defined. Check with the ORD.
+Installations that already existed when the regulation came into force have up to **12 months** to adapt to this, and the responsibility lies with the sub-CPE's holder. There's no clear deadline: the article only took effect on 6 July 2026 and it doesn't say when the 12 months start. Check with the ORD.
 
 :::aviso
 **Within that period, the charger's debt can cut off the main installation.** If the ORD can't cut off the internal point for reasons attributable to the customer, it can cut off the main installation, with the regulatory prior notice. In a building, that means a sub-CPE debt can affect the common services. Without adapting in time, the installation can no longer have an internal delivery point (Regulamento n.º 7/2026, art. 103.º).

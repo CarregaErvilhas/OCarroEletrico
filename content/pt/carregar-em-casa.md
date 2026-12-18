@@ -208,7 +208,7 @@ O carregamento bidirecional põe a bateria do carro a alimentar outras coisas. H
 - **Falta uma norma europeia consolidada** para o bidirecional em AC ou DC, e a interoperabilidade é o principal obstáculo.
 - **Em Portugal, o V2H tem a porta aberta** pelo DL 93/2025, através do autoconsumo. O V2G comercial ainda é residual.
 
-Os standards que vais ouvir:
+As normas que vais ouvir:
 
 - **ISO 15118-20**: a comunicação entre carro e posto que suporta o bidirecional e o Plug & Charge. A ISO 15118-2 é a primeira geração, só num sentido.
 - **OCPP**: o protocolo entre o posto e o sistema que o gere.
@@ -220,6 +220,6 @@ Os standards que vais ouvir:
 - **"O condomínio tem de autorizar."** Não tem. O direito de instalar é teu (art. 23.º, n.º 1). O condomínio só se pode opor num dos cinco casos da lei, e tem 30 dias para o fazer.
 - **"São precisos dois terços e o condomínio tem 60 dias."** Essas eram as regras do regime anterior, já revogado (DL 39/2010, art. 29.º), tal como a "linha arquitetónica". Hoje: maioria simples do valor total do prédio e 30 dias.
 - **"Uma wallbox mais potente carrega mais depressa."** Só até ao limite do carregador de bordo do carro. Acima disso, não ganhas nada.
-- **"O cabo que veio com o carro serve para todos os dias."** É um carregador ocasional, feito para um recurso. Para todos os dias, uma wallbox, ou pelo menos uma tomada reforçada revista por um eletricista certificado.
+- **"O cabo que veio com o carro serve para todos os dias."** É um carregador de recurso, para uso ocasional. Para todos os dias, uma wallbox, ou pelo menos uma tomada reforçada revista por um eletricista certificado.
 - **"É a wallbox que carrega a bateria."** Quem carrega a bateria é o carregador de bordo do carro. A wallbox e o cabo só fornecem a energia com segurança.
 - **"Num prédio novo, cada lugar já tem ligação."** Não necessariamente. A lei só obriga a preparar uma parte dos lugares. Confirma antes de comprar a wallbox.

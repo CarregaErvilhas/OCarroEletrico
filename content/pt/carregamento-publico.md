@@ -164,7 +164,7 @@ Há mais regras do teu lado:
 
 O apoio é dado pelo OPC do posto, não pela MOBI.E, lembra a UVE. E a lei obriga o OPC a ter apoio ao condutor disponível durante todo o tempo em que o posto está a funcionar (DL 93/2025, art. 13.º, n.º 1, k).
 
-- **O número está na etiqueta do posto e na app do OPC.** É o OPC quem o publica, também no Ponto de Acesso Nacional. Não confies num número de memória: os números mudam. E as listas da DGEG de OPC e de CEME não têm telefones.
+- **O número está na etiqueta do posto e na app do OPC.** É o OPC quem o publica, também no NAP, o Ponto de Acesso Nacional (PAN). Não confies num número de memória: os números mudam. E as listas da DGEG de OPC e de CEME não têm telefones.
 - **Desconfia do telefone dos mapas.** Um número que aparece num mapa como o OpenStreetMap pode ser da loja ou do dono do local, e não do apoio ao posto.
 - **Cabo cortado ou posto vandalizado?** Avisa o OPC. Segundo a UVE, os furtos de cabos têm afetado sobretudo postos rápidos.
 
@@ -183,9 +183,9 @@ Primeiro o OPC, sempre. Se não resolver, depende do problema:
 | Fatura, preço cobrado, serviço mal prestado, OPC que não responde | ERSE, pela reclamação | No livro de reclamações do OPC, no local ou no [eletrónico](https://www.livroreclamacoes.pt/). Segundo a ENSE, o OPC tem de responder em 15 dias úteis |
 | Posto perigoso, sem inspeção ou sem licença; preço ou informação obrigatória não afixados; recusa de carregar sem razão técnica | ENSE, por denúncia | O [formulário de denúncias](https://www.ense-epe.pt/denuncias/) da ENSE, o email denuncias@ense-epe.pt ou a linha verde 800 914 146 |
 | Acidente ou incidente elétrico num posto | O 112, se houver risco; depois o OPC, que o tem de comunicar à DGEG e à ENSE | A ENSE tem uma linha para acidentes e incidentes no setor da energia, 91 20 20 020, e o email acidentes@ense-epe.pt |
-| Dados errados nas apps e mapas: posto que não existe, disponibilidade ou preço errados | O OPC; a AMT fiscaliza a partilha de dados | Os dados vêm do OPC, através da EADME e do Ponto de Acesso Nacional |
+| Dados errados nas apps e mapas: posto que não existe, disponibilidade ou preço errados | O OPC; a AMT fiscaliza a partilha de dados | Os dados vêm do OPC, através da EADME e do NAP |
 
-Como os dados de cada posto chegam às apps está em [o Ponto de Acesso Nacional e os dados dos postos](/afir-nap/).
+Como os dados de cada posto chegam às apps está em [o NAP e os dados dos postos](/afir-nap/).
 
 ### Porque é assim {#porque-e-assim}
 

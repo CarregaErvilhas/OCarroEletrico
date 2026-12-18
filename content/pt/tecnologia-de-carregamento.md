@@ -119,7 +119,7 @@ Um BESS (Battery Energy Storage System) é uma bateria fixa instalada junto do p
 
 ### Para que serve {#para-que-serve-um-bess}
 
-- **Cortar picos (peak shaving).** Os postos rápidos puxam potência aos picos, altos e imprevisíveis, e a potência contratada paga-se por esses picos. O BESS descarrega nos picos e baixa a potência pedida à rede. [Como se paga a rede quando se opera um posto](/tarifas-de-acesso/).
+- **Cortar picos (peak shaving).** Os postos rápidos puxam potência em picos, altos e imprevisíveis, e a potência contratada paga-se por esses picos. O BESS descarrega nos picos e baixa a potência pedida à rede. [Como se paga a rede quando se opera um posto](/tarifas-de-acesso/).
 - **Ganhar tempo.** Dá para instalar mais carregadores, ou mais potentes, sem esperar por um reforço da rede, que pode levar meses ou anos.
 - **Apoiar a rede.** Amortece variações no ponto de ligação e, conforme o mercado, pode vender flexibilidade (reserva de frequência, deslocação de consumo) ou fazer arbitragem de preços.
 - **Reserva.** Em alguns casos, alimenta o posto durante uma falha da rede.
@@ -154,7 +154,7 @@ Muitos carregadores rápidos são um armário de potência com módulos, ligado 
 
 ### O operador também pode limitar {#o-operador-pode-limitar}
 
-O operador pode limitar a potência de cada tomada abaixo do que o carregador consegue, por exemplo por causa da ligação à rede do local. Uma bateria estacionária pode compensar parte disso ([o que faz um BESS](/tecnologia-de-carregamento/#bess)). O que o posto declara no Ponto de Acesso Nacional é a declaração do operador. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
+O operador pode limitar a potência de cada tomada abaixo do que o carregador consegue, por exemplo por causa da ligação à rede do local. Uma bateria estacionária pode compensar parte disso ([o que faz um BESS](/tecnologia-de-carregamento/#bess)). O valor que o posto tem no NAP, o Ponto de Acesso Nacional (PAN), é o que o operador declarou. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
 
 ## Mitos e enganos {#mitos-e-enganos}
 

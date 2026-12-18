@@ -7,7 +7,7 @@ sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
 updated: "2026-12-13"
 ---
 
-Cada Estado-membro tem um Ponto de Acesso Nacional (NAP), onde se publicam os dados dos postos de carregamento: onde estão, que fichas têm, se estão livres e quanto custam. O AFIR obriga os OPC, quem opera os postos públicos e semipúblicos, a pôr lá esses dados. Em Portugal, o NAP é gerido pelo IMT-IP e alimentado pela MOBI.E, que recebe os dados dos OPC como EADME.
+Cada Estado-membro tem um NAP, o Ponto de Acesso Nacional (PAN), onde se publicam os dados dos postos de carregamento: onde estão, que fichas têm, se estão livres e quanto custam. O AFIR obriga os OPC, quem opera os postos públicos e semipúblicos, a pôr lá esses dados. Em Portugal, o NAP é gerido pelo IMT-IP e alimentado pela MOBI.E, que recebe os dados dos OPC como EADME.
 
 :::essencial
 - **O NAP é um ponto de acesso, não uma base de dados central**: cada país tem o seu, e os OPC entregam-lhe os dados estáticos e dinâmicos de cada posto (AFIR, art. 20.º).
@@ -39,7 +39,7 @@ Se só queres encontrar um posto e carregar, o que precisas está em [carregar n
 
 ### CEAP: a porta europeia, sem dados próprios {#ceap}
 
-O AFIR prevê também um Ponto de Acesso Comum Europeu (CEAP), alojado no [Observatório Europeu dos Combustíveis Alternativos](https://alternative-fuels-observatory.ec.europa.eu) (EAFO). É uma porta de entrada para descobrir os dados publicados em cada NAP nacional. Não guarda dados: encaminha quem procura para a informação que está nos NAPs. A criação está prevista até 31 de dezembro de 2026.
+O AFIR prevê também um Ponto de Acesso Comum Europeu (CEAP), alojado no [Observatório Europeu dos Combustíveis Alternativos](https://alternative-fuels-observatory.ec.europa.eu) (EAFO). É uma porta de entrada para descobrir os dados publicados em cada NAP nacional. Não guarda dados: encaminha quem procura para a informação que está nos NAP. A criação está prevista até 31 de dezembro de 2026.
 
 ## O que um OPC tem de pôr no NAP {#o-que-os-opc-publicam}
 
@@ -94,12 +94,12 @@ Os endereços do NAP português são publicados com licenças de livre acesso. O
 
 - **O tarifário dos OPC** da MOBI.E é publicado em CSV, no sítio da MOBI.E.
 - **A lista atualizada de OPC registados** está na DGEG. A dos CEME também, enquanto durar o regime transitório.
-- **Para listas de NAPs, OPC ou eMSP de outros países**, a fonte autoritativa são os registos IDRO nacionais. Há também uma [lista de NAPs europeus para o carregamento](https://evnapdata.eu/naps).
+- **Para listas de NAP, OPC ou eMSP de outros países**, a fonte que faz fé são os registos IDRO nacionais. Há também uma [lista de NAP europeus para o carregamento](https://evnapdata.eu/naps).
 - **Para o preço e o estado de um posto agora**, usa as ferramentas no fim da página: leem o NAP da MOBI.E.
 
-## DATEX II: a língua comum dos NAPs {#datex-ii}
+## DATEX II: a língua comum dos NAP {#datex-ii}
 
-O DATEX II é a norma europeia (CEN/TS 16157) para trocar dados de tráfego e de mobilidade. No AFIR, é o formato de referência para publicar nos NAPs os dados das infraestruturas de combustíveis alternativos. É ele que torna esses dados interoperáveis entre Estados-membros.
+O DATEX II é a norma europeia (CEN/TS 16157) para trocar dados de tráfego e de mobilidade. No AFIR, é o formato de referência para publicar nos NAP os dados das infraestruturas de combustíveis alternativos. É ele que torna esses dados interoperáveis entre Estados-membros.
 
 ### Dois conjuntos: o que fica e o que muda {#estrutura-de-dados}
 
@@ -118,11 +118,11 @@ As classes de potência do AFIR (anexo III) são as do reporte: até 22 kW é po
 - **Acesso**: aberto, com chave ou com contrato formal, conforme o NAP.
 - **Hierarquia típica**: site (o local) → EVSE (o ponto de carregamento) → conector.
 
-A [documentação e os schemas da versão 3](https://datex2.eu) estão no sítio do DATEX II. Há também o [portal de consulta dos NAPs em DATEX II](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
+A [documentação e os schemas da versão 3](https://datex2.eu) estão no sítio do DATEX II. Há também o [portal de consulta dos NAP em DATEX II](https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html).
 
 ## Mitos e enganos {#mitos-e-enganos}
 
-- **"Há um NAP europeu com os dados de todos os postos."** Não há. Cada Estado-membro opera o seu. O CEAP, previsto no AFIR, é uma porta de entrada para os NAPs nacionais e não guarda dados.
+- **"Há um NAP europeu com os dados de todos os postos."** Não há. Cada Estado-membro opera o seu. O CEAP, previsto no AFIR, é uma porta de entrada para os NAP nacionais e não guarda dados.
 - **"O NAP é uma base de dados central."** É um ponto de acesso: agrega e disponibiliza o que os OPC lhe entregam.
 - **"O NAP nasceu com o AFIR."** Já existia com a Diretiva ITS 2010/40/UE, para dados de mobilidade em geral. O AFIR estendeu-o ao carregamento elétrico (art. 20.º).
 - **"Se a plataforma de gestão publica por mim, a responsabilidade é dela."** É do OPC, publique quem publicar (AFIR, art. 20.º).

@@ -115,4 +115,4 @@ Uma bateria que já não serve bem num carro pode ainda guardar energia num edif
 - **"Os carregamentos rápidos dão cabo da bateria."** Segundo a UVE, esse desgaste só se viu em casos extremos, como táxis e TVDE. AC para todos os dias, rápidos para as viagens.
 - **"60 kWh são 60 kWh."** Uma LFP e uma NMC com a mesma capacidade não se comportam igual. E os fabricantes não deixam usar toda a capacidade física.
 - **"Numa viagem, conta a potência máxima."** Conta mais a curva de carregamento do que o pico anunciado.
-- **"A garantia são 8 anos e pronto."** A UVE aconselha a lê-la toda. Vê o SoH mínimo no fim do período, o limite de quilómetros e as condições de utilização. Em uso profissional, pode ser mais restrita.
+- **"A garantia são 8 anos e pronto."** A UVE aconselha lê-la toda. Vê o SoH mínimo no fim do período, o limite de quilómetros e as condições de utilização. Em uso profissional, pode ser mais restrita.

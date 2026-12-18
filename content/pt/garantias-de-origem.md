@@ -41,7 +41,7 @@ Nada disto tira valor às GO. São o único instrumento legal para provar a orig
 - **Pode ser transacionada durante 12 meses** depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As que caducam sem uso entram no cabaz energético residual (n.º 7).
 - **O cabaz residual** é o mix do país sem a parte coberta por GO canceladas (art. 2.º, q)). É o que fica para quem não prova nada com GO.
 - **Não conta para as metas nacionais de renováveis** (Diretiva (UE) 2018/2001, art. 19.º, n.º 2).
-- **Vale entre países.** As GO emitidas noutros Estados-Membros são reconhecidas em Portugal, salvo suspeita fundada (DL 219-A/2026, art. 51.º, n.º 9). A REN está ligada à AIB, a associação europeia das entidades emissoras, o que permite importar e exportar GO.
+- **Vale entre países.** As GO emitidas noutros Estados-membros são reconhecidas em Portugal, salvo suspeita fundada (DL 219-A/2026, art. 51.º, n.º 9). A REN está ligada à AIB, a associação europeia das entidades emissoras, o que permite importar e exportar GO.
 
 Cada GO diz o tipo e a fonte, as datas de início e fim da produção e a instalação: identificação, local, tipo e capacidade (art. 51.º, n.º 4). Diz também se teve apoio ao investimento ou outro apoio, a data de entrada em serviço, o país e a entidade emissora, e traz um número único. As de instalações com menos de 50 kW podem ter informação simplificada (n.º 5).
 
@@ -72,7 +72,7 @@ A ERSE publica o "mix base do sistema": é o que mostra um comercializador que n
 
 ## Quanto custa pôr o carro a verde {#quanto-custa}
 
-Muito pouco, ao preço dos leilões. A conta: o preço de uma GO por MWh, a dividir por 10, dá o custo em cêntimos por kWh. Multiplica pelos kWh que o teu carro carrega num ano. Usa o preço do [último leilão](/garantias-de-origem/#os-numeros-dos-leiloes), com a data: o preço das GO variou mais de quarenta vezes entre 2022 e 2025.
+Muito pouco, ao preço dos leilões. A conta: o preço de uma GO por MWh, a dividir por 10, dá o custo em cêntimos por kWh. Multiplica pelos kWh que o teu carro carrega num ano. Usa o preço do [último leilão](/garantias-de-origem/#os-numeros-dos-leiloes), com a data: entre 2022 e 2025, o preço mais alto das GO foi mais de quarenta vezes o mais baixo.
 
 Esse é o preço grossista em Portugal. Uma tarifa "verde" pode custar mais do que isso, porque o comercializador junta a sua margem.
 
@@ -128,7 +128,7 @@ Ou seja: as GO da eólica, da hídrica, da solar e da térmica renovável que os
 
 ### Como funcionam {#como-funcionam-os-leiloes}
 
-- **Leilão eletrónico**, na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Desde 2026 são seis por ano, e em 2027 são cinco.
+- **Leilão eletrónico**, na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Em 2026 foram seis, e o calendário de 2027 prevê cinco.
 - **Convocatória pelo menos 20 dias antes.** A DGEG publica a data, as quantidades por tecnologia e por período de produção (os "lotes"), o preço de reserva, os custos de participação e eventuais restrições (n.os 4 e 5).
 - **Só entram pessoas coletivas**, registadas na EEGO, admitidas como participantes no OMIP e qualificadas com garantia financeira até dois dias úteis antes do leilão, segundo as regras do OMIP. Um particular não compra GO no leilão.
 - **O resultado sai por lote**, com um preço marginal. A EEGO transfere as GO para a conta de quem ganhou (Despacho, n.º 14), e o OMIP publica o histórico dos resultados.
