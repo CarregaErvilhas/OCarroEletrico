@@ -7,7 +7,7 @@ sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
 updated: "2026-12-13"
 ---
 
-To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, it is the OPC, the company that operates it, that answers for it, not MOBI.E.
+To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, the responsibility lies with the OPC, the company that operates it, not MOBI.E.
 
 :::essencial
 - **Which charger**: day to day, a normal charger while the car is parked anyway; on a trip, a rapid one up to about 80 %, then on to the next.

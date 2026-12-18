@@ -82,7 +82,7 @@ Decalques que já apareceram e não se repetem:
 | Em vez de | Escreve |
 | --- | --- |
 | foresees support | provides for support |
-| the one who answers is the OPC | it is the OPC that answers for it |
+| the one who answers is the OPC | the OPC is responsible |
 | the free line | the freephone line |
 | a number to know by heart | a single figure to memorise |
 | whoever sells you energy | the companies that sell energy |
