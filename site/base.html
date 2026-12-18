@@ -37,7 +37,6 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-{{page.feed}}
 <script type="application/ld+json">{{page.jsonld}}</script>
 <link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/vizinho.css">
@@ -111,7 +110,7 @@
   :root[data-contrast][data-theme="dark"] { --bg: #000000; --bg-alt: #0d0d0d; --card: #000000; --fg: #ffffff; --muted: #e6e6e6; --line: #ffffff; --ctl: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --ink-soft: #0a2a4a; --on-ink: #000000; --sun-soft: #332b00; --sun-ink: #ffe680; --sun-border: #ffffff; --mark: rgba(255, 225, 77, .5); --go: #ffb066; --go-shadow: #b8650f; --go-soft: #3a1d00; --go-text: #000000; --go-ink: #ffd2a3; --old: #1a1a1a; --old-ink: #e6e6e6; --code-bg: #111111; --shadow: 0 0 0 transparent; }
   :root[data-contrast] a { text-decoration: underline; }
   :root[data-contrast] :focus-visible { outline-width: 4px; }
-  :root[data-contrast] :is(.topic, .mini a, .fact, .brief, .box, .table, .art-tools, .art-next, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .news-list a, .grupo-jump a, .mate-bubble) { border: 2px solid var(--line); }
+  :root[data-contrast] :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble) { border: 2px solid var(--line); }
   :root[data-contrast] .blob { display: none; }
   /* Bigger text: root scaling with more room between lines, letters and words. */
   :root[data-large] { font-size: 120%; }
@@ -437,17 +436,6 @@
   .legal .ctas { margin-top: 28px; }
   .legal .back { margin-top: 32px; }
   .back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 12px; font-weight: 800; }
-  /* News */
-  .briefs { display: flex; flex-direction: column; gap: 22px; max-width: 760px; padding-block: 24px 40px; }
-  .brief { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; display: flex; flex-direction: column; gap: 10px; }
-  .brief h2 { font-size: clamp(1.375rem, 2.8vw, 1.75rem); }
-  .brief h2 a { color: inherit; text-decoration: none; }
-  .brief .prose { gap: 12px; }
-  .brief .lide { font-size: inherit; font-weight: inherit; }
-  .news-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; }
-  .news-list a { display: flex; flex-direction: column; gap: 6px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px; color: inherit; text-decoration: none; height: 100%; }
-  .news-list time { font-size: .875rem; font-weight: 800; color: var(--ink-strong); }
-  .news-list h3 { font-size: 1.125rem; line-height: 1.3; }
   /* Footer */
   footer { border-top: 1px solid var(--line); }
   .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding-block: 28px; font-size: .9375rem; color: var(--muted); }
@@ -473,7 +461,7 @@
     .mate:nth-child(3n) .mate-pic img { animation-delay: -2.2s; }
   }
   @media (forced-colors: active) {
-    :is(.topic, .mini a, .fact, .brief, .box, .table, .art-tools, .art-next a, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .news-list a, .grupo-jump a, .mate-bubble, .prose ul.myths li) {
+    :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next a, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble, .prose ul.myths li) {
       border: 1px solid CanvasText;
     }
     :is(.seg [aria-current="page"], .pill[aria-current="true"], .pill[aria-pressed="true"], .toc a.target-current) {
@@ -558,7 +546,6 @@
     <a class="logo" href="{{page.home}}"><svg aria-hidden="true"><use href="#logo-car"/></svg><span>O Carro Elétrico</span></a>
     <nav class="links" aria-label="{{s.nav.primary}}">
       <a href="{{page.home}}#temas">{{s.nav.temas}}</a>
-      <a href="{{page.home}}novidades/" {{page.nav.novidades}}>{{s.nav.novidades}}</a>
       <a href="{{page.home}}grupo/" {{page.nav.grupo}}>{{s.nav.grupo}}</a>
       <a href="{{page.home}}sobre/" {{page.nav.sobre}}>{{s.nav.sobre}}</a>
     </nav>
@@ -590,7 +577,6 @@
   </form>
   <nav class="nav-panel" id="nav-menu" popover="auto" aria-label="{{s.nav.menu}}">
     <a href="{{page.home}}#temas">{{s.nav.temas}}</a>
-    <a href="{{page.home}}novidades/" {{page.nav.novidades}}>{{s.nav.novidades}}</a>
     <a href="{{page.home}}grupo/" {{page.nav.grupo}}>{{s.nav.grupo}}</a>
     <a href="{{page.home}}sobre/" {{page.nav.sobre}}>{{s.nav.sobre}}</a>
   </nav>
@@ -603,7 +589,6 @@
     <a class="logo" href="{{page.home}}"><svg aria-hidden="true"><use href="#logo-car"/></svg><span>O Carro Elétrico</span></a>
     <p>{{page.credit}} {{s.foot.disclaimer}}</p>
     <nav aria-label="{{s.foot.nav}}">
-      <a href="{{page.home}}novidades/">{{s.nav.novidades}}</a>
       <a href="{{page.home}}grupo/">{{s.nav.grupo}}</a>
       <a href="{{page.home}}sobre/">{{s.nav.sobre}}</a>
       <a href="{{page.home}}privacidade/">{{s.foot.privacy}}</a>

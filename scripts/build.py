@@ -34,7 +34,7 @@ KEY_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 OG_LOCALE = {"pt": "pt_PT", "en": "en_GB"}
 HTML_LANG = {"pt": "pt-PT", "en": "en"}
 # Pages that exist in both languages without being a Voltaria skill.
-EXTRA_PAGES = ("novidades", "privacidade", "condicoes", "licenciamento", "grupo", "sobre")
+EXTRA_PAGES = ("privacidade", "condicoes", "licenciamento", "grupo", "sobre")
 # Extra pages whose English URL uses a translated slug (others keep the same slug).
 EXTRA_SLUGS = {
     "condicoes": {"pt": "condicoes", "en": "terms"},
@@ -93,7 +93,6 @@ class Site:
         # the image changes, and a page URL they re-crawl never keeps pointing at a stale or missing image.
         og = (SITE / "static" / "og.png").read_bytes()
         self.og_image = f"{oce.SITE_URL}/og.png?v={hashlib.sha256(og).hexdigest()[:10]}"
-        self.news = {lang: oce.news(lang) for lang in oce.LANGS}
         self.sitemap = {}
         self.anchors = {}
         self.search_entries = {lang: [] for lang in oce.LANGS}
@@ -139,12 +138,10 @@ class Site:
             "page.href.en": "/en/" + (f"{slug_for('en', other_slug)}/" if other_slug and self.has_page("en", other_slug) else ""),
             "page.href.terms": f"{lang_prefix(lang)}/{slug_for(lang, 'condicoes')}/",
             "page.href.licensing": f"{lang_prefix(lang)}/{slug_for(lang, 'licenciamento')}/",
-            "page.feed": f'<link rel="alternate" type="application/atom+xml" href="{lang_prefix(lang)}/novidades/feed.xml" title="{esc(self.s(lang, "news.title"))}">',
             "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
             "page.credit": self.s(lang, "foot.credit", date=oce.fmt_date(self.vdate, lang)),
             "page.search_index": f"{lang_prefix(lang)}/search.json",
-            "page.nav.novidades": 'aria-current="page"' if slug == "novidades" else "",
             "page.nav.grupo": 'aria-current="page"' if slug == "grupo" else "",
             "page.nav.sobre": 'aria-current="page"' if slug == "sobre" else "",
             "page.main": main,
@@ -476,7 +473,7 @@ class Site:
     {groups}
   </div>
 </section>
-{self.news_home(lang)}{self.group_mini(lang)}
+{self.group_mini(lang)}
 <section class="alt" id="sobre">
   <div class="wrap sobre">
     <span class="eyebrow">{S("sobre.eyebrow")}</span>
@@ -501,96 +498,6 @@ class Site:
         }
         page = self.render(lang, main, title=S("meta.home.title"), desc=S("meta.home.desc"), jsonld=jsonld)
         self.write(f"{lang_prefix(lang).lstrip('/')}/index.html".lstrip("/"), page)
-
-    # ------------------------------------------------------------ news
-    def news_items(self, lang):
-        """(slug, fields, html) of every brief, rendered once for the page, the feed and the home."""
-        cache = self.__dict__.setdefault("_news_html", {})
-        if lang not in cache:
-            out = []
-            for slug, fields, body in self.news[lang]:
-                for key in ("title", "date"):
-                    if not fields.get(key):
-                        raise SystemExit(f"content/{lang}/novidades/{slug}.md: frontmatter has no {key!r}")
-                r = oce.Renderer(lang, oce.published(), facts_fn=lambda a: self.facts_html(lang, a),
-                                 box_titles={b: self.s(lang, "box." + b) for b in oce.BOXES},
-                                 existing=self.pages[lang], table_label=self.s(lang, "art.table.label"))
-                r._lide = True
-                try:
-                    html_body = r.render(body, toc=False)
-                except oce.PageError as e:
-                    raise SystemExit(f"content/{lang}/novidades/{slug}.md: {e}")
-                if "<h2" in html_body or "<h3" in html_body:
-                    raise SystemExit(f"content/{lang}/novidades/{slug}.md: a brief has no headings")
-                self.anchors[(lang, f"novidades/{slug}")] = (set(), list(r.links))
-                out.append((slug, fields, html_body))
-            cache[lang] = out
-        return cache[lang]
-
-    def news_page(self, lang):
-        S = lambda k: self.s(lang, k)  # noqa: E731
-        items = "".join(
-            # Escaped here too, not only checked by check.py first: links.yml
-            # builds without check.py.
-            f'<article class="brief" id="{esc(slug)}"><p class="meta"><time datetime="{esc(str(f["date"]))}">{esc(oce.fmt_date(f["date"], lang))}</time></p>'
-            f'<h2><a href="#{esc(slug)}">{esc(f["title"])}</a></h2><div class="prose">{h}</div></article>'
-            for slug, f, h in self.news_items(lang))
-        main = f"""<div class="wrap news">
-  <header class="art-head">
-    <span class="eyebrow">{S("nav.novidades")}</span>
-    <h1>{S("news.title")}</h1>
-    <p class="lead">{S("news.lead")}</p>
-    <p class="meta"><a href="{lang_prefix(lang)}/novidades/feed.xml">{S("news.feed")}</a></p>
-  </header>
-  <div class="briefs">{items or f'<p class="lead">{S("news.empty")}</p>'}</div>
-  <a class="back" href="{lang_prefix(lang)}/#temas">← {S("art.home")}</a>
-</div>"""
-        jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": S("news.title"),
-                  "url": url_for(lang, "novidades"), "inLanguage": HTML_LANG[lang]}
-        page = self.render(lang, main, title=f'{S("news.title")} | O Carro Elétrico', desc=S("news.lead"),
-                           slug="novidades", jsonld=jsonld)
-        prefix = lang_prefix(lang).lstrip("/")
-        self.write(f"{prefix}/novidades/index.html".lstrip("/"), page)
-        self.write(f"{prefix}/novidades/feed.xml".lstrip("/"), self.feed(lang))
-        items = self.news_items(lang)
-        if items:
-            self.sitemap["novidades"] = max(items[0][1]["date"], self.sitemap.get("novidades", ""))
-
-    def feed(self, lang):
-        """Atom feed of the briefs, full text, absolute links."""
-        base = url_for(lang, "novidades")
-        items = self.news_items(lang)
-        entries = []
-        for slug, f, h in items:
-            body = re.sub(r'href="/', f'href="{oce.SITE_URL}/', h)
-            entries.append(
-                f"<entry><id>tag:ocarroeletrico.com,{f['date']}:{lang}/novidades/{slug}</id>"
-                f"<title>{esc(f['title'])}</title><link href=\"{base}#{esc(slug)}\"/>"
-                f"<updated>{f['date']}T00:00:00Z</updated><content type=\"html\">{esc(body)}</content></entry>")
-        updated = (items[0][1]["date"] if items else self.vdate) + "T00:00:00Z"
-        return ('<?xml version="1.0" encoding="utf-8"?>\n'
-                f'<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{HTML_LANG[lang]}">\n'
-                f"<title>O Carro Elétrico: {esc(self.s(lang, 'news.title'))}</title>"
-                f'<link href="{base}"/><link rel="self" href="{base}feed.xml"/>'
-                f"<id>{base}</id><updated>{updated}</updated><author><name>O Carro Elétrico</name></author>\n"
-                + "\n".join(entries) + "\n</feed>\n")
-
-    def news_home(self, lang):
-        items = self.news_items(lang)[:3]
-        if not items:
-            return ""
-        S = lambda k: self.s(lang, k)  # noqa: E731
-        lis = "".join(
-            f'<li><a href="{lang_prefix(lang)}/novidades/#{esc(slug)}"><time datetime="{f["date"]}">{oce.fmt_date(f["date"], lang)}</time>'
-            f'<h3>{esc(f["title"])}</h3></a></li>' for slug, f, _ in items)
-        return f"""<section id="novidades">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow">{S("nav.novidades")}</span><h2>{S("news.home.title")}</h2></div>
-    <ul class="news-list">{lis}</ul>
-    <p class="more"><a href="{lang_prefix(lang)}/novidades/">{S("news.all")} →</a></p>
-  </div>
-</section>
-"""
 
     def privacy_page(self, lang):
         S = lambda k: self.s(lang, k)  # noqa: E731
@@ -831,9 +738,9 @@ class Site:
                 full += [f"## {m['title']} ({lang})", "", f"URL: {url_for(lang, slug)}", "", body.strip(), ""]
             lines.append("")
         self.write("llms-full.txt", "\n".join(full) + "\n")
-        # The pages outside the skill pages (news, privacy, the group, about), when they were built: the same
+        # The pages outside the skill pages (privacy, the group, about), when they were built: the same
         # ones the sitemap lists.
-        extra = {"novidades": ("news.title", "news.lead"), "privacidade": ("privacy.title", "privacy.meta"),
+        extra = {"privacidade": ("privacy.title", "privacy.meta"),
                  "condicoes": ("terms.title", "terms.meta"), "licenciamento": ("licensing.title", "licensing.meta"),
                  "grupo": ("meta.grupo.title", "meta.grupo.desc")}
         lines += ["## Other pages", ""]
@@ -851,8 +758,6 @@ class Site:
     def write_search_index(self, lang):
         """Writes a static JSON index per language for the global search dialog."""
         extra = [
-            {"title": self.s(lang, "news.title"), "desc": self.s(lang, "news.lead"),
-             "url": f"{lang_prefix(lang)}/novidades/", "group": self.s(lang, "nav.novidades"), "headings": []},
             {"title": self.s(lang, "grupo.title"), "desc": self.s(lang, "meta.grupo.desc"),
              "url": f"{lang_prefix(lang)}/grupo/", "group": self.s(lang, "nav.grupo"), "headings": []},
             {"title": self.about_meta[lang][0], "desc": self.about_meta[lang][1],
@@ -889,7 +794,6 @@ class Site:
         for lang in oce.LANGS:
             for slug in self.pages[lang]:
                 self.article(lang, slug)
-            self.news_page(lang)
             self.privacy_page(lang)
             self.terms_page(lang)
             self.licensing_page(lang)

@@ -236,15 +236,6 @@ def pages(lang):
     return out
 
 
-def news(lang):
-    """The briefs in content/<lang>/novidades/*.md, newest first: (slug, fields, body)."""
-    out = []
-    for path in (CONTENT / lang / "novidades").glob("*.md"):
-        fields, body = frontmatter(path.read_text(encoding="utf-8"))
-        out.append((path.stem, fields, body))
-    return sorted(out, key=lambda n: (n[1].get("date", ""), n[0]), reverse=True)
-
-
 # ---------------------------------------------------------------- dates
 
 MONTHS_PT = "jan. fev. mar. abr. maio jun. jul. ago. set. out. nov. dez.".split()

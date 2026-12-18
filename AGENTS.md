@@ -24,7 +24,7 @@ When Voltaria has significant changes, or Dependabot opens a `voltaria` bump (we
 1. `git -C voltaria fetch origin && git -C voltaria checkout origin/main` (the submodule pointer moves; commit it with the pages).
 2. `scripts/rewrite.py`: which pages are stale or missing. It also lists the skills that are new in Voltaria. They don't fail the check: decide whether a driver needs each one, and add it to `GROUPS` (it then needs its pt and en pages) or to `SKIP`. `scripts/rewrite.py diff <skill>`: what changed in that SKILL.md since its page was written.
 3. For each stale or missing skill, one subagent: it reads `agent/SYSTEM.md`, `agent/TOM.md`, the SKILL.md, the glossary and the current page, and writes `content/pt/<skill>.md`, then `content/en/<skill>.md` from the pt page. A rewrite changes only what the skill changed.
-4. `scripts/rewrite.py stamp <skill>...`. Then the news: one brief per change a driver cares about (`content/{pt,en}/novidades/YYYY-MM-DD-slug.md`, rules in `agent/SYSTEM.md`, "Novidades"). It feeds `/novidades/`, its Atom feed and the home page. Then `scripts/check.py` until there are no errors.
+4. `scripts/rewrite.py stamp <skill>...`. Then `scripts/check.py` until there are no errors.
 5. Read each changed page next to its skill: no rule lost, none invented.
 6. One PR. Merge is the maintainer's.
 

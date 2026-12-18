@@ -211,25 +211,6 @@ def main():
         if len(shas) == 2 and shas["pt"] != shas["en"]:
             errors.append(f"{slug}: pt and en were written from different versions of the skill")
 
-    # News briefs: the same honesty rules, against the whole of Voltaria (a brief can be about any
-    # skill or fact). They may name Voltaria, since saying what changed there is their job.
-    every_skill = "\n".join(oce.skill_text(x) for x in oce.skill_names())
-    slugs = {lang: {n[0] for n in oce.news(lang)} for lang in oce.LANGS}
-    for s_ in sorted(slugs["pt"] ^ slugs["en"]):
-        errors.append(f"novidades/{s_}.md: exists in one language only")
-    for lang in oce.LANGS:
-        for slug, fields, body in oce.news(lang):
-            where = f"content/{lang}/novidades/{slug}.md"
-            if not re.match(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$", slug):
-                errors.append(f"{where}: name it YYYY-MM-DD-slug.md")
-            if fields.get("date") != slug[:10]:
-                errors.append(f"{where}: date {fields.get('date')!r} doesn't match the file name")
-            errs = []
-            check_page(lang, slug, {**fields, "source": slug, "sourceCommit": "-", "sourceSha": None,
-                                    "description": "", "updated": "-"}, body, every_skill, ftext, errs, [])
-            errors += [e.replace(f"content/{lang}/{slug}.md", where) for e in errs
-                       if "Voltaria" not in e and "frontmatter has no" not in e and "source is" not in e]
-
     if not a.no_build:
         import build  # noqa: E402
         with tempfile.TemporaryDirectory() as tmp:
