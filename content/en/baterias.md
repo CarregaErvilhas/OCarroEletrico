@@ -1,17 +1,17 @@
 ---
-title: "Does 100 % ruin your battery? It depends on the chemistry"
+title: "Does 100% ruin your battery? It depends on the chemistry"
 description: "LFP or NMC, how far to charge, fast charging, cold, a car left parked, the warranty and what to check on a used car's battery."
 source: "baterias"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "765044a97221de28343aeb0064be54d658d94e9022f76da3eaf1a9b071489dce"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "8d120eafe627da6eee75673e5ed5bde0bb0f450e7d0d3ed26df00910fe6b66d1"
+updated: "2026-12-18"
 ---
 
-It depends on the chemistry. An NMC battery is best kept in a middle range day to day, with 100 % saved for when you need the full range; an LFP one can, and as a rule should, go to 100 % regularly. Whichever you have, the manufacturer's manual is the boss, and on a used car the number that counts is the battery's state of health (SoH).
+It depends on the chemistry. An NMC battery is best kept in a middle range day to day, with 100% saved for when you need the full range; an LFP one can, and as a rule should, go to 100% regularly. Whichever you have, the manufacturer's manual is the boss, and on a used car the number that counts is the battery's state of health (SoH).
 
 :::essencial
-- **NMC**: day to day, keep the charge in a middle range (the UVE, the Portuguese EV users' association, says about 80 % at most and 10 % at least), with 100 % only when you need it, like before a trip.
-- **LFP**: it can, and as a rule should, charge to 100 % regularly, because that's how the car calibrates its state-of-charge estimate.
+- **NMC**: day to day, keep the charge in a middle range (the UVE, the Portuguese EV users' association, says about 80% at most and 10% at least), with 100% only when you need it, like before a trip.
+- **LFP**: it can, and as a rule should, charge to 100% regularly, because that's how the car calibrates its state-of-charge estimate.
 - **On a used car**: before you buy, ask for an independent battery report and check how much of the battery warranty is left.
 :::
 
@@ -29,18 +29,18 @@ To know which rules apply to you, answer three questions:
 
 ## NMC or LFP: the chemistry decides how far to charge {#no-dia-a-dia}
 
-- **NMC battery: in the middle, day to day.** Keep the charge in a middle range and save 100 % for when you need the full range, for example before a trip. Spending a long time at a high charge speeds up degradation, the UVE explains. Based on its members' experience, the UVE recommends charging to about 80 % and not letting it drop below 10 %.
+- **NMC battery: in the middle, day to day.** Keep the charge in a middle range and save 100% for when you need the full range, for example before a trip. Spending a long time at a high charge speeds up degradation, the UVE explains. Based on its members' experience, the UVE recommends charging to about 80% and not letting it drop below 10%.
 - **Use the charge limit.** Many cars let you cap the maximum charge. With an NMC battery, that's the setting to turn on.
-- **LFP battery: to 100 %, regularly.** It can, and as a rule should, charge to 100 % regularly. That's how the car calibrates its state-of-charge estimate, according to the UVE.
+- **LFP battery: to 100%, regularly.** It can, and as a rule should, charge to 100% regularly. That's how the car calibrates its state-of-charge estimate, according to the UVE.
 
-## 0 % on the dashboard isn't empty, but don't go looking for it {#nao-chegar-a-vazio}
+## 0% on the dashboard isn't empty, but don't go looking for it {#nao-chegar-a-vazio}
 
-According to VOLT (Exame Informática), the 0 % the dashboard shows isn't 0 % in the cells, because the manufacturer keeps a safety margin. But running down to very low levels shortens the battery's life.
+According to VOLT (Exame Informática), the 0% the dashboard shows isn't 0% in the cells, because the manufacturer keeps a safety margin. But running down to very low levels shortens the battery's life.
 
-There's no exact number for the minimum. The UVE's manual points to charging again at around 20 to 25 %.
+There's no exact number for the minimum. The UVE's manual points to charging again at around 20 to 25%.
 
 :::aviso
-**Below 10 %, charge now.** Left parked with a very low charge, the car can end up with unbalanced cells. Then what the BMS (the system that manages the battery) shows no longer matches the real charge. And in a voltage drop there may not be enough charge to start up, which can drain the 12 V battery and stop the high-voltage system from working.
+**Below 10%, charge now.** Left parked with a very low charge, the car can end up with unbalanced cells. Then what the BMS (the system that manages the battery) shows no longer matches the real charge. And if the voltage drops there may not be enough charge to start up, which can drain the 12 V battery and stop the high-voltage system from working.
 :::
 
 ## Fast charging for trips, AC for every day {#carregamentos-rapidos}
@@ -62,12 +62,12 @@ What changes the kilometres you get from each charge is in [range](/autonomia/).
 
 ## A car parked for a long time: leave it in the middle {#carro-parado}
 
-For a car that will sit parked for a long time, VOLT advises leaving the battery at around 50 %. And also:
+For a car that will sit parked for a long time, VOLT advises leaving the battery at around 50%. And also:
 
-- **Don't leave it plugged into the charger at 100 % for days**, unless it has the charge limit turned on.
-- **If it was left at a high charge**, above 70 to 80 %, use a little before parking it.
+- **Don't leave it plugged into the charger at 100% for days**, unless it has the charge limit turned on.
+- **If it's sitting at a high charge**, above 70 to 80%, use a little before parking it.
 - **Check the level after a few days.** The battery loses charge even when parked.
-- **And never leave it nearly empty**: [below 10 %, charge now](/baterias/#nao-chegar-a-vazio).
+- **And never leave it nearly empty**: [below 10%, charge now](/baterias/#nao-chegar-a-vazio).
 
 ## LFP or NMC: neither is better, it's a trade-off {#lfp-ou-nmc}
 
@@ -76,7 +76,7 @@ According to the UVE, neither chemistry is better than the other. Each wins at s
 | | LFP | NMC |
 |---|---|---|
 | Density | Lower: more weight and volume for the same energy | Higher: more range in the same space |
-| Charging to 100 % | It can and should, regularly | Only when needed |
+| Charging to 100% | It can and should, regularly | Only when needed |
 | Cycles | Very resistant to heavy use | Less so |
 | Cold | Worse | Better |
 | Cost | As a rule cheaper | As a rule more expensive |
@@ -110,8 +110,8 @@ A battery that no longer works well in a car can still store energy in a buildin
 
 ## Myths and mistakes {#mitos-e-enganos}
 
-- **"Charging to 100 % ruins the battery."** It depends on the chemistry. An LFP can, and as a rule should, go to 100 % regularly, according to the UVE. On an NMC, save 100 % for when you need the full range.
-- **"0 % on the dashboard means the battery is empty."** It doesn't: the manufacturer keeps a safety margin. But running down to very low levels shortens the battery's life, according to VOLT.
+- **"Charging to 100% ruins the battery."** It depends on the chemistry. An LFP can, and as a rule should, go to 100% regularly, according to the UVE. On an NMC, save 100% for when you need the full range.
+- **"0% on the dashboard means the battery is empty."** It doesn't: the manufacturer keeps a safety margin. But running down to very low levels shortens the battery's life, according to VOLT.
 - **"Fast charging wrecks the battery."** According to the UVE, that wear has only been seen in extreme cases, like taxis and ride-hailing. AC for every day, fast charging for trips.
 - **"60 kWh is 60 kWh."** An LFP and an NMC with the same capacity don't behave the same. And manufacturers don't let you use all the physical capacity.
 - **"On a trip, peak power is what counts."** The charging curve matters more than the advertised peak.

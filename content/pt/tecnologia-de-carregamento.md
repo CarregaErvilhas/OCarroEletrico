@@ -2,9 +2,9 @@
 title: "Do cartão ao Plug & Charge: o que corre por trás do posto"
 description: "Porque o teu cartão funciona no posto de outro operador, o que fazem o OCPP e o OCPI, o Plug & Charge, e porque o posto rápido dá menos do que a placa."
 source: "tecnologia-de-carregamento"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "83bdaa28c7a53c559cd2e34f2518b727ebb66c6035b15f3096930ab347446e30"
-updated: "2026-11-22"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
+updated: "2026-12-18"
 ---
 
 Carregar com o cartão de uma empresa no posto de outra, com quem não tens contrato, é roaming: as duas trocam por trás a autorização, os dados da sessão e a faturação. Por baixo correm dois protocolos abertos: o OCPP liga o posto ao sistema do operador, o OCPI liga esses sistemas entre si. O Plug & Charge dispensa o cartão, mas só quando o carro, o posto e quem te vende o serviço o suportam.
@@ -119,7 +119,7 @@ Um BESS (Battery Energy Storage System) é uma bateria fixa instalada junto do p
 
 ### Para que serve {#para-que-serve-um-bess}
 
-- **Cortar picos (peak shaving).** Os postos rápidos puxam potência aos picos, altos e imprevisíveis, e a potência contratada paga-se por esses picos. O BESS descarrega nos picos e baixa a potência pedida à rede. [Como se paga a rede quando se opera um posto](/tarifas-de-acesso/).
+- **Cortar picos (peak shaving).** Os postos rápidos puxam potência em picos, altos e imprevisíveis, e a potência contratada paga-se por esses picos. O BESS descarrega nos picos e baixa a potência pedida à rede. [Como se paga a rede quando se opera um posto](/tarifas-de-acesso/).
 - **Ganhar tempo.** Dá para instalar mais carregadores, ou mais potentes, sem esperar por um reforço da rede, que pode levar meses ou anos.
 - **Apoiar a rede.** Amortece variações no ponto de ligação e, conforme o mercado, pode vender flexibilidade (reserva de frequência, deslocação de consumo) ou fazer arbitragem de preços.
 - **Reserva.** Em alguns casos, alimenta o posto durante uma falha da rede.
@@ -142,7 +142,7 @@ A potência na placa de um posto rápido é o máximo do carregador, não o que 
 
 ### Carros de 800 V em postos de 500 V {#carros-de-800-v}
 
-Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado *boost*. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor, não carrega. Confirma no manual da versão exata do teu carro.
+Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado “boost”. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor, não carrega. Confirma no manual da versão exata do teu carro.
 
 ### Dois carros, a mesma potência {#potencia-partilhada}
 
@@ -154,7 +154,7 @@ Muitos carregadores rápidos são um armário de potência com módulos, ligado 
 
 ### O operador também pode limitar {#o-operador-pode-limitar}
 
-O operador pode limitar a potência de cada tomada abaixo do que o carregador consegue, por exemplo por causa da ligação à rede do local. Uma bateria estacionária pode compensar parte disso ([o que faz um BESS](/tecnologia-de-carregamento/#bess)). O que o posto declara no Ponto de Acesso Nacional é a declaração do operador. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
+O operador pode limitar a potência de cada tomada abaixo do que o carregador consegue, por exemplo por causa da ligação à rede do local. Uma bateria estacionária pode compensar parte disso ([o que faz um BESS](/tecnologia-de-carregamento/#bess)). O valor que o posto tem no NAP, o Ponto de Acesso Nacional (PAN), é o que o operador declarou. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
 
 ## Mitos e enganos {#mitos-e-enganos}
 

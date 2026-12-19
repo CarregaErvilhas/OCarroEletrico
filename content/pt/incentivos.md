@@ -2,9 +2,9 @@
 title: "Há apoio para comprar um elétrico? O que está aberto hoje"
 description: "Os apoios do Fundo Ambiental em vigor, o que foi anunciado e ainda não abriu, os impostos que um elétrico não paga e onde estaciona de graça."
 source: "incentivos"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "1f8dd30a77d38f01efebc1949d76d3a73807b95db308a0c8bb12671d7be9bd8f"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "7b714450648564034372efd8e839bfd5b1775ea204494ac7ae10780a6bb8b8a2"
+updated: "2026-12-18"
 ---
 
 Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento vem sobretudo do Fundo Ambiental, por avisos que abrem e fecham, com prazo e dinheiro contados. O que está aberto hoje vem logo a seguir, com os valores do aviso. E há o que não depende de avisos: um 100 % elétrico não paga IUC nem ISV e, em algumas cidades, estaciona de graça ou com desconto.
@@ -12,7 +12,7 @@ Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento
 :::essencial
 - **Fundo Ambiental**: apoia a compra de veículos novos e de postos, por avisos com dinheiro contado, e a candidatura é só online, até ao prazo ou até a dotação esgotar.
 - **Anunciado não é aberto**: o Plano Social para o Clima prevê apoio a famílias vulneráveis e a microempresas, mas sem aviso não há regras, valores nem datas.
-- **Impostos**: um 100 % elétrico não paga IUC nem ISV e, numa empresa, até ao limite da portaria, deduz o IVA da compra e escapa à tributação autónoma.
+- **Impostos**: um 100 % elétrico não paga IUC nem ISV e, numa empresa, até ao limite da portaria, escapa à tributação autónoma; se a empresa tiver direito à dedução, deduz também o IVA da compra, até ao mesmo limite.
 :::
 
 ## Fundo Ambiental: o que podes pedir hoje {#fundo-ambiental-hoje}

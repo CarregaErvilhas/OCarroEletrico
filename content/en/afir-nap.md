@@ -2,9 +2,9 @@
 title: "The NAP: what data chargers must publish, and how"
 description: "The National Access Point, plainly: what AFIR requires charge point operators to publish, how data reaches the EADME and how to read Portugal's NAP."
 source: "afir-nap"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "873b1c71a5c7760a3e7381aa4317b98fb4bbfefefb39ea442325d8315667ab79"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "624a982d9452f5f023d9e56478f27b76da5dec9015a9d60c87d4046205bdf38f"
+updated: "2026-12-18"
 ---
 
 Every Member State has a National Access Point (NAP), where charger data is published: where the chargers are, which plugs they have, whether they're free and what they cost. AFIR requires charge point operators (OPC, operador de pontos de carregamento), who run public and semi-public chargers, to put that data there. In Portugal, the NAP is managed by IMT-IP and fed by MOBI.E, which collects the operators' data as the EADME.
@@ -46,7 +46,7 @@ AFIR also provides for a Common European Access Point (CEAP), hosted by the [Eur
 Operators running public or semi-public chargers must make two kinds of data available, via API, through the national NAP (AFIR, art. 20.º). The obligation applies from 14 April 2025, for the Member States with the applicable deadlines.
 
 - **Static data**: the charger's location; the number of connectors; spaces for people with reduced mobility; contact details; opening hours; the operator code; connector types; current type (AC or DC); the maximum power of the charger and of the EVSE, the charging point; and compatible vehicle types.
-- **Dynamic data**: operational status (in service or out of order); real-time availability; the ad hoc price, the one paid by someone charging without a contract; and whether the electricity is 100 % renewable.
+- **Dynamic data**: operational status (in service or out of order); real-time availability; the ad hoc price, the one paid by someone charging without a contract; and whether the electricity is 100% renewable.
 
 The publishing can be done by the operator itself or by an intermediary, such as a charger management platform. The responsibility is the operator's. In Portugal, MOBI.E publishes the static inventory and the dynamic status, with prices, on the NAP.
 

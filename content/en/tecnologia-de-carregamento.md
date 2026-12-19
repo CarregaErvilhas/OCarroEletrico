@@ -2,9 +2,9 @@
 title: "From card to Plug & Charge: what runs behind the charger"
 description: "Why your card works at another operator's charger, what OCPP and OCPI do, Plug & Charge, and why a fast charger gives less than its nameplate."
 source: "tecnologia-de-carregamento"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "83bdaa28c7a53c559cd2e34f2518b727ebb66c6035b15f3096930ab347446e30"
-updated: "2026-11-22"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
+updated: "2026-12-18"
 ---
 
 Charging with one company's card at another company's charger, one you have no contract with, is roaming: behind the scenes, the two exchange the authorisation, the session data and the billing. Underneath run two open protocols: OCPP connects the charger to the operator's system, OCPI connects those systems to each other. Plug & Charge does away with the card, but only when the car, the charger and whoever sells you the service all support it.
@@ -61,7 +61,7 @@ Identity is proved with a **PKI** (public key infrastructure): chains of X.509 c
 
 ### Why it isn't the norm yet {#porque-a-adocao-e-lenta}
 
-Most sessions still use an RFID card or an app. Plug & Charge asks a lot of a lot of people:
+Most sessions still use an RFID card or an app. Plug & Charge asks a lot of several players:
 
 - **Of the carmaker**: a security module in the car, certificate management through telematics and over-the-air software updates for new versions of ISO 15118.
 - **Of everyone at once**: carmakers, OPCs, eMSPs and certificate authorities have to coordinate.
@@ -119,7 +119,7 @@ A BESS (Battery Energy Storage System) is a fixed battery installed next to the 
 
 ### What it's for {#para-que-serve-um-bess}
 
-- **Peak shaving.** Fast chargers draw power in peaks, high and unpredictable, and contracted power is paid for on those peaks. The BESS discharges at the peaks and lowers the power drawn from the grid. [How grid charges work when you operate a charger](/tarifas-de-acesso/).
+- **Peak shaving.** Fast chargers draw power in high, unpredictable peaks, and contracted power is paid for on those peaks. The BESS discharges at the peaks and lowers the power drawn from the grid. [How grid charges work when you operate a charger](/tarifas-de-acesso/).
 - **Buying time.** It lets you install more chargers, or more powerful ones, without waiting for a grid upgrade, which can take months or years.
 - **Supporting the grid.** It smooths out variations at the connection point and, depending on the market, can sell flexibility (frequency reserve, load shifting) or do price arbitrage.
 - **Backup.** In some cases, it powers the charger during a grid outage.
@@ -142,19 +142,19 @@ The power on a fast charger's nameplate is the charger's maximum, not what each 
 
 ### 800 V cars at 500 V chargers {#carros-de-800-v}
 
-Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a converter that raises the voltage, sometimes called a *boost*. Most have one, but charge more slowly than at an 800 V or higher charger. Without one, it doesn't charge. Check the manual for your car's exact version.
+Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a “boost” converter, which raises the voltage. Most have one, but charge more slowly than at an 800 V or higher charger. Without one, it doesn't charge. Check the manual for your car's exact version.
 
-### Two cars, the same power {#potencia-partilhada}
+### Two cars, shared power {#potencia-partilhada}
 
-Many fast chargers are a power cabinet with modules, connected to one or more guns or dispensers. The cabinet's power is shared among the cars plugged in at the same time: alone, your car gets almost all of it; with another one alongside, each gets less, according to Alexandre Moleiro's list of chargers.
+Many fast chargers are a power cabinet with modules, feeding one or more connectors or dispensers. The cabinet's power is shared among the cars plugged in at the same time: alone, your car gets almost all of it; with another one alongside, each gets less, according to Alexandre Moleiro's list of chargers.
 
-- **How it's shared depends on the model.** Some split it in half, others give modules to whoever needs them most.
+- **How it's shared depends on the model.** Some split it evenly, others give modules to whoever needs them most.
 - **CCS and CHAdeMO on the same charger**: only one of the DC connectors charges at a time. An AC socket alongside is usually independent.
-- **At a hub, pick the charger with nobody plugged in.** It can give you more power than the free gun next to a car that's charging.
+- **At a hub, pick the charger with nobody plugged in.** It can give you more power than the free connector next to a car that's charging.
 
 ### The operator can limit it too {#o-operador-pode-limitar}
 
-The operator can limit each socket's power below what the charger can do, for example because of the site's grid connection. A stationary battery can make up for part of that ([what a BESS does](/tecnologia-de-carregamento/#bess)). What the charger declares on the National Access Point (Ponto de Acesso Nacional) is the operator's own declaration. ohmigo tells you, for many chargers, which charger model it is and how much it gives a 400 V or 800 V car, alone or with another one plugged in.
+The operator can limit each socket's power below what the charger can do, for example because of the site's grid connection. A stationary battery can make up for part of that ([what a BESS does](/tecnologia-de-carregamento/#bess)). The figure on the National Access Point (NAP) is whatever the operator declared. ohmigo tells you, for many chargers, which charger model it is and how much it gives a 400 V or 800 V car, alone or with another one plugged in.
 
 ## Myths and mistakes {#mitos-e-enganos}
 

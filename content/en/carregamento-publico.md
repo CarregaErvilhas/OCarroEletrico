@@ -2,15 +2,15 @@
 title: "Public charging: how to pay, how long, who to complain to"
 description: "Normal or rapid chargers, the two payment models until 2027, ad hoc with no contract, queues, plugs, and what to do when a charger fails."
 source: "carregamento-publico"
-sourceCommit: "f3801b1b0b35a44e0f4c937994a6cd9ecea30551"
-sourceSha: "5f721f7a79aa4ab5bdd77bd6a39085f44e15875c310272ea0603126ef9eb0c9c"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "551688a905f22c6df3615aca011cdf4b9c8a24f7424f9e8b26f12bbfab718832"
+updated: "2026-12-18"
 ---
 
-To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, the one who answers is the OPC, the company that operates it, not MOBI.E.
+To charge on the road, a card or an app is enough, and at chargers installed or renewed you don't even need that: they must accept ad hoc payment, with no contract. Until 31 December 2027 two models live side by side, the old one, MOBI.E's, and the new one, under DL 93/2025, and the price and the invoice change from one to the other. If the charger fails, the responsibility lies with the OPC, the company that operates it, not MOBI.E.
 
 :::essencial
-- **Which charger**: day to day, a normal charger while the car is parked anyway; on a trip, a rapid one up to about 80 %, then on to the next.
+- **Which charger**: day to day, a normal charger while the car is parked anyway; on a trip, a rapid one up to about 80%, then on to the next.
 - **How to pay**: a CEME card or app on MOBI.E, a contract with the OPC or with an eMSP in the new model, or ad hoc, by bank card or QR code.
 - **If it goes wrong**: call the OPC's support line, which is on the charger's label. Invoices and prices go to ERSE, the energy regulator; dangerous or unlicensed chargers, to ENSE, the energy sector authority.
 :::
@@ -24,7 +24,7 @@ The answers tell you which charger to look for and how you'll pay.
 3. **How do you pay today?** A CEME card or app, an OPC's or an eMSP's app, or nothing (ad hoc).
 4. **Are you in a hurry?** The cheapest charger is often a normal one, and slow.
 
-Prices and times aren't something you know by heart. The price of a charge is worked out with the tools at the end of the page. The time, with the specs of the car's exact version: the maximum AC and DC power and the charging curve.
+Don't go by memory for prices or times. The price of a charge is worked out with the tools at the end of the page. The time depends on the specs of your car's exact version: the maximum AC and DC power and the charging curve.
 
 ## Normal or rapid charger: the difference is the current {#tipos-de-posto}
 
@@ -64,7 +64,7 @@ The regime is in transition. DL 155/2026 extended the transitional period until 
 The CEME is the company that sells you energy on the MOBI.E network. You sign up with one, and it gives you a card or an app that works at every charger on the network. According to the UVE, the CEME's energy price is the same at every charger.
 
 - **The OPC charges separately for using the charger**: per kWh, per minute, a fixed amount per charge (the activation fee) or a mix of these, the UVE explains. Those amounts must be displayed at the charger.
-- **By the minute, your car counts.** When there's a per-minute charge, the real power the car charges at counts towards the price.
+- **By the minute, your car counts.** When there's a per-minute charge, the actual power the car charges at counts towards the price.
 - **The CEME's invoice itemises everything**: the CEME's energy, the electric mobility grid access tariff (TAR), the OPC's fee, the fee of the EGME, MOBI.E's managing body, and the taxes (IEC excise duty and IVA, VAT).
 
 ### New model: a contract with the OPC or with an eMSP {#modelo-novo}
@@ -91,11 +91,11 @@ Charging ad hoc means paying for that one charge only, with no registration and 
 There's no single time for everyone. According to the UVE, it depends on four things:
 
 - **The car.** In AC, the on-board charger limits the power; in DC, the charging curve is what counts.
-- **The battery level.** In DC, the highest power is usually between about 20 % and 80 %, depending on the model. With the battery very low, the car can take a while to reach maximum power. Near full it slows a lot: power usually drops sharply from about 80 %.
+- **The battery level.** In DC, the highest power is usually between about 20% and 80%, depending on the model. With the battery very low, the car can take a while to reach maximum power. Near full it slows a lot: power usually drops sharply from about 80%.
 - **The charger's power.** What counts is the lower of the charger's power and what the car accepts. In DC, the nameplate is the charger's maximum: a 400 V car often gets less, and with another car plugged into the same charger the power is shared. [Why a fast charger gives less than its nameplate](/tecnologia-de-carregamento/#potencia-em-dc).
 - **The temperature.** Extreme cold and heat make charging slower. The battery charges best between about 20 and 30 °C; below 10 °C, the power can drop.
 
-**The peak isn't everything.** A car that holds a high power for a long time can charge faster than one that advertises a bigger peak but loses it in a few minutes, the UVE notes. For trips, look at the 10 to 80 % minutes published for your car's version, not at the peak.
+**The peak isn't everything.** A car that holds a high power for a long time can charge faster than one that advertises a bigger peak but loses it in a few minutes, the UVE notes. For trips, look at the 10 to 80% minutes published for your car's version, not at the peak.
 
 ### The maths, for those who want to do it {#as-contas}
 
@@ -108,11 +108,11 @@ Do the maths with the numbers for your car's exact version, never from memory.
 
 How many kilometres you get from what you charged is another sum: it's in [range and what changes it](/autonomia/).
 
-### Slow day to day, up to 80 % on a trip {#que-posto-usar}
+### Slow day to day, up to 80% on a trip {#que-posto-usar}
 
 - **Day to day**, a normal charger, while the car is parked anyway: at home, at work, at the shops.
 - **On long trips or in a hurry**, a rapid or ultra-rapid charger.
-- **On a trip, going to 100 % at a rapid charger doesn't save time.** As a rule it's better to go to about 80 % and move on to the next charger, the UVE recommends.
+- **On a trip, going to 100% at a rapid charger doesn't save time.** As a rule it's better to go to about 80% and move on to the next charger, the UVE recommends.
 
 ## Finding a charger, and checking before you go {#encontrar-postos}
 
@@ -133,10 +133,10 @@ Want chargers on your street? Ask your câmara whether it has signed up or plans
 
 The public network is shared. The UVE sums up good manners in its "Carregar com Respeito" (Charge with Respect) campaign:
 
-- **Charge only what you need** to reach the next destination with a margin. In DC, leave when the power drops a lot, usually near 80 %. The last few percent cost many minutes, to you and to whoever is waiting.
+- **Charge only what you need** to reach the next destination with a margin. In DC, leave when the power drops a lot, usually near 80%. The last few percent cost many minutes, to you and to whoever is waiting.
 - **Don't take a charging space without charging**, and move the car when you're done.
 - **Plan.** Start a long trip with a full battery, avoid peak hours and, if there's a queue, stop a few kilometres earlier or at another OPC's charger.
-- **There are no tickets in the queue.** Ask who's last and say how long you have left: that heads off almost every conflict.
+- **There's no ticket system for the queue.** Ask who's last and say how long you have left: that heads off almost every conflict.
 - **Nobody has priority**, except emergency vehicles on duty.
 
 Parking in a charging space without charging can get you a fine and a tow, the UVE warns. And a car that isn't electric in a space reserved for electric vehicles while charging is punished under the Código da Estrada, the Highway Code (DL 93/2025, art. 20.º, n.º 8).
@@ -164,7 +164,7 @@ More rules on your side:
 
 Support comes from the charger's OPC, not from MOBI.E, the UVE points out. And the law requires the OPC to have driver support available for the whole time the charger is in operation (DL 93/2025, art. 13.º, n.º 1, k).
 
-- **The number is on the charger's label and in the OPC's app.** The OPC publishes it, also on the National Access Point (Ponto de Acesso Nacional). Don't rely on a number from memory: numbers change. And the DGEG's lists of OPCs and CEMEs have no phone numbers.
+- **The number is on the charger's label and in the OPC's app.** The OPC publishes it, also on the National Access Point (NAP). Don't rely on a number from memory: numbers change. And the DGEG's lists of OPCs and CEMEs have no phone numbers.
 - **Be wary of the phone number on maps.** A number that shows up on a map like OpenStreetMap may belong to the shop or the owner of the site, not to the charger's support.
 - **Cable cut or charger vandalised?** Tell the OPC. According to the UVE, cable theft has mostly hit rapid chargers.
 
@@ -181,11 +181,11 @@ The OPC first, always. If it doesn't sort it out, it depends on the problem:
 | Problem | Who | How |
 |---|---|---|
 | Invoice, price charged, poor service, an OPC that doesn't answer | ERSE, through a complaint | In the OPC's complaints book, on site or the [electronic one](https://www.livroreclamacoes.pt/). According to ENSE, the OPC must reply within 15 working days |
-| Dangerous charger, uninspected or unlicensed; price or mandatory information not displayed; refusal to charge with no technical reason | ENSE, through a report | ENSE's [reporting form](https://www.ense-epe.pt/denuncias/), the email denuncias@ense-epe.pt or the free line 800 914 146 |
+| Dangerous charger, uninspected or unlicensed; price or mandatory information not displayed; refusal to charge with no technical reason | ENSE, through a report | ENSE's [reporting form](https://www.ense-epe.pt/denuncias/), the email denuncias@ense-epe.pt or the freephone line 800 914 146 |
 | Electrical accident or incident at a charger | 112, if there's a risk; then the OPC, which must report it to the DGEG and ENSE | ENSE has a line for accidents and incidents in the energy sector, 91 20 20 020, and the email acidentes@ense-epe.pt |
-| Wrong data in apps and maps: a charger that doesn't exist, wrong availability or price | The OPC; the AMT, the mobility and transport authority, oversees data sharing | The data come from the OPC, through the EADME, the data aggregator, and the National Access Point |
+| Wrong data in apps and maps: a charger that doesn't exist, wrong availability or price | The OPC; the AMT, the mobility and transport authority, oversees data sharing | The data comes from the OPC, through the EADME, the data aggregator, and the NAP |
 
-How each charger's data reach the apps is in [the National Access Point and charger data](/afir-nap/).
+How each charger's data reaches the apps is in [the NAP and charger data](/afir-nap/).
 
 ### Why it works this way {#porque-e-assim}
 
@@ -264,7 +264,7 @@ Electromaps covers the Iberian Peninsula. Check in the network's app before you 
 
 ## Electric or combustion: the comparison comes out every month {#custo-face-a-combustao}
 
-There's no right number to know by heart. Every month the UVE publishes a [comparison of the cost of driving 100 km](https://www.uve.pt/page/quanto-custa-100-km/) in electric and combustion cars, in Portuguese. The [Electric Mobility Observatory](https://observatorio.uve.pt/) shows the average cost of charging in Portugal. Always check which month the comparison is from. For the price of a specific charge, use the tools at the end of the page.
+There's no single figure to memorise. Every month the UVE publishes a [comparison of the cost of driving 100 km](https://www.uve.pt/page/quanto-custa-100-km/) in electric and combustion cars, in Portuguese. The [Electric Mobility Observatory](https://observatorio.uve.pt/) shows the average cost of charging in Portugal. Always check which month the comparison is from. For the price of a specific charge, use the tools at the end of the page.
 
 ## Myths and mistakes {#mitos-e-enganos}
 
@@ -272,6 +272,6 @@ There's no right number to know by heart. Every month the UVE publishes a [compa
 - **"No card, no app, no charge."** Chargers installed or renewed must accept ad hoc payment (art. 6.º, n.º 1), and the OPC must let any driver charge, with or without a contract (art. 13.º, n.º 1, a)). Only some chargers of 50 kW or more, already working on 19 August 2025, may not accept it until 1 January 2027.
 - **"At a rapid charger, any plug charges fast."** Through Type 2, the car charges in AC, limited by the on-board charger. Rapid charging goes through the DC plug, CCS or CHAdeMO, according to the UVE.
 - **"A 150 kW charger always charges at 150 kW."** The useful power is the lower of the charger's and what the car accepts. And in DC it changes with the battery level and the temperature, the UVE explains.
-- **"Charging to 100 % saves a stop."** At a rapid charger it doesn't save time: near full, the power drops a lot. As a rule, go to about 80 % and move on to the next charger, the UVE recommends.
+- **"Charging to 100% saves a stop."** At a rapid charger it doesn't save time: near full, the power drops a lot. As a rule, go to about 80% and move on to the next charger, the UVE recommends.
 - **"The car with the highest peak charges fastest."** Not always. A car that holds a high power for a long time can beat one that advertises a bigger peak but loses it in a few minutes, according to the UVE.
 - **"Teslas have priority at Superchargers."** Not at the ones open to other brands, the UVE points out. On the public network nobody has priority, except emergency vehicles on duty.

@@ -2,9 +2,9 @@
 title: "Tarifas de acesso: o posto parado também paga a rede"
 description: "Na MOBI.E, a TAR ME só cobra por kWh. Fora dela, e para todos a partir de 2028, a potência entra na conta. O que muda para os OPC e como baixar o custo."
 source: "tarifas-de-acesso"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "5481f2e4abf5cfee0cae95e055a94921f3dea6156ddad65e3d619fc418c36d39"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "d57c8ca2b80cc938b8c1db93c905974c1b37dcc083fe76af40de6d613425efa0"
+updated: "2026-12-18"
 ---
 
 Nos postos da MOBI.E, a tarifa de acesso às redes (TAR) cobra-se só por kWh e paga-a o condutor, até 31-12-2027. Fora da MOBI.E, e para todos a partir de 1-1-2028, o OPC paga a TAR normal, que tem termos de potência. Um posto rápido com pouco uso passa a pagar a rede mesmo nos dias em que ninguém carrega.

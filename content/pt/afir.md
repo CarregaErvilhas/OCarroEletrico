@@ -2,9 +2,9 @@
 title: "AFIR e DL 93/2025: o que é europeu e o que é português"
 description: "O AFIR vale diretamente; o DL 93/2025 e as suas portarias fazem a parte portuguesa. O que exige cada um, o que foi revogado e onde confirmar."
 source: "afir"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "2ef72fbbc9605230bc4decdb88bf8f9c08c41184cd8fc6aa8e5bf85b8a70c2bc"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "de11154f04d52e0cb9c45b945f851b224d8369068d42591bbded8164a8f4e9b7"
+updated: "2026-12-18"
 ---
 
 Os postos de carregamento em Portugal obedecem a duas camadas de lei. O AFIR, o Regulamento (UE) 2023/1804, aplica-se diretamente em toda a UE e fixa requisitos mínimos para a rede. O DL 93/2025 e as suas portarias são o regime português, e o modelo antigo da MOBI.E convive com ele até 31-12-2027.
@@ -73,7 +73,7 @@ O RJME traz normas para:
 - a instalação e a operação dos postos;
 - a energia renovável;
 - o carregamento inteligente e bidirecional ([o que a lei diz sobre o carro que dá energia](/carregar-em-casa/#v2x-o-que-diz-a-lei));
-- a transmissão de dados segundo os padrões europeus ([o que é o Ponto de Acesso Nacional e que dados publica](/afir-nap/)).
+- a transmissão de dados segundo as normas europeias ([o que é o NAP, o Ponto de Acesso Nacional (PAN), e que dados publica](/afir-nap/)).
 
 E reforça três coisas: a responsabilização dos operadores, a fiscalização do Estado e a proteção de quem carrega.
 
@@ -90,14 +90,14 @@ O detalhe do DL 93/2025 está em portarias de 2026. Cada uma liga-se a artigos d
 | Portaria | O que regula | DL 93/2025 |
 |---|---|---|
 | n.º 16/2026/1, de 12 de janeiro | A licença de operação de pontos de carregamento e o regime de comunicação prévia | arts. 9.º a 11.º |
-| n.º 31/2026/1, de 23 de janeiro | Os dados que os OPC põem à disposição da EADME e a sua transmissão ao Ponto de Acesso Nacional | art. 19.º |
+| n.º 31/2026/1, de 23 de janeiro | Os dados que os OPC põem à disposição da EADME e a sua transmissão ao NAP | art. 19.º |
 | n.º 118/2026/1, de 19 de março | O seguro obrigatório de responsabilidade civil dos OPC | art. 27.º, n.ºs 2 e 3 |
 | n.º 128/2026/1, de 26 de março | As potências mínimas e as regras técnicas | art. 22.º |
 | n.º 130/2026/1, de 27 de março | As licenças de utilização privativa do domínio público | art. 8.º |
 | n.º 133/2026/1, de 30 de março | As taxas | art. 39.º |
 
 - **OPC** é o operador de pontos de carregamento: gere e opera postos e vende o carregamento ao condutor.
-- **EADME** é a entidade agregadora de dados para a mobilidade elétrica: recebe os dados dos postos de todos os OPC. [Que dados são e como chegam ao Ponto de Acesso Nacional](/afir-nap/).
+- **EADME** é a entidade agregadora de dados para a mobilidade elétrica: recebe os dados dos postos de todos os OPC. [Que dados são e como chegam ao NAP](/afir-nap/).
 - **As potências mínimas** da Portaria n.º 128/2026/1 aparecem, por exemplo, nos [mínimos para prédios novos](/carregar-em-casa/#predios-novos).
 
 ## Instalações, inspeções e o guia da DGEG {#outros-diplomas-aplicaveis}

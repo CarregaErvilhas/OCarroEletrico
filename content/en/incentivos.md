@@ -2,17 +2,17 @@
 title: "A grant for buying an electric car? What's open today"
 description: "The Fundo Ambiental grants in force, what has been announced but isn't open yet, the taxes an electric car doesn't pay and where it parks for free."
 source: "incentivos"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "1f8dd30a77d38f01efebc1949d76d3a73807b95db308a0c8bb12671d7be9bd8f"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "7b714450648564034372efd8e839bfd5b1775ea204494ac7ae10780a6bb8b8a2"
+updated: "2026-12-18"
 ---
 
 It depends on the day. The money for buying an electric car or a charging point comes mostly from the Fundo Ambiental, the public environmental fund, through calls that open and close, with a deadline and a fixed budget. What's open today comes right below, with the amounts from the official notice. And some things don't depend on calls at all: a fully electric car pays neither IUC nor ISV and, in some towns, parks for free or at a discount.
 
 :::essencial
 - **Fundo Ambiental**: it funds the purchase of new vehicles and of charging points through calls with a fixed budget, and you apply online only, until the deadline or until the money runs out.
-- **Announced isn't open**: the Social Climate Plan foresees support for vulnerable households and micro-enterprises, but without a call there are no rules, amounts or dates.
-- **Taxes**: a fully electric car pays neither IUC nor ISV and, at a company, up to the ordinance's limit, it deducts the purchase VAT and escapes autonomous taxation.
+- **Announced isn't open**: the Social Climate Plan includes support for vulnerable households and micro-enterprises, but without a call there are no rules, amounts or dates.
+- **Taxes**: a fully electric car pays neither IUC nor ISV and, up to the ordinance's limit, a company pays no autonomous taxation on it; a company that's entitled to deduct VAT can also deduct it on buying the car, up to the same limit.
 :::
 
 ## Fundo Ambiental: what you can apply for today {#fundo-ambiental-hoje}
@@ -46,14 +46,14 @@ These answers tell you whether a grant is for you, and which one.
 - **The amount that counts is the notice's.** A figure you read at a dealership, from a car brand or on a blog isn't a source. The sources are the Fundo Ambiental, the Tax Authority (Autoridade Tributária) and the official gazette (Diário da República).
 
 :::aviso
-**Approved isn't paid yet.** After approval there's a deadline to accept and request payment, with the invoices in the name of whoever applied. If you applied to an edition that has already closed, the deadline is in its notice, in the [history](/incentivos/#historico) further down.
+**Approved isn't paid yet.** After approval there's a deadline to accept and request payment, with the invoices in the name of whoever applied. If you applied in a round that has already closed, the deadline is in its notice, in the [history](/incentivos/#historico) further down.
 :::
 
 ## Announced isn't open: the Social Climate Plan {#anunciado-nao-e-aberto}
 
 An announced grant doesn't exist yet for applications. The rules only apply once the call or the law is published. Until then, it's an announcement.
 
-On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, which the Government submitted to the European Commission. It foresees support for vulnerable households, to electrify their mobility, and for micro-enterprises, to electrify their fleets. It still depends on the Commission's approval. What's official so far, with who announced it and when:
+On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, which the Government submitted to the European Commission. It includes support for vulnerable households, to electrify their mobility, and for micro-enterprises, to electrify their fleets. It still depends on the Commission's approval. What's official so far, with who announced it and when:
 
 {{factos kind=apoio estado=anunciado}}
 
@@ -99,15 +99,15 @@ Lei n.º 19/2024, of 5 February, ended the obligation to have the electric vehic
 
 Stickers already issued remain valid. According to the UVE, some municipalities still ask for it for the parking exemption, and others require their own municipal sticker. The table above says which.
 
-## History: what the Fundo Ambiental gave in each edition {#historico}
+## History: what the Fundo Ambiental gave in each round {#historico}
 
-Grants that have already closed stay here, one per edition, newest first. They no longer accept applications. They're useful for three things:
+Grants that have already closed stay here, one per round, newest first. They no longer accept applications. They're useful for three things:
 
-- **Comparing years**: how much the grant was in an edition, and whether it has gone up or down. Always compare the same type, a car for an individual with a car for an individual.
+- **Comparing years**: how much the grant was in a given round, and whether it has gone up or down. Always compare the same type, a car for an individual with a car for an individual.
 - **Seeing how the rules changed**: for example, when scrapping became a requirement or when the price limit changed.
-- **Knowing which rules apply to you**, if you applied to one of these editions.
+- **Knowing which rules apply to you**, if you applied in one of these rounds.
 
-Past editions' dates show when the next one usually opens, but they don't promise it. The rules of each edition are those of its notice or order (despacho).
+Past rounds' dates show when the next one usually opens, but they don't promise it. The rules of each round are those of its notice or order (despacho).
 
 {{factos kind=apoio estado=fechado}}
 

@@ -2,9 +2,9 @@
 title: "Charging at home: is a socket enough? Can your block refuse?"
 description: "Domestic socket or wallbox, who installs it, what paperwork to ask for, and the five cases in which your building can object. With the law in plain sight."
 source: "carregar-em-casa"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "38f9eefe86b01fc59b10cfc966f874889860c61c6ecdd63805f8325f5f0c4ac1"
+updated: "2026-12-18"
 ---
 
 You can charge your car from a domestic socket, and the law allows it. If you charge every day, a wallbox on its own circuit is faster and safer. And in a building, your parking space is yours: the condominium (condomínio) is told, it doesn't grant permission, and it can only object in five specific cases.
@@ -19,7 +19,7 @@ You can charge your car from a domestic socket, and the law allows it. If you ch
 
 These answers decide what you need. Have them ready when you talk to the electrician.
 
-1. **House or apartment building?** In a building: a closed garage that's only yours, a space in the shared garage, or the street?
+1. **House or block of flats?** In a building: a closed garage that's only yours, a space in the shared garage, or the street?
 2. **Which car, exact version?** What matters is the on-board charger's AC power, its phases and the plug.
 3. **How many kilometres do you drive a day**, on average? That's what tells you whether a domestic socket is enough.
 4. **What contracted power do you have**, and is the contract single-phase or three-phase? It's on your electricity bill.
@@ -64,7 +64,7 @@ Both are EVSE, the equipment that connects the car to the electricity. Neither c
 | Extras | Overcurrent protection, leakage detection, controlled start | Dynamic load balancing, schedules, metering and, on many models, a solar mode |
 | What for | Trips, a holiday home, a backup | Everyday charging |
 
-The portable one isn't a "dumb" cable, but it depends on the socket it finds and that socket's protection. A wallbox has a circuit and protection built to measure.
+The portable one isn't a "dumb" cable, but it depends on the socket it finds and that socket's protection. A wallbox has a circuit and protective devices sized for it.
 
 ### With solar panels {#com-paineis-solares}
 
@@ -72,7 +72,7 @@ With self-consumption, the car can charge from surplus solar during the day, and
 
 ## Who installs it and what paperwork to ask for {#quem-instala-e-que-papeis-pedir}
 
-Installing a charger at home falls under the electrical installations regime (DL 96/2017), by way of DL 93/2025, art. 25.º, n.º 2. The installer works to the DGEG's Technical Guide for supplying electric vehicles, 3rd edition, from 2023. Portaria n.º 128/2026/1 (art. 3.º, n.º 4) provides for a new guide, but in November 2026 the DGEG still points to the 3rd edition.
+Installing a charger at home falls under the electrical installations regime (DL 96/2017), as required by DL 93/2025, art. 25.º, n.º 2. The installer works to the DGEG's Technical Guide for supplying electric vehicles, 3rd edition, from 2023. Portaria n.º 128/2026/1 (art. 3.º, n.º 4) provides for a new guide, but in November 2026 the DGEG still points to the 3rd edition.
 
 - **Who can install it**: an installation company (entidade instaladora, EI) or a technician responsible for the work, both registered with the DGEG. A technician alone can take on installations up to 41.4 kVA; above that, only an EI (Lei n.º 14/2015, art. 4.º, n.º 3; Portaria n.º 128/2026/1, art. 4.º, n.º 1). Ask for their DGEG registration number.
 - **Whether it needs a design project** depends on the type of installation (DL 96/2017, art. 5.º). According to the DGEG, it's required, among other cases, for type B installations and for type C ones with more than 10.35 kVA supplied by the grid. Whether yours needs one is the installer's call.
@@ -142,18 +142,18 @@ Outside those five, there is no "no".
 
 ### Who pays {#quem-paga}
 
-The installation is paid by whoever asks for it, the owner (art. 23.º, n.º 1). The energy can come from the unit's installation or from a delivery point of its own, the sub-CPE, under the terms set by ERSE, the energy regulator (art. 24.º, n.º 3). [When a sub-CPE pays off, and how to ask for one](/sub-cpe/).
+The installation is paid for by whoever asks for it, the owner (art. 23.º, n.º 1). The energy can come from the unit's installation or from a delivery point of its own, the sub-CPE, under the terms set by ERSE, the energy regulator (art. 24.º, n.º 3). [When a sub-CPE pays off, and how to ask for one](/sub-cpe/).
 
 ### New buildings {#predios-novos}
 
-New buildings under horizontal property, or with parking, must come with electrical infrastructure ready for charging vehicles, with a minimum power set by ordinance. Chargers and sockets aren't included (DL 93/2025, art. 22.º). According to the DGEG, Portaria n.º 128/2026/1 (art. 2.º) sets the minimums:
+New buildings split into separately owned units (propriedade horizontal), or with parking, must come with electrical infrastructure ready for charging vehicles, with a minimum power set by ordinance. Chargers and sockets aren't included (DL 93/2025, art. 22.º). According to the DGEG, Portaria n.º 128/2026/1 (art. 2.º) sets the minimums:
 
 - each connection point has at least 3680 VA;
 - in a residential building, only some spaces must be prepared: N = 0.8 + 0.2 × n, rounded up, where n is the number of spaces in the car park not counting those already fed by the units. In a 30-space car park, that's 7;
 - in a residential building a load control system is mandatory, cutting or reducing charging when there isn't enough power;
 - the cost is the developer's (art. 4.º, n.º 3).
 
-In other words: **in a new building, don't count on a connection at every space.** Check with the management or in the project.
+In other words: **in a new building, don't count on a connection at every space.** Check with the management or in the building plans.
 
 ## On MOBI.E or not {#ligado-a-mobi-e-ou-nao}
 
@@ -204,9 +204,9 @@ Bidirectional charging puts the car's battery to work powering other things. The
 
 ### Where things stand {#v2x-onde-estamos}
 
-- **The law is ready, the cars aren't yet.** Fewer than 10 % of electric models in production supported bidirectional charging in 2026. Most new cars only charge one way.
+- **The law is ready, the cars aren't yet.** Fewer than 10% of electric models in production supported bidirectional charging in 2026. Most new cars only charge one way.
 - **There's no consolidated European standard** for bidirectional AC or DC yet, and interoperability is the main obstacle.
-- **In Portugal, V2H has an open door** through DL 93/2025, via self-consumption. Commercial V2G is still marginal.
+- **In Portugal, the door is open to V2H** under DL 93/2025, through self-consumption. Commercial V2G is still marginal.
 
 The standards you'll hear about:
 

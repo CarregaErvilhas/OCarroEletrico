@@ -12,14 +12,14 @@ Ter um carro elétrico em Portugal é fácil. Perceber as regras à volta dele, 
 
 - **A informação está espalhada.** A lei está no Diário da República, as regras da rede na MOBI.E, os apoios no Fundo Ambiental e nas câmaras, as dúvidas nos grupos de Facebook. Muitas respostas que circulam estão erradas ou desatualizadas.
 - **O preço de um carregamento tem três partes.** A energia, que te vende o CEME (o comercializador do teu cartão ou app). A tarifa de quem gere o posto, o OPC. E os impostos e taxas. Nenhum sítio oficial te dá o total antes de ligares a ficha.
-- **Os dados públicos dos postos têm erros.** O Ponto de Acesso Nacional (NAP) publica todos os postos públicos do país, mas com potências, preços e localizações que nem sempre batem certo com a realidade.
+- **Os dados públicos dos postos têm erros.** O NAP, o Ponto de Acesso Nacional (PAN), publica todos os postos públicos do país, mas com potências, preços e localizações que nem sempre batem certo com a realidade.
 - **Chegar ao posto nem sempre é chegar ao carregador.** Num parque grande ou numa área de serviço, um ponto no mapa não diz onde está a tomada nem como é.
 
 ## Como ajudamos, momento a momento {#como-ajudamos}
 
 ### Antes de comprar
 
-Quanto anda de facto, como envelhece a bateria, que apoios e benefícios fiscais existem. Este site explica cada tema primeiro pelo essencial e desmonta os mitos que mais circulam, com a lei e a fonte de cada afirmação: [autonomia](/autonomia/), [baterias](/baterias/), [apoios](/incentivos/).
+Quantos quilómetros faz de facto, como envelhece a bateria, que apoios e benefícios fiscais existem. Este site explica cada tema primeiro pelo essencial e desmonta os mitos que mais circulam, com a lei e a fonte de cada afirmação: [autonomia](/autonomia/), [baterias](/baterias/), [apoios](/incentivos/).
 
 ### Em casa e no prédio
 
@@ -62,7 +62,7 @@ Os sites são feitos por quem conduz, e cada um aceita ajuda à sua maneira.
 
 Nada disto existia sem quem publica dados abertos e sem quem os junta por gosto:
 
-- o **Ponto de Acesso Nacional** e a **MOBI.E**, pelos dados dos postos, do estado ao vivo e das tarifas dos operadores;
+- o **NAP** e a **MOBI.E**, pelos dados dos postos, do estado ao vivo e das tarifas dos operadores;
 - a **ERSE**, a **DGEG**, o **OMIE** e a **E-REDES**, pelos tarifários, as tarifas de acesso, o preço do mercado e os perfis de perdas;
 - o [dados.tiagofelicia.pt](https://dados.tiagofelicia.pt/), pelas séries do OMIE prontas a usar;
 - os contribuidores do **OpenStreetMap**, pelas potências, os nomes, os horários e o mapa;

@@ -2,9 +2,9 @@
 title: "Um contrato só para o carro: quando compensa o sub-CPE"
 description: "O sub-CPE dá ao posto contador, código e contrato próprios, sem segunda ligação. É opcional. Quem o pede, como, quanto custa e o que muda no condomínio."
 source: "sub-cpe"
-sourceCommit: "409dfdfff30d31d9fb5b8854a84a89124cd6c484"
-sourceSha: "f78fd03d67ed7a5f7e43af4fb24c16c8a55422dc248b779733974c43d74ca1fa"
-updated: "2026-12-13"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "58a1591cec50d9bc20a73813930aa537bb25a769e035bd4f446a6677b05c1a07"
+updated: "2026-12-18"
 ---
 
 O sub-CPE é um contador com código e contrato de eletricidade próprios para o posto de carregamento, dentro da instalação que já existe: a casa, o prédio, a empresa. É opcional, e compensa quando queres escolher o comercializador e a potência do posto e ter uma fatura à parte. Se só queres dividir a conta com o condomínio, um acordo entre as partes chega, e muitas vezes é o mais simples.
@@ -152,7 +152,7 @@ No fim do período transitório, a 31-12-2027, todos os postos passam a desinteg
 
 Se as faturas do sub-CPE ficarem por pagar, aplicam-se as regras de interrupção do Regulamento de Relações Comerciais, como em qualquer ponto de entrega. Por isso, o ORD tem de conseguir cortar o ponto interno, de preferência à distância.
 
-As instalações que já existiam quando o regulamento entrou em vigor têm até **12 meses** para se adaptar a isso, e a responsabilidade é do titular do sub-CPE. Não há uma data-limite clara: o artigo só produz efeitos desde 6-7-2026 e a contagem não está definida. Confirma no ORD.
+As instalações que já existiam quando o regulamento entrou em vigor têm até **12 meses** para se adaptar a isso, e a responsabilidade é do titular do sub-CPE. Não há uma data-limite clara: o artigo só produziu efeitos a partir de 6-7-2026 e a contagem não está definida. Confirma no ORD.
 
 :::aviso
 **Nesse prazo, a dívida do posto pode cortar a instalação principal.** Se o ORD não conseguir cortar o ponto interno por facto imputável ao cliente, pode cortar a instalação principal, com o pré-aviso regulamentar. Num condomínio, isto quer dizer que uma dívida do sub-CPE pode afetar os serviços comuns. Sem adaptação no prazo, a instalação deixa de poder ter ponto de entrega interno (Regulamento n.º 7/2026, art. 103.º).

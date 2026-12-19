@@ -45,7 +45,7 @@ Nunca escrevas valores em euros, prazos de candidatura ou listas de apoios. Isso
 
 - `kind`: `apoio`, `fiscal`, `municipal` ou `mercado`.
 - `series`: só uma série, por exemplo `{{factos kind=mercado series=tar estado=todos}}`. As séries estão no campo `series` de `incentives.json`.
-- Um facto só, pelo id: `{{factos id=fa-ven-2025}}` (útil numa novidade sobre um apoio).
+- Um facto só, pelo id: `{{factos id=fa-ven-2025}}`.
 - `estado`: `aberto` (por omissão: em vigor hoje), `anunciado`, `fechado` (histórico), `futuro` ou `todos`.
 
 Escreve à volta do marcador o que o leitor precisa para o perceber ("Estes são os apoios em vigor hoje. Os valores e prazos vêm do aviso oficial.") e nunca repitas um valor.
@@ -75,19 +75,23 @@ updated: ""
 
 ## Inglês
 
-Traduzes a página portuguesa já escrita, não a skill. A mesma estrutura e a mesma voz em inglês: direta, confiante, simpática. Termos portugueses que o leitor vai encontrar em Portugal ficam em português na primeira vez, explicados: "the condominium (condomínio)", "DGEG, the energy authority". As citações legais ficam como estão ("DL 93/2025, art. 23.º"). Números com vírgula decimal passam a ponto (41.4 kVA).
+Partes da página portuguesa já escrita, não da skill, mas não traduzes à letra: escreves o que um jornalista britânico escreveria para dizer o mesmo. Se uma frase só faz sentido a quem sabe português, reescreve-a. A mesma estrutura e a mesma voz: direta, confiante, simpática. Inglês britânico, como manda o `brand/VOZ.md`.
+
+Decalques que já apareceram e não se repetem:
+
+| Em vez de | Escreve |
+| --- | --- |
+| foresees support | provides for support |
+| the one who answers is the OPC | the OPC is responsible |
+| the free line | the freephone line |
+| a number to know by heart | a single figure to memorise |
+| whoever sells you energy | the companies that sell energy |
+
+Depois de traduzir, relê só o inglês, sem a página portuguesa ao lado.
+
+ Termos portugueses que o leitor vai encontrar em Portugal ficam em português na primeira vez, explicados: "the condominium (condomínio)", "DGEG, the energy authority". As citações legais ficam como estão ("DL 93/2025, art. 23.º"). Números com vírgula decimal passam a ponto (41.4 kVA).
 
 Cada intertítulo em inglês leva o id do intertítulo português, para as ligações entre páginas funcionarem nas duas línguas: `## Who installs it {#quem-instala-e-que-papeis-pedir}`. O id português é o texto do intertítulo em minúsculas, sem acentos, com hífens.
-
-## Novidades
-
-Em cada reescrita, uma breve por mudança que interesse a quem conduz: um apoio novo ou que fechou, uma regra que mudou, um tema novo. Nunca uma breve por gralha corrigida.
-
-- `content/pt/novidades/AAAA-MM-DD-slug.md` e a tradução em `content/en/novidades/` com o mesmo nome.
-- Frontmatter: `title` (a notícia numa linha, com verbo) e `date` (igual ao início do nome).
-- Corpo curto: um lide, até três pontos, a ligação para a página do tema. Sem intertítulos.
-- Valores e datas de apoios só com `{{factos id=...}}`. As mesmas verificações das páginas, contra todo o Voltaria; aqui podes dizer "Voltaria".
-- Escreve como no telejornal: o que mudou, a quem afeta, o que fazer.
 
 ## No fim
 

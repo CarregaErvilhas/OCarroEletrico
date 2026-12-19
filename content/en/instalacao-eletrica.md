@@ -2,12 +2,12 @@
 title: "Socket or wallbox: what the electrician has to get right"
 description: "Dedicated circuit, breaker, RCD, sockets and which board feeds each space in a building: the DGEG technical guide's rules, so you know what to ask and check."
 source: "instalacao-eletrica"
-sourceCommit: "12e0d0ea7affa5ebcea9216250126ff70396b774"
-sourceSha: "c4876ef1a8e081b0e5e8f654467f3159b476b67035c51a9f82bb421581fdb69c"
-updated: "2026-11-08"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "2cc1422ce07fd27d7ec161e82fdbc6167f126cbea021c727333aa2ac74142721"
+updated: "2026-12-18"
 ---
 
-To charge at home or in your building's garage, the car needs a circuit of its own, with its own circuit breaker and residual-current device, coming from the right board for the space. That's what the Technical Guide from the DGEG, the energy authority, asks for: it explains how to apply the RTIEBT, the technical rules for low-voltage electrical installations. The installer designs and does the work; you get to know what to ask for and what to check.
+To charge at home or in your building's garage, the car needs a circuit of its own, with its own circuit breaker and residual-current device, coming from the right board for the space. That's what the Technical Guide from the DGEG, the energy authority, asks for: it explains how to apply the RTIEBT, the technical rules for low-voltage electrical installations. The installer designs and does the work; your part is knowing what to ask for and what to check.
 
 :::essencial
 - **One circuit per car**: dedicated, with cables of 2.5 mm² or more, a curve C or D circuit breaker and a residual-current device of 30 mA or less, at least type A, just for that connection point.
@@ -19,17 +19,17 @@ To charge at home or in your building's garage, the car needs a circuit of its o
 
 Each answer changes what the installer will propose. Have them ready.
 
-1. **Where is the space?** At a house, in a closed garage (boxe) in a building, marked on the floor of a shared garage, or in a shared charging area (a building, a company, a hotel).
+1. **Where is the space?** In a house, in a closed garage (boxe) in a building, marked on the floor of a shared garage, or in a shared charging area (a building, a company, a hotel).
 2. **Is the space part of your unit (fração)?** It is if it's in the unit's description or has its own property register entry (artigo matricial). If it's a common space for your exclusive use, it isn't. That's what decides which board it can be fed from.
 3. **Socket or wallbox, and for which car?** What matters is the on-board charger of the exact version.
 4. **What contracted power do you have**, and is the contract single-phase or three-phase?
 
 ## The list to take to the electrician {#o-que-pedir-ao-eletricista}
 
-Take it when you ask for a quote. It doesn't replace the design project or the installer: whoever designs it, does it and confirms that a specific installation complies is the responsible technician or the installation company (entidade instaladora). What's here is for knowing what to ask for and what to check, not for doing the wiring yourself.
+Take it when you ask for a quote. It's no substitute for a design or an installer: it's the responsible technician or installation company (entidade instaladora) who designs, carries out and signs off an installation. What's here is for knowing what to ask for and what to check, not for doing the wiring yourself.
 
 - **A dedicated circuit just for the car**, coming from the [right board for the space](/instalacao-eletrica/#de-que-quadro-se-alimenta).
-- **Cable of 2.5 mm² or more**, rated for at least 16 A, with a voltage drop of up to 5 %.
+- **Cable of 2.5 mm² or more**, rated for at least 16 A, with a voltage drop of up to 5%.
 - **Its own curve C or D circuit breaker and its own 30 mA residual-current device**, at least type A. If the wallbox doesn't have DC detection, a type B, or a type A or F with a DC detector.
 - **A switch next to the socket**, or in the space's own board.
 - **A fixed socket or wallbox**, between 0.5 m and 1.5 m from the floor, with the IP and IK ratings the location needs.
@@ -41,9 +41,9 @@ Take it when you ask for a quote. It doesn't replace the design project or the i
 
 The rules come from two texts. The RTIEBT (Regras Técnicas das Instalações Elétricas de Baixa Tensão, the low-voltage installation rules) are Portaria n.º 949-A/2006, and section 722, on supplying electric vehicles, was added by Portaria n.º 252/2015. The DGEG's [Technical Guide](https://www.dgeg.gov.pt/media/dzejui0r/guia-ve-ed-3-2023.pdf), 3rd edition, from 2023, written by the CTE 64 committee, interprets them.
 
-What binds are the RTIEBT and the law. The guide is guidance: it says how to apply them and, on some points, asks for more than section 722.
+What's binding is the RTIEBT and the law. The guide is guidance: it says how to apply them and, on some points, asks for more than section 722.
 
-- **To read the RTIEBT**, use the [consolidated version in the Diário da República](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500), the official gazette, which already includes section 722, and not copies on other sites. That version has no legal value: what counts are the published ordinances (portarias).
+- **To read the RTIEBT**, use the [consolidated version in the Diário da República](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500), the official gazette, which already includes section 722, and not copies on other sites. That version has no legal value: only the published ordinances (portarias) count.
 - **The guide predates DL 93/2025.** Some legal references are [out of date](/instalacao-eletrica/#o-que-esta-desatualizado-no-guia), but the technical rules still stand.
 - **A new guide is planned** (Portaria n.º 128/2026/1, art. 3.º, n.º 4). If the DGEG has already published a newer edition, that's the one that counts, and what's here may have changed.
 
@@ -71,7 +71,7 @@ The guide calls SAVE (sistema de alimentação de veículos elétricos) what man
 The circuit only feeds the connection point and its auxiliary loads, and shouldn't be affected by a fault on other circuits (guide, 3.1.5).
 
 - **Cables of 2.5 mm² or more**, sized for at least 16 A (guide, 3.1.5 and 4.3).
-- **Voltage drop of up to 5 %** between the origin of the installation and the connection point (guide, 3.1.5).
+- **Voltage drop of up to 5%** between the origin of the installation and the connection point (guide, 3.1.5).
 - **Its own circuit breaker** on each final circuit, curve C or D, chosen for the type of load (guide, 4.3 and 5.1.2.2). The protection can't reset automatically (guide, 4.2).
 - **Simultaneity factor 1**: each point counts as if it were always at maximum current. It can only be lower on a circuit with several points, and only if there's a load control system (guide, 3.1.3).
 - **Surge protective device**: the guide recommends one, near the origin of the installation (guide, 4.4 and 5.1.2.3).
@@ -126,7 +126,7 @@ The guide says which socket or plug goes with each mode (guide, 5.1.2.5.1 and ta
 - **Fixed, close and at the right height.** Sockets are fixed to a wall or in a board, never loose, as close as possible to the space, with the bottom edge between **0.5 m and 1.5 m** from the floor (guide, 5.1.2.5.1).
 - **One socket, one car.** Each socket or plug feeds only one car (guide, 5.1.2.5.1).
 - **A switch next to the socket.** There has to be a switch or other device that cuts the circuit at full load. The plug doesn't count as a way to cut it (guide, 3.1.6 and 4.5). Where the cut-off is in the board, the socket carries the sign "Desligar o interruptor antes de retirar a ficha" (switch off before unplugging) (guide, figure 5).
-- **Type 2 without a charger, no.** A loose Type 2 socket, without a charger, isn't used: without a charger, the car only charges in mode 1 or 2 (guide, figure 5, note).
+- **No Type 2 without a charger.** A standalone Type 2 socket, without a charger, isn't used: without a charger, the car only charges in mode 1 or 2 (guide, figure 5, note).
 - **Everything labelled.** Each connection point is labelled with the space it belongs to, and the circuit in the board has the same label (guide, 3.1.6). The equipment is marked, for example with "VE" (guide, 5.1.1).
 
 ## Which board feeds the space {#de-que-quadro-se-alimenta}
@@ -135,7 +135,7 @@ The guide has standard layouts for each case, in figures 6 to 19 (guide, 3.1.1 a
 
 ### House: from the home's installation {#moradia}
 
-At a house, the space is fed from the home's installation, with its own supply line (ramal), with or without a closed garage (guide, figures 8 and 9).
+In a house, the space is fed from the home's installation, with its own supply line (ramal), with or without a closed garage (guide, figures 8 and 9).
 
 ### Building: part of your unit, or just for your exclusive use? {#predio-lugar-de-uso-exclusivo}
 
@@ -162,8 +162,8 @@ A dedicated area in a car park (a building, a company, a hotel) with access only
 
 - **Only through common areas and the unit's own spaces.** The circuit for a space fed from the unit never goes through another owner's closed garage or space (guide, 3.1.5).
 - **A space marked on the floor gets its own board.** The circuit comes from a board for that space, which only opens with a key or a tool, and next to the access there's a main switch for all of that space's circuits (guide, 3.1.5).
-- **Cables with a name.** They're marked or labelled with the home and the space they connect, so everyone knows whose they are during a repair (guide, 3.1.5).
-- **In the riser duct, under conditions.** It's where the meter cables run up. The circuits for the homes' annexes can run there if: the duct has spare room for them; the cables are labelled and kept apart from the riser's, without getting in the way of maintenance; and they're at least 10 cm from the riser board and the riser boxes, and 5 cm from the meters. No equipment of any kind goes in the duct (RTIEBT, 803.2.3.2.3).
+- **Labelled cables.** They're marked or labelled with the home and the space they connect, so everyone knows whose they are during a repair (guide, 3.1.5).
+- **In the riser duct, under conditions.** It's where the meter cables run up. The circuits for the homes' ancillary spaces can run there if: the duct has spare room for them; the cables are labelled and kept apart from the riser's, without getting in the way of maintenance; and they're at least 10 cm from the riser board and the riser boxes, and 5 cm from the meters. No equipment of any kind goes in the duct (RTIEBT, 803.2.3.2.3).
 - **Not through the lift shaft.** Nor through ducts or pipes of other installations. That's the DGEG's position (FAQ 2.1.17), citing section 803.4.1 of the RTIEBT. That section's text only says the risers sit in common areas, somewhere easy to reach: the ban is the DGEG's reading of it.
 
 ### Emergency cut-off {#corte-de-emergencia}
@@ -181,8 +181,8 @@ In a building's car park, each connection point counts for at least **3680 VA**,
 
 The rest of the rules:
 
-- **Ready, not built.** The installation doesn't have to be built for every space, but it has to be ready to connect each one "easily": cable trays or surface cables with clips, without cutting into walls (guide, 3, note 3).
-- **Beyond what was sized, load control.** When the points or the power go beyond what was sized, a load control system is needed, which switches loads off or, in modes 3 and 4, lowers the charging current (guide, 3).
+- **Prepared, not fully installed.** The installation doesn't have to be built for every space, but it has to be ready to connect each one "easily": cable trays or surface cables with clips, without cutting into walls (guide, 3, note 3).
+- **Beyond the design capacity, load control.** When the number of points or the power exceeds the design, a load control system is needed, which switches loads off or, in modes 3 and 4, lowers the charging current (guide, 3).
 - **Car parks that aren't residential**: one connection point from the start is enough. The guide recommends dedicating half the minimum power to charging from the outset (guide, 3, note 4).
 
 What the law requires of new buildings is in [charging at home](/carregar-em-casa/#predios-novos).
@@ -196,13 +196,13 @@ The equipment has to stand up to where it's installed (guide, 5.2.1 and 5.3.1, t
 | Indoor garage in a building | IPX1 or IPX2 | IP4X | IK08 with protection from the car, IK10 without it (between 0.9 and 2 m); IK07 inside a closed garage |
 | Outdoors | IPX4 or more, depending on exposure | IP4X | IK08 with protection, IK10 without it (up to 2.5 m) |
 
-- **Outdoors, from –25 °C to +40 °C.** The equipment has to withstand that range. At a house, the impact protection of outdoor equipment can be lower, but not below the indoor level (guide, table 5).
+- **Outdoors, from –25 °C to +40 °C.** The equipment has to withstand that range. In a house, the impact protection of outdoor equipment can be lower, but not below the indoor level (guide, table 5).
 - **Locked.** Boards and chargers with accessible live parts close with a key or a tool and, with the door open, keep at least IPXXB or IP2X (guide, 4.1).
 - **A light that shows there's power.** Indoors, the guide recommends a voltage indicator lamp on each charging circuit (guide, 5.2.2).
 
 ## And the car powering the house? {#carro-a-alimentar-a-casa}
 
-In modes 1 and 2, the car feeding power into the installation is prohibited. In mode 3, the charger has to prevent it happening by accident. In 2023, the rules for the car deliberately powering the house were still being studied at CENELEC (guide, 5.1.2.6). [Where V2H stands today](/carregar-em-casa/#v2l-v2h-e-v2g).
+In modes 1 and 2, the car must not feed power into the installation. In mode 3, the charger has to prevent it happening by accident. In 2023, the rules for the car deliberately powering the house were still being studied at CENELEC (guide, 5.1.2.6). [Where V2H stands today](/carregar-em-casa/#v2l-v2h-e-v2g).
 
 ## Chargers open to the public: earthing and voltage {#postos-acessiveis-ao-publico}
 
@@ -226,7 +226,7 @@ Section 722 of the RTIEBT (Portaria n.º 252/2015) is the rule; the guide applie
 
 Of the general rules for buildings, these matter most for charging in a building:
 
-- **Annexes of homes** (garage, closed garage, space) reached only through common areas: they're fed from the home's main board, by their own circuits that only run through common areas and that home's own spaces. Next to the annex's access there's a cut-off for all conductors (803.6.4). That's where the DGEG's "a partir do quadro de entrada da fração" (from the unit's main board) comes from.
+- **Spaces that go with a home** (garage, closed garage, parking space) reached only through common areas: they're fed from the home's main board, by their own circuits that only run through common areas and that home's own spaces. Next to the entrance to that space there's a cut-off for all conductors (803.6.4). That's where the DGEG's "a partir do quadro de entrada da fração" (from the unit's main board) comes from.
 - **Common services circuits**: run only through common areas (803.6.3).
 - **Minimum power for a home**, for sizing the installation: 3.45 kVA (one room), 6.90 kVA (two to six) or 10.35 kVA (more than six), single-phase (801.5.2.2). With a car charging from the unit, more than these minimums may be needed (guide, 3.1.2).
 
@@ -244,6 +244,6 @@ The guide is from September 2023 and cites the 2010 regime. When you come across
 
 - **"A type A RCD is enough for any wallbox."** It isn't. On a charger with a Type 2 socket or cable, the guide also asks for protection against currents with a DC component: a type B, or a type A or F with a detector. It only waives it if the charger itself already has it (guide, 5.1.2.1.1).
 - **"The RCD already in the board will do."** Each connection point has to have its own, of 30 mA or less. And there should be selectivity with those upstream, so a fault in the car doesn't cut power to the whole house (guide, 5.1.2.1.1).
-- **"A Type 2 socket on the wall works as a wallbox."** It doesn't. Without a charger, the car only charges in mode 1 or 2, and a loose Type 2 socket isn't used (guide, figure 5, note).
+- **"A Type 2 socket on the wall works as a wallbox."** It doesn't. Without a charger, the car only charges in mode 1 or 2, and a standalone Type 2 socket isn't used (guide, figure 5, note).
 - **"To switch off, you pull the plug."** The plug isn't a way to cut the circuit. Next to the socket there has to be a switch that cuts at full load (guide, 3.1.6 and 4.5), and plugs and sockets never serve as an emergency cut-off (guide, 4.5.1).
 - **"These rules are only for cars."** They aren't: for the RTIEBT, a motorbike that charges from the grid is an electric vehicle too (722.3.1).

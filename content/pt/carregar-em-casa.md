@@ -2,9 +2,9 @@
 title: "Carregar em casa: a tomada chega? O condomínio pode recusar?"
 description: "Tomada doméstica ou wallbox, quem instala, que papéis pedir e os cinco casos em que o condomínio se pode opor. Com a lei à vista."
 source: "carregar-em-casa"
-sourceCommit: "be9e1f1677b3103837cbdafaa94e983780796c3b"
-sourceSha: "ada08007260cd396981e94cb5ce7e648b17e60cc61f0d3849726eff67ba8375a"
-updated: "2026-12-11"
+sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
+sourceSha: "38f9eefe86b01fc59b10cfc966f874889860c61c6ecdd63805f8325f5f0c4ac1"
+updated: "2026-12-18"
 ---
 
 Podes carregar o carro numa tomada doméstica, e a lei deixa. Se carregas todos os dias, uma wallbox num circuito próprio é mais rápida e mais segura. E num prédio o lugar é teu: o condomínio é avisado, não dá licença, e só se pode opor em cinco casos contados.
@@ -208,7 +208,7 @@ O carregamento bidirecional põe a bateria do carro a alimentar outras coisas. H
 - **Falta uma norma europeia consolidada** para o bidirecional em AC ou DC, e a interoperabilidade é o principal obstáculo.
 - **Em Portugal, o V2H tem a porta aberta** pelo DL 93/2025, através do autoconsumo. O V2G comercial ainda é residual.
 
-Os standards que vais ouvir:
+As normas que vais ouvir:
 
 - **ISO 15118-20**: a comunicação entre carro e posto que suporta o bidirecional e o Plug & Charge. A ISO 15118-2 é a primeira geração, só num sentido.
 - **OCPP**: o protocolo entre o posto e o sistema que o gere.
@@ -220,6 +220,6 @@ Os standards que vais ouvir:
 - **"O condomínio tem de autorizar."** Não tem. O direito de instalar é teu (art. 23.º, n.º 1). O condomínio só se pode opor num dos cinco casos da lei, e tem 30 dias para o fazer.
 - **"São precisos dois terços e o condomínio tem 60 dias."** Essas eram as regras do regime anterior, já revogado (DL 39/2010, art. 29.º), tal como a "linha arquitetónica". Hoje: maioria simples do valor total do prédio e 30 dias.
 - **"Uma wallbox mais potente carrega mais depressa."** Só até ao limite do carregador de bordo do carro. Acima disso, não ganhas nada.
-- **"O cabo que veio com o carro serve para todos os dias."** É um carregador ocasional, feito para um recurso. Para todos os dias, uma wallbox, ou pelo menos uma tomada reforçada revista por um eletricista certificado.
+- **"O cabo que veio com o carro serve para todos os dias."** É um carregador de recurso, para uso ocasional. Para todos os dias, uma wallbox, ou pelo menos uma tomada reforçada revista por um eletricista certificado.
 - **"É a wallbox que carrega a bateria."** Quem carrega a bateria é o carregador de bordo do carro. A wallbox e o cabo só fornecem a energia com segurança.
 - **"Num prédio novo, cada lugar já tem ligação."** Não necessariamente. A lei só obriga a preparar uma parte dos lugares. Confirma antes de comprar a wallbox.
