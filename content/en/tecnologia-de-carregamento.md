@@ -142,7 +142,7 @@ The power on a fast charger's nameplate is the charger's maximum, not what each 
 
 ### 800 V cars at 500 V chargers {#carros-de-800-v}
 
-Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a *boost* converter, which raises the voltage. Most have one, but charge more slowly than at an 800 V or higher charger. Without one, it doesn't charge. Check the manual for your car's exact version.
+Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a “boost” converter, which raises the voltage. Most have one, but charge more slowly than at an 800 V or higher charger. Without one, it doesn't charge. Check the manual for your car's exact version.
 
 ### Two cars, shared power {#potencia-partilhada}
 

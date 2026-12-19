@@ -142,7 +142,7 @@ A potência na placa de um posto rápido é o máximo do carregador, não o que 
 
 ### Carros de 800 V em postos de 500 V {#carros-de-800-v}
 
-Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado *boost*. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor, não carrega. Confirma no manual da versão exata do teu carro.
+Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado “boost”. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor, não carrega. Confirma no manual da versão exata do teu carro.
 
 ### Dois carros, a mesma potência {#potencia-partilhada}
 
