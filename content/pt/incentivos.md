@@ -12,7 +12,7 @@ Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento
 :::essencial
 - **Fundo Ambiental**: apoia a compra de veículos novos e de postos, por avisos com dinheiro contado, e a candidatura é só online, até ao prazo ou até a dotação esgotar.
 - **Anunciado não é aberto**: o Plano Social para o Clima prevê apoio a famílias vulneráveis e a microempresas, mas sem aviso não há regras, valores nem datas.
-- **Impostos**: um 100 % elétrico não paga IUC nem ISV e, numa empresa, até ao limite da portaria, escapa à tributação autónoma; se a empresa tiver direito à dedução, deduz também o IVA da compra, até ao mesmo limite.
+- **Impostos**: um 100 % elétrico não paga IUC nem ISV. Numa empresa, se o custo de aquisição sem IVA ficar dentro do limite da portaria, escapa à tributação autónoma e, havendo direito à dedução, o IVA da compra é dedutível. Acima do limite, não se deduz IVA nenhum.
 :::
 
 ## Fundo Ambiental: o que podes pedir hoje {#fundo-ambiental-hoje}
