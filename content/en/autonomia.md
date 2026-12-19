@@ -119,7 +119,7 @@ This is the UVE's advice:
 - **Get to know the regeneration modes.** Many cars have a B mode, paddles on the steering wheel or one-pedal driving, which brake more with the motor. Find out how they work on your car, and what the ECO mode does, if it has one.
 - **Give it time.** Your driving adapts with habit: after a few months, it's normal to use less.
 
-## On a trip, charge to 80% at each stop {#viagens}
+## On a trip, charge to 80% at most at each stop {#viagens}
 
 Use a route-planning app for electric cars. According to the UVE, given the car and the charge at departure, the app tells you where to stop, how long to charge and what charge you'll arrive with. And it keeps updating during the trip.
 
