@@ -12,7 +12,7 @@ It depends on the day. The money for buying an electric car or a charging point 
 :::essencial
 - **Fundo Ambiental**: it funds the purchase of new vehicles and of charging points through calls with a fixed budget, and you apply online only, until the deadline or until the money runs out.
 - **Announced isn't open**: the Social Climate Plan includes support for vulnerable households and micro-enterprises, but without a call there are no rules, amounts or dates.
-- **Taxes**: a fully electric car pays neither IUC nor ISV and, up to the ordinance's limit, a company pays no autonomous taxation on it; a company that's entitled to deduct VAT can also deduct it on buying the car.
+- **Taxes**: a fully electric car pays neither IUC nor ISV and, up to the ordinance's limit, a company pays no autonomous taxation on it; a company that's entitled to deduct VAT can also deduct it on buying the car, up to the same limit.
 :::
 
 ## Fundo Ambiental: what you can apply for today {#fundo-ambiental-hoje}
