@@ -24,8 +24,14 @@ SITE_REPO_URL = "https://github.com/CarregaErvilhas/OCarroEletrico"
 LANGS = ("pt", "en")
 
 # Skills that don't get a page. regime-2010 is the revoked regime: useful to an assistant answering
-# about the old model, noise for someone who wants to charge today.
-SKIP = {"regime-2010", "metas-de-renovaveis"}
+# about the old model, noise for someone who wants to charge today. metas-de-renovaveis, and the
+# armazenamento (BESS) skills, are for energy professionals, not drivers: the site already covers
+# a stationary battery at a charger in tecnologia-de-carregamento.
+SKIP = {
+    "regime-2010", "metas-de-renovaveis",
+    "bateria-em-casa", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede",
+    "licenciamento-de-baterias", "seguranca-de-baterias",
+}
 
 # What this site publishes, by home page group, in order. Voltaria covers more than a driver needs (solar,
 # grid-scale storage...) and grows on its own, so a skill gets a page only when someone puts it here.
