@@ -125,7 +125,8 @@ def frontmatter(text):
         fields[key.strip()] = value
     if errors:
         raise PageError("; ".join(errors))
-    return fields, text[end + 5:]
+    # Blank lines stand in for the frontmatter, so render() reports the file's own line numbers.
+    return fields, "\n" * text.count("\n", 0, end + 5) + text[end + 5:]
 
 
 def glossary_terms():
@@ -385,7 +386,8 @@ class Renderer:
                 inner = Renderer(self.lang, self.slugs, self.facts_fn, box_titles=self.box_titles,
                                  existing=self.existing, table_label=self.table_label)
                 inner._lide = True
-                body = inner.render("\n".join(lines[i + 1:j]), toc=False)
+                # Same as in frontmatter(): blank lines keep the line numbers right inside the box.
+                body = inner.render("\n" * (i + 1) + "\n".join(lines[i + 1:j]), toc=False)
                 self.links += inner.links
                 icon = '<svg aria-hidden="true"><use href="#i-bolt"/></svg>' if name == "essencial" else '<svg aria-hidden="true"><use href="#i-warn"/></svg>'
                 out.append(f'<aside class="box box-{name}"><p class="box-title">{icon}<span>{html.escape(self.box_titles.get(name, ""))}</span></p>{body}</aside>')
