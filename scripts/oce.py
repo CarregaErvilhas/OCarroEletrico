@@ -462,6 +462,8 @@ class Renderer:
                 if re.match(r"(- |\d+\. )", s):
                     raise PageError(f"line {i + 1}: nested lists are not allowed")
                 items[-1].append(s)
+            elif not items:
+                raise PageError(f"line {i + 1}: a list starts at the beginning of the line")
             else:
                 break
             i += 1
