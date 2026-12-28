@@ -50,22 +50,62 @@ expect false 'no records' $me
 activity "branch_creation $me c2"; : >"$FAKE.fail"; echo '{"message":"Not Found"}' >"$FAKE"
 expect false 'the API fails' $me
 
-# signed <true|false> <what> <signatures file> <comments>
+# With only the pull request's number: the data comes from the API.
 cat >"$dir/gh" <<'EOF'
 #!/bin/sh
-for a in "$@"; do case $a in signatures) cat "$FAKE.s" ;; comments*) cat "$FAKE.c" ;; esac; done
+case "$*" in *pulls/7*) cat "$FAKE.pr" ;; *activity*) cat "$FAKE" ;; esac
 EOF
+from_number() { # from_number <true|false> <what> <opener> <head repo, JSON>
+  printf '{"user":{"id":%s},"head":{"ref":"b","sha":"c2","repo":%s}}' "$3" "$4" >"$FAKE.pr"
+  got=$(env -u HEAD_REF PR_NUMBER=7 HEAD_REPO='' HEAD_SHA='' OPENER_ID='' "$script" 2>/dev/null) || got=error
+  if [ "$got" = "own=$1" ]; then echo "ok   $2"; else echo "FAIL $2: expected own=$1, got $got"; bad=1; fi
+}
+activity "branch_creation $me c2"
+from_number true 'comment on the maintainer'"'"'s pull request' $me '{"full_name":"o/r"}'
+from_number false 'comment on someone else'"'"'s pull request' $other '{"full_name":"o/r"}'
+from_number false 'comment on a pull request from a fork' $me '{"full_name":"x/r"}'
+from_number false 'comment, fork deleted' $me null
+
+# A fake signatures file: PUT needs the current sha, and "$FAKE.race" makes the first one lose.
+cat >"$dir/gh" <<'EOF'
+#!/bin/sh
+case "$*" in
+  *PUT*)
+    if [ -e "$FAKE.deny" ]; then exit 1; fi
+    if [ -e "$FAKE.race" ]; then
+      rm "$FAKE.race"; echo '{"signedContributors":[{"id":777}]}' >"$FAKE.s"; exit 1
+    fi
+    for a in "$@"; do case $a in
+      content=*) new=${a#content=} ;;
+      sha=*) [ "${a#sha=}" = "$(cksum <"$FAKE.s" | tr -d ' ')" ] || exit 1 ;;
+    esac; done
+    printf '%s' "$new" | jq -Rr @base64d >"$FAKE.s" ;;
+  *contents*) jq -n --arg c "$(base64 <"$FAKE.s")" --arg s "$(cksum <"$FAKE.s" | tr -d ' ')" '{content: $c, sha: $s}' ;;
+  *comments*) cat "$FAKE.c" ;;
+esac
+EOF
+# signed <true|false> <ids recorded after> <what> <signatures file> <comments>
 signed() {
-  printf "%s\n" "$3" >"$FAKE.s"; printf "%s\n" "$4" >"$FAKE.c"
-  if SIGNATURES=signatures COMMENTS=comments OPENER_ID=$other SIGN_COMMENT='I agree.' \
+  printf '%s\n' "$4" >"$FAKE.s"; printf '%s\n' "$5" >"$FAKE.c"
+  if REPO_ID=1 PR_NUMBER=7 SIGNATURES_PATH=s.json SIGNATURES_BRANCH=b OPENER_ID=$other SIGN_COMMENT='I agree.' \
     "$(dirname "$script")/cla-opener.sh" >/dev/null 2>&1; then got=true; else got=false; fi
-  if [ "$got" = "$1" ]; then echo "ok   $2"; else echo "FAIL $2: expected $1, got $got"; bad=1; fi
+  ids=$(jq -c '[.signedContributors[]?.id]' "$FAKE.s")
+  if [ "$got $ids" = "$1 $2" ]; then echo "ok   $3"; else echo "FAIL $3: expected $1 $2, got $got $ids"; bad=1; fi
 }
 none='{"signedContributors":[]}'
-signed true 'opener in the signatures file' '{"signedContributors":[{"id":555}]}' '[]'
-signed true 'opener signs with a comment' "$none" '[{"user":{"id":555},"body":" i agree.\r\n"}]'
-signed false 'someone else signs' '{"signedContributors":[{"id":556}]}' '[{"user":{"id":556},"body":"I agree."}]'
-signed false 'opener says something else' "$none" '[{"user":{"id":555},"body":"I agree. Not!"}]'
-signed false 'nobody signed' "$none" '[]'
-signed false 'the API fails' '{"message":"Not Found"}' '{"message":"Not Found"}'
+yes='[{"id":9,"created_at":"d","user":{"id":555,"login":"ana"},"body":" i agree.\r\n"}]'
+signed true '[555]' 'opener in the signatures file' '{"signedContributors":[{"id":555}]}' '[]'
+signed true '[555]' 'opener signs with a comment, and it is recorded' "$none" "$yes"
+if [ "$(jq -c '.signedContributors[0]' "$FAKE.s")" = '{"name":"ana","id":555,"comment_id":9,"created_at":"d","repoId":1,"pullRequestNo":7}' ]; then
+  echo 'ok   recorded with the fields of the action'; else echo 'FAIL fields'; bad=1; fi
+signed true '[556,555]' 'earlier signatures stay' '{"signedContributors":[{"id":556}]}' "$yes"
+: >"$FAKE.race"
+signed true '[777,555]' 'someone else signs at the same time' "$none" "$yes"
+: >"$FAKE.deny"
+signed true '[]' 'signed, but GitHub refuses the write' "$none" "$yes"
+rm "$FAKE.deny"
+signed false '[556]' 'someone else signs' '{"signedContributors":[{"id":556}]}' '[{"user":{"id":556},"body":"I agree."}]'
+signed false '[]' 'opener says something else' "$none" '[{"user":{"id":555},"body":"I agree. Not!"}]'
+signed false '[]' 'nobody signed' "$none" '[]'
+signed false '[]' 'the API fails' '{"message":"Not Found"}' '{"message":"Not Found"}'
 exit "$bad"

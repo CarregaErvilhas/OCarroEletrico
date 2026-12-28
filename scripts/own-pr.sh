@@ -5,13 +5,22 @@
 #   3. every push to the branch, since it was created, was by one of them.
 # It only believes the accounts GitHub authenticated, by numeric id. A commit's author is free text.
 # When GitHub can't tell who pushed, the answer is false.
-# Env: GH_TOKEN, REPO, HEAD_REPO, HEAD_REF, HEAD_SHA, OPENER_ID. RETRY_DELAY is for the tests.
+# Env: GH_TOKEN, REPO, HEAD_REPO, HEAD_REF, HEAD_SHA, OPENER_ID; or, for an event without the pull
+# request's data, only GH_TOKEN, REPO and PR_NUMBER. RETRY_DELAY is for the tests.
 # Called by dco-check.yml and cla.yml. Tests: scripts/test-own-pr.sh
 set -eu
 trusted='[168366, 49699333]'  # FernandoMiguel, dependabot[bot]
 
 no() { echo "not the maintainer's own pull request: $1" >&2; echo own=false; exit 0; }
 
+if [ -z "${HEAD_SHA:-}" ] && [ -n "${PR_NUMBER:-}" ]; then
+  pr=$(gh api "repos/$REPO/pulls/$PR_NUMBER") || no 'GitHub did not give the pull request'
+  field() { printf '%s' "$pr" | jq -r "$1 // empty"; }
+  HEAD_REPO=$(field .head.repo.full_name)
+  HEAD_REF=$(field .head.ref)
+  HEAD_SHA=$(field .head.sha)
+  OPENER_ID=$(field .user.id)
+fi
 [ -n "$HEAD_SHA" ] && [ -n "$HEAD_REF" ] || no 'no head branch'
 [ "$HEAD_REPO" = "$REPO" ] || no 'the branch is in a fork'
 printf '%s' "$OPENER_ID" | jq -e --argjson t "$trusted" '. as $id | $t | index($id) != null' >/dev/null ||

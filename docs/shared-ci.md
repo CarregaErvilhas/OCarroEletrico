@@ -108,8 +108,8 @@ jobs:
 
 The CLA always runs. In the maintainer's own pull requests (same three conditions as the DCO), commits by `claude` need no signature; any other unsigned author still fails the check. Never put `claude` in `allowlist`: anyone can write that author in a commit.
 
-The action only looks at the commits' authors. So that nobody passes with the email of someone in `allowlist`, the account that opens a pull request must have signed too, except the maintainer, Dependabot and the repo's own bots. The action only records people with commits in the pull request: an opener with none signs with the same comment, on each pull request they open.
+The action only looks at the commits' authors. So that nobody passes with the email of someone in `allowlist`, the account that opens a pull request must have signed too, except the maintainer, Dependabot and the repo's own bots. The action only records people with commits in the pull request; `scripts/cla-opener.sh` records an opener with none, in the same file, so everyone signs once.
 
-Once the last author signs, the action reruns the failed check by itself. The exception is a maintainer's pull request that also has commits by `claude`: the run started by a comment doesn't exempt them, so rerun the check by hand after the signature.
+Once the last author signs, the action reruns the failed check by itself.
 
 `pull_request_target` runs with write permissions even for forks. Neither the caller nor `cla.yml` may check out or run the pull request's code. `cla.yml` checks out only this repo, at the SHA the caller pinned, for its scripts.

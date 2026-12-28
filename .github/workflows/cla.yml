@@ -61,7 +61,6 @@ jobs:
     steps:
       # Only this file's own repo, at the commit the caller pinned: never the pull request.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        if: github.event_name == 'pull_request_target'
         with:
           repository: CarregaErvilhas/OCarroEletrico
           ref: ${{ job.workflow_sha }}
@@ -69,7 +68,6 @@ jobs:
           persist-credentials: false
       - name: Is it the maintainer's own pull request?
         id: own
-        if: github.event_name == 'pull_request_target'
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -77,6 +75,8 @@ jobs:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           OPENER_ID: ${{ github.event.pull_request.user.id }}
+          # A comment's event doesn't have the pull request: the script asks for it.
+          PR_NUMBER: ${{ github.event.issue.number }}
         run: host/scripts/own-pr.sh >> "$GITHUB_OUTPUT"
       - uses: contributor-assistant/github-action@ca4a40a7d1004f18d9960b404b97e5f30a505a08 # v2.6.1
         env:
@@ -96,7 +96,7 @@ jobs:
       # The action trusts the commits' authors, which can be forged: a commit with the email of
       # someone in the allowlist passes. So whoever opens a pull request from outside must have
       # signed too, under the account GitHub authenticated. The action only records commit authors,
-      # so an opener with no commits of their own signs with the same comment on each pull request.
+      # so the script records the signing comment of an opener with no commits of their own.
       - name: Whoever opened the pull request has signed
         if: >-
           github.event_name == 'pull_request_target' && github.event.action != 'closed' &&
@@ -105,8 +105,11 @@ jobs:
             github.event.pull_request.head.repo.full_name == github.repository)
         env:
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REPO_ID: ${{ github.repository_id }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
           OPENER_ID: ${{ github.event.pull_request.user.id }}
-          SIGNATURES: repos/${{ github.repository }}/contents/${{ inputs.signatures-path }}?ref=${{ inputs.branch }}
-          COMMENTS: repos/${{ github.repository }}/issues/${{ github.event.pull_request.number }}/comments
+          SIGNATURES_PATH: ${{ inputs.signatures-path }}
+          SIGNATURES_BRANCH: ${{ inputs.branch }}
           SIGN_COMMENT: ${{ inputs.sign-comment }}
         run: host/scripts/cla-opener.sh
