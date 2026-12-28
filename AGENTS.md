@@ -10,7 +10,7 @@ ocarroeletrico.com: the site for people built from Voltaria's skills (`voltaria/
 - `scripts/oce.py`: shared code. `GROUPS` (the skills this site publishes, by home page group), `SKIP` (the ones it decided not to publish), `PAGE_TOOLS` (which tools each page points to), `GRUPO` (the group's sites on `/grupo/`, read from `brand/group.json`).
 - `brand/`: the group's kit (a git submodule of `CarregaErvilhas/Brand`, pinned to a release tag; Dependabot bumps it weekly). `/grupo/` takes its order and text from `group.json`; the build copies `grupo/` and `fonts/` into `_site/`, and `checks.yml` runs `brand/check.py` on the result. This site keeps its own title, lead, bubble, markup and CSS, including each site's colour in `site/base.html` (`.m-<id>`): a new site in the kit needs a colour there.
 - `pages.yml` builds and publishes on every push to `main` and every Monday, so open and closed incentives follow the calendar without a new commit.
-- `indexnow.yml`, `dco-check.yml` and `cla.yml` are reusable workflows the group's other repos call by SHA: a change to their inputs, to a job id or to `scripts/check-dco.sh` affects the callers once they move their pin. Read `docs/shared-ci.md` first.
+- `dco.yml` and the `indexnow` job of `pages.yml` call workflows in `CarregaErvilhas/.github`, pinned by SHA (its `README.md`), so the group keeps one copy of each.
 
 Stdlib Python only. No CI step calls a model: there is no Claude key in CI.
 

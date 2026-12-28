@@ -47,11 +47,12 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
-  # Tells the search engines to crawl again (indexnow.yml). Failing there never fails the deploy.
+  # Tells the search engines to crawl again. The job lives in CarregaErvilhas/.github so the
+  # group's sites share one copy (its README.md). Failing there never fails the deploy.
   indexnow:
     needs: deploy
     if: github.event_name != 'workflow_dispatch'
-    uses: ./.github/workflows/indexnow.yml
+    uses: CarregaErvilhas/.github/.github/workflows/indexnow.yml@2f52f91a4be8f2e2abff27d71ab683c03ec5fef4 # v1.0.0
     with:
       host: ocarroeletrico.com
       key: 5162276ff8f52857dee877725610e84e

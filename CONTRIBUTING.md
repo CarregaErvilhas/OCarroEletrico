@@ -23,7 +23,7 @@ git commit -s -m "site: o índice da página fica fixo ao rolar"
 
 Com ela certificas o [Developer Certificate of Origin](DCO): que o contributo é teu, ou que tens o direito de o enviar, sob a licença do projeto. O nome e o email têm de ser reais e iguais aos do autor do commit. Esqueceste-te? `git commit --amend -s` no último commit, ou `git rebase --signoff main` para todos os do branch.
 
-Uma verificação automática (`dco.yml`) recusa PRs com commits sem assinatura. Localmente: `scripts/check-dco.sh origin/main..HEAD`.
+Uma verificação automática (`dco.yml`) recusa PRs com commits sem assinatura.
 
 ## Licença dos contributos
 
