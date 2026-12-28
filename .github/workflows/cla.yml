@@ -3,7 +3,8 @@
 # the action stores it in the caller's repo, at signatures-path on the signatures branch.
 #
 # The caller runs this on pull_request_target, with write permissions even for pull requests from
-# forks, so this workflow must never check out or run the pull request's code. The action doesn't.
+# forks, so this workflow must never check out or run the pull request's code. It checks out only this
+# repo, for its scripts.
 #
 # This repo uses the DCO and doesn't call it. See docs/shared-ci.md.
 name: CLA check
@@ -58,6 +59,25 @@ jobs:
       cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
+      # Only this file's own repo, at the commit the caller pinned: never the pull request.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: github.event_name == 'pull_request_target'
+        with:
+          repository: CarregaErvilhas/OCarroEletrico
+          ref: ${{ job.workflow_sha }}
+          path: host
+          persist-credentials: false
+      - name: Is it the maintainer's own pull request?
+        id: own
+        if: github.event_name == 'pull_request_target'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          OPENER_ID: ${{ github.event.pull_request.user.id }}
+        run: host/scripts/own-pr.sh >> "$GITHUB_OUTPUT"
       - uses: contributor-assistant/github-action@ca4a40a7d1004f18d9960b404b97e5f30a505a08 # v2.6.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -65,8 +85,28 @@ jobs:
           path-to-document: ${{ inputs.document-url }}
           path-to-signatures: ${{ inputs.signatures-path }}
           branch: ${{ inputs.branch }}
-          allowlist: ${{ inputs.allowlist }}
+          # Claude's commits need no signature in the maintainer's own pull requests
+          # (scripts/own-pr.sh). Never put `claude` in a caller's allowlist: a commit's author is
+          # free text, so anyone could then pass as Claude.
+          allowlist: ${{ inputs.allowlist }}${{ steps.own.outputs.own == 'true' && ',claude' || '' }}
           custom-pr-sign-comment: ${{ inputs.sign-comment }}
           custom-notsigned-prcomment: ${{ inputs.notsigned-comment }}
           custom-allsigned-prcomment: ${{ inputs.allsigned-comment }}
           lock-pullrequest-aftermerge: false
+      # The action trusts the commits' authors, which can be forged: a commit with the email of
+      # someone in the allowlist passes. So whoever opens a pull request from outside must have
+      # signed too, under the account GitHub authenticated. The action only records commit authors,
+      # so an opener with no commits of their own signs with the same comment on each pull request.
+      - name: Whoever opened the pull request has signed
+        if: >-
+          github.event_name == 'pull_request_target' && github.event.action != 'closed' &&
+          !contains(fromJSON('[168366, 49699333]'), github.event.pull_request.user.id) &&
+          !(github.event.pull_request.user.type == 'Bot' &&
+            github.event.pull_request.head.repo.full_name == github.repository)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENER_ID: ${{ github.event.pull_request.user.id }}
+          SIGNATURES: repos/${{ github.repository }}/contents/${{ inputs.signatures-path }}?ref=${{ inputs.branch }}
+          COMMENTS: repos/${{ github.repository }}/issues/${{ github.event.pull_request.number }}/comments
+          SIGN_COMMENT: ${{ inputs.sign-comment }}
+        run: host/scripts/cla-opener.sh
