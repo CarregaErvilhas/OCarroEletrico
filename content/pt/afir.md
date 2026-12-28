@@ -2,9 +2,9 @@
 title: "AFIR e DL 93/2025: o que é europeu e o que é português"
 description: "O AFIR vale diretamente; o DL 93/2025 e as suas portarias fazem a parte portuguesa. O que exige cada um, o que foi revogado e onde confirmar."
 source: "afir"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "de11154f04d52e0cb9c45b945f851b224d8369068d42591bbded8164a8f4e9b7"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "d5049f4f204c0a73230b261f15ef20f7905fabea00b208ecf20772ee0428d71c"
+updated: "2026-12-28"
 ---
 
 Os postos de carregamento em Portugal obedecem a duas camadas de lei. O AFIR, o Regulamento (UE) 2023/1804, aplica-se diretamente em toda a UE e fixa requisitos mínimos para a rede. O DL 93/2025 e as suas portarias são o regime português, e o modelo antigo da MOBI.E convive com ele até 31-12-2027.
@@ -25,14 +25,54 @@ A diferença está no nome. Uma diretiva tem de ser transposta por cada país pa
 
 Para a rede de carregamento, são quatro os pontos-chave:
 
-- **Cobertura da rede TEN-T**, a rede transeuropeia de transportes: postos de carregamento rápido, de 150 kW ou mais, a distâncias máximas definidas ao longo da rede central e da rede global, com uma potência mínima por nó.
+- **Cobertura da rede TEN-T**, a rede transeuropeia de transportes: plataformas com pontos de 150 kW ou mais, a uma distância máxima ao longo das redes principal e global, e com potência mínima por plataforma. [Os valores, um a um](/afir/#metas-da-rede-de-estradas).
 - **Carregamento ad hoc**: nos postos públicos, tem de ser possível carregar sem contrato prévio, pagando só aquele carregamento, e com preços transparentes. [Como pagar num posto público, com ou sem cartão](/carregamento-publico/).
 - **Preços à vista**: por kWh, por minuto, por sessão ou uma combinação destes, apresentados de forma clara antes de o carregamento começar.
 - **Relatórios**: cada Estado-membro reporta o progresso à Comissão Europeia.
 
 :::aviso
-**Distâncias, potências e prazos, só do texto oficial.** Tira-os do Regulamento (UE) 2023/1804 e dos decretos-lei e portarias portugueses, nunca de memória nem de um resumo. Um valor errado num projeto ou num concurso sai caro.
+**Distâncias, potências e prazos, sempre com o artigo.** Os da rede de estradas estão mais abaixo. Para os outros, vai ao Regulamento (UE) 2023/1804 e aos decretos-lei e portarias portugueses, nunca à memória. Um valor errado num projeto ou num concurso sai caro.
 :::
+
+## Na estrada, um posto rápido a cada 60 km {#metas-da-rede-de-estradas}
+
+As metas vêm do AFIR, arts. 3.º e 4.º, na versão consolidada de 08-01-2026. A TEN-T (RTE-T no texto português) tem uma rede **principal** (*core*, às vezes "central") e uma **global** (*comprehensive*), com metas diferentes. Uma **plataforma** é o conjunto de postos num mesmo sítio. Só contam as acessíveis ao público.
+
+### Carros e outros ligeiros {#metas-ligeiros}
+
+**No máximo 60 km entre plataformas, em cada sentido, nas duas redes** (art. 3.º, n.º 4). Cada plataforma tem de ter pelo menos:
+
+| Rede | Até | Potência da plataforma | Pontos de 150 kW ou mais |
+|---|---|---|---|
+| Principal | 31-12-2025 | 400 kW | 1 |
+| Principal | 31-12-2027 | 600 kW | 2 |
+| Global, em metade da extensão | 31-12-2027 | 300 kW | 1 |
+| Global, toda | 31-12-2030 | 300 kW | 1 |
+| Global, toda | 31-12-2035 | 600 kW | 2 |
+
+### Camiões e outros pesados {#metas-pesados}
+
+As metas estão no art. 4.º, n.º 1:
+
+| Rede | Até | Distância máxima | Potência da plataforma | Pontos de 350 kW ou mais |
+|---|---|---|---|---|
+| 15 % da extensão da TEN-T | 31-12-2025 | Ver abaixo | 1400 kW | 1 |
+| 50 % da extensão: plataformas na principal | 31-12-2027 | Ver abaixo | 2800 kW | 2 |
+| 50 % da extensão: plataformas na global | 31-12-2027 | Ver abaixo | 1400 kW | 1 |
+| Principal, toda | 31-12-2030 | 60 km | 3600 kW | 2 |
+| Global, toda | 31-12-2030 | 100 km | 1500 kW | 1 |
+
+Os 15 % e os 50 % contam-se sobre as duas redes juntas, não em cada uma. Até 2030 não há distância fixa para pesados, mas um troço com mais de 120 km entre plataformas não conta para a percentagem (art. 4.º, n.º 2). Há ainda metas para os nós urbanos e para os parques de estacionamento seguros (art. 4.º, n.º 1, als. e) a h)).
+
+### Exceções e letras pequenas {#metas-excecoes}
+
+- **Ligeiros em estradas com pouco trânsito:** até 100 km com menos de 3000 veículos ligeiros por dia. Com menos de 8500, e se o custo não se justificar, uma plataforma pode servir os dois sentidos, ou servir só um com a potência reduzida em 50 % no máximo (art. 3.º, n.ºs 7 a 9).
+- **Pesados:** até 100 km na rede principal com menos de 800 pesados por dia (art. 4.º, n.º 6).
+- **Nos troços de 100 km**, a distância tem de estar sinalizada. O trânsito é a média diária no ano, e o Estado tem de avisar a Comissão.
+- **A frota também conta:** no fim de cada ano, o país tem de ter 1,3 kW de potência pública por cada ligeiro elétrico a bateria matriculado e 0,80 kW por cada híbrido plug-in (art. 3.º, n.º 1).
+- **A obrigação é do Estado, não de cada operador.** Um OPC não está em falta por ter um posto a mais de 60 km do seguinte.
+
+Se Portugal cumpre ou falha estas metas, não verificámos. Sem um relatório que o mostre, não o dês por certo.
 
 ## A partir de 2027, a wallbox nova tem de falar ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
 
@@ -132,6 +172,7 @@ A lista completa e atualizada está na página da DGEG [Legislação Aplicável 
 ## Mitos e enganos {#mitos-e-enganos}
 
 - **"O AFIR só vale quando Portugal o passar para lei."** Já vale. É um regulamento, não uma diretiva, e aplica-se diretamente em todos os Estados-membros.
+- **"Um posto a mais de 60 km do seguinte está em falta."** Não está: a meta é do Estado, não de cada operador (AFIR, art. 3.º).
 - **"AFIR e DL 93/2025 são a mesma coisa."** Não são. O AFIR é europeu; o DL 93/2025 e as suas portarias são lei portuguesa. Quando alguém disser "a lei obriga", pergunta qual.
 - **"Com a lei nova, os cartões de CEME acabaram."** Ainda não. O modelo antigo, com CEME e MOBI.E, convive com o novo até 31-12-2027 (DL 155/2026).
 - **"Sem contrato, num posto público não se carrega."** O AFIR obriga a permitir o carregamento ad hoc nos postos públicos: sem contrato prévio, pagando só aquele carregamento.

@@ -2,9 +2,9 @@
 title: "Carregar a 100 % estraga a bateria? Depende da química"
 description: "LFP ou NMC, até onde carregar, carregamentos rápidos, frio, carro parado, garantia e o que ver na bateria de um carro usado."
 source: "baterias"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "8d120eafe627da6eee75673e5ed5bde0bb0f450e7d0d3ed26df00910fe6b66d1"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "c73d918a235c0420a11af86847f46d0abf5f3c19ed72baca87d4843091c67677"
+updated: "2026-12-28"
 ---
 
 Depende da química. Uma bateria NMC quer-se numa faixa intermédia no dia a dia, com os 100 % para quando precisas da autonomia toda; uma LFP pode, e em regra deve, ir aos 100 % com regularidade. Seja qual for, o manual do fabricante manda, e num carro usado o número que conta é o estado de saúde da bateria (SoH).

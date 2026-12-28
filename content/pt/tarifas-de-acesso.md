@@ -2,9 +2,9 @@
 title: "Tarifas de acesso: o posto parado também paga a rede"
 description: "Na MOBI.E, a TAR ME só cobra por kWh. Fora dela, e para todos a partir de 2028, a potência entra na conta. O que muda para os OPC e como baixar o custo."
 source: "tarifas-de-acesso"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d57c8ca2b80cc938b8c1db93c905974c1b37dcc083fe76af40de6d613425efa0"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "36435307b85a27ea0cd94e69b47901747f566fac2e7ffb0345790d25f114f0ea"
+updated: "2026-12-28"
 ---
 
 Nos postos da MOBI.E, a tarifa de acesso às redes (TAR) cobra-se só por kWh e paga-a o condutor, até 31-12-2027. Fora da MOBI.E, e para todos a partir de 1-1-2028, o OPC paga a TAR normal, que tem termos de potência. Um posto rápido com pouco uso passa a pagar a rede mesmo nos dias em que ninguém carrega.
@@ -52,7 +52,7 @@ Em BTE e MT, o que se paga como potência contratada é a máxima potência toma
 
 ### Horas de ponta: poucas e caras {#horas-de-ponta}
 
-No ciclo semanal do continente, as horas de ponta são 5 h por dia útil na hora legal de inverno e 3 h na de verão, e não há ponta aos fins de semana. No ciclo diário são 4 h por dia, todos os dias (Regulamento Tarifário, Quadro 8). O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada.
+No ciclo semanal do continente, as horas de ponta são 5 h por dia útil na hora legal de inverno e 3 h na de verão, e não há ponta aos fins de semana. No ciclo diário são 4 h por dia, todos os dias (Regulamento Tarifário, Quadro 8). **As horas do dia vão mudar** com a Diretiva n.º 3/2026: a partir de 1-4-2027 em BTE e MT, e de 1-7 a 31-12-2027 em BTN com bi ou tri-horária. O número de horas de ponta mantém-se. O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada.
 
 ## Na MOBI.E: a rede paga-se ao kWh {#na-mobi-e}
 
@@ -66,7 +66,7 @@ Nos postos integrados na MOBI.E, a energia dos carregamentos paga uma TAR própr
 
 ### Tem prazo, e não há sucessora à vista {#tem-prazo}
 
-A TAR ME só se aplica durante o período transitório, que o DL 155/2026 alargou até 31-12-2027. E só às entregas dos CEME em postos que continuem integrados na MOBI.E, segundo a ERSE. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E, e até 6 de novembro de 2026 não encontrámos nenhuma proposta da ERSE nesse sentido.
+A TAR ME só se aplica durante o período transitório, que o DL 155/2026 alargou até 31-12-2027. E só às entregas dos CEME em postos que continuem integrados na MOBI.E, segundo a ERSE. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E, e a ERSE recusou criá-la em dezembro de 2025, quando vários operadores a pediram. As razões: podia ser discriminatória e pôr uns utilizadores a pagar por outros, e os postos com pouco uso devem ser apoiados por políticas públicas, não pela TAR.
 
 ## Fora da MOBI.E: a potência entra na conta {#fora-da-mobi-e}
 
@@ -142,9 +142,9 @@ O sub-CPE é um ponto de entrega interno, com código próprio, dentro de uma in
 ## Mitos e enganos {#mitos-e-enganos}
 
 - **"A TAR ME acaba no fim de 2026."** Não. Os documentos da ERSE de 2025 falam de um período transitório até 31-12-2026, mas o DL 155/2026 alargou-o até 31-12-2027.
-- **"O sub-CPE só paga a energia e a potência em horas de ponta."** Era a proposta da ERSE de 2025. O texto aprovado não ficou assim: o ponto interno paga todos os termos da TAR, menos a energia reativa (Regulamento n.º 7/2026, art. 99.º).
+- **"O sub-CPE só paga a energia e a potência em horas de ponta."** Era a proposta da ERSE de 2025. O texto aprovado não ficou assim, como explica o relatório da Consulta Pública n.º 135: o ponto interno paga todos os termos da TAR, menos a energia reativa (Regulamento n.º 7/2026, art. 99.º).
 - **"A TAR é o que custa a eletricidade do posto."** É só a parte da rede. Faltam a energia, a margem do comercializador e os impostos.
 - **"Uma sessão curta a 150 kW fixa 150 kW para o ano."** Conta a média de 15 minutos, não o pico instantâneo (Regulamento Tarifário, art. 44.º). Um quarto de hora inteiro a plena potência, esse sim, chega.
 - **"Baixo a potência contratada e pago menos."** Só se limitares também a potência dos postos. Em BTE e MT, o primeiro pico volta a subi-la.
-- **"Depois de 2027 vai haver uma TAR própria para os postos fora da MOBI.E."** O DL 93/2025 não a prevê, e até 6 de novembro de 2026 não encontrámos nenhuma proposta da ERSE nesse sentido. Se alguém te falar de uma, pede a fonte.
+- **"Depois de 2027 vai haver uma TAR própria para os postos fora da MOBI.E."** O DL 93/2025 não a prevê, e a ERSE recusou criá-la em dezembro de 2025. Se alguém te falar de uma proposta mais recente, pede a fonte.
 - **"O condutor paga sempre a TAR à parte."** Só na MOBI.E, na fatura do CEME. Fora dela, está dentro do preço do OPC ou do eMSP.

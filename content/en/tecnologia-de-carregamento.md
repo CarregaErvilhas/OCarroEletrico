@@ -2,9 +2,9 @@
 title: "From card to Plug & Charge: what runs behind the charger"
 description: "Why your card works at another operator's charger, what OCPP and OCPI do, Plug & Charge, and why a fast charger gives less than its nameplate."
 source: "tecnologia-de-carregamento"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "d9d7ad2f975d74d5306e24b24ff87da78a1dea0ded6866355d9ed55a4a583dad"
+updated: "2026-12-28"
 ---
 
 Charging with one company's card at another company's charger, one you have no contract with, is roaming: behind the scenes, the two exchange the authorisation, the session data and the billing. Underneath run two open protocols: OCPP connects the charger to the operator's system, OCPI connects those systems to each other. Plug & Charge does away with the card, but only when the car, the charger and whoever sells you the service all support it.
@@ -142,7 +142,7 @@ The power on a fast charger's nameplate is the charger's maximum, not what each 
 
 ### 800 V cars at 500 V chargers {#carros-de-800-v}
 
-Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a “boost” converter, which raises the voltage. Most have one, but charge more slowly than at an 800 V or higher charger. Without one, it doesn't charge. Check the manual for your car's exact version.
+Many older fast chargers only reach 500 V. A 400 V car charges at them without trouble. An 800 V car only charges there if it has a “boost” converter, which raises the voltage, or another solution from the maker for charging at 400 V. Most have one, but charge more slowly than at an 800 V or higher charger. With neither, it doesn't charge. Check the manual for your car's exact version.
 
 ### Two cars, shared power {#potencia-partilhada}
 
@@ -166,4 +166,4 @@ The operator can limit each socket's power below what the charger can do, for ex
 - **"A battery at the charger always pays for itself."** It depends on the usage profile, the power tariffs and the grid services in each country. And an undersized BESS runs flat at the peaks.
 - **"A 300 kW charger charges my car at 300 kW."** Only if the car accepts that power and the battery voltage and cable current allow it. A 400 V car often gets much less.
 - **"Two cars on the same charger both charge at full power."** On most fast chargers, the power is shared.
-- **"An 800 V car charges faster at any charger."** At a 500 V charger it charges more slowly than a 400 V car, or not at all without a converter.
+- **"An 800 V car charges faster at any charger."** At a 500 V charger it may charge more slowly than a 400 V car, and it doesn't charge without a converter or another solution from the maker.

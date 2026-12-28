@@ -2,9 +2,9 @@
 title: "A grant for buying an electric car? What's open today"
 description: "The Fundo Ambiental grants in force, what has been announced but isn't open yet, the taxes an electric car doesn't pay and where it parks for free."
 source: "incentivos"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "7b714450648564034372efd8e839bfd5b1775ea204494ac7ae10780a6bb8b8a2"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
+updated: "2026-12-28"
 ---
 
 It depends on the day. The money for buying an electric car or a charging point comes mostly from the Fundo Ambiental, the public environmental fund, through calls that open and close, with a deadline and a fixed budget. What's open today comes right below, with the amounts from the official notice. And some things don't depend on calls at all: a fully electric car pays neither IUC nor ISV and, in some towns, parks for free or at a discount.
@@ -19,13 +19,13 @@ It depends on the day. The money for buying an electric car or a charging point 
 
 Grants for buying vehicles and charging points come out in calls (avisos) from the Fundo Ambiental, yearly or in phases. Each call has a limited budget and a limited number of grants. These are the ones in force today, with the amounts and conditions from the notice, the source and the date they were checked:
 
-{{factos kind=apoio estado=aberto}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=aberto}}
 
 An empty list doesn't mean there are no grants: it means we know of none open on this date. The final word always belongs to the official notice, on the [Fundo Ambiental website](https://www.fundoambiental.pt/). Check there before you decide. If a grant says "to be confirmed", that check is old and it may have changed: look at the source.
 
 Calls already published, with applications not yet open:
 
-{{factos kind=apoio estado=futuro}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=futuro}}
 
 ### Before you apply, answer six questions {#antes-de-te-candidatares}
 
@@ -43,7 +43,7 @@ These answers tell you whether a grant is for you, and which one.
 - **Online only**, on the Fundo Ambiental website. They don't accept documents by email.
 - **First come, first served.** Applications are ranked by date and time of submission. They close on the deadline or when the budget runs out, whichever comes first.
 - **The grant comes with obligations.** You have to keep the vehicle or the charging point for a minimum period, and you can't export the vehicle.
-- **The amount that counts is the notice's.** A figure you read at a dealership, from a car brand or on a blog isn't a source. The sources are the Fundo Ambiental, the Tax Authority (Autoridade Tributária) and the official gazette (Diário da República).
+- **The amount that counts is the notice's.** A figure you read at a dealership, from a car brand or on a blog isn't a source. The sources are the Fundo Ambiental, the Tax Authority (Autoridade Tributária) the official gazette (Diário da República) and whichever body publishes the call.
 
 :::aviso
 **Approved isn't paid yet.** After approval there's a deadline to accept and request payment, with the invoices in the name of whoever applied. If you applied in a round that has already closed, the deadline is in its notice, in the [history](/incentivos/#historico) further down.
@@ -55,7 +55,9 @@ An announced grant doesn't exist yet for applications. The rules only apply once
 
 On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, which the Government submitted to the European Commission. It includes support for vulnerable households, to electrify their mobility, and for micro-enterprises, to electrify their fleets. It still depends on the Commission's approval. What's official so far, with who announced it and when:
 
-{{factos kind=apoio estado=anunciado}}
+{{factos id=psc-mobilidade-familias-vulneraveis}}
+
+{{factos id=psc-mobilidade-microempresas}}
 
 :::aviso
 **Don't wait for a grant that doesn't exist yet.** If you need a car now, don't count on this one: there's no opening date and no guarantee your case fits. Leave it out of your sums. Keep an eye on the Climate Agency (Agência para o Clima), which will run it, and on the Fundo Ambiental.
@@ -66,6 +68,10 @@ On the table is the Social Climate Plan (Plano Social para o Clima) 2026-2032, w
 In the debate on the 2027 State Budget (Orçamento do Estado), on 28 October 2026, the Minister for the Environment and Energy spoke of covering up to 80% of the car's value. She also spoke of used cars up to five years old and of priority for people on the social electricity tariff. The papers added payment by voucher, an obligation to keep the car and maximum amounts that don't match each other.
 
 None of this is in a call or a law. They are statements and estimates, not rules, and they may change before the call comes out.
+
+## Solar panels and batteries: see Renováveis {#energia-em-casa}
+
+This page is about cars and chargers. Solar panels, home batteries and other renewables have a site of their own, [Renováveis](https://renovaveis.net/en/).
 
 ## Taxes: what an electric car doesn't pay {#impostos}
 
@@ -78,7 +84,19 @@ Here there are no calls and no application deadlines. These are rules in the tax
 
 The text of each rule, with the articles, the ordinance's limit, the VAT on charging points and the VAT on electricity charged at the home of whoever drives the company car:
 
-{{factos kind=fiscal}}
+{{factos id=iuc-isencao-eletricos}}
+
+{{factos id=isv-exclusao-eletricos}}
+
+{{factos id=iva-deducao-viaturas-eletricas}}
+
+{{factos id=irc-tributacao-autonoma-eletricos}}
+
+{{factos id=limite-custo-viaturas-eletricas-62500}}
+
+{{factos id=iva-carregadores-nao-dedutivel}}
+
+{{factos id=iva-eletricidade-casa-colaborador}}
 
 This is the rule, not tax advice. At a company or if you're self-employed, check your case with your accountant. For fleets and for charging at the home of whoever drives the company car, see [what changes for a company or a fleet](/empresas-e-frotas/).
 
@@ -109,7 +127,7 @@ Grants that have already closed stay here, one per round, newest first. They no 
 
 Past rounds' dates show when the next one usually opens, but they don't promise it. The rules of each round are those of its notice or order (despacho).
 
-{{factos kind=apoio estado=fechado}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=fechado}}
 
 ## Myths and mistakes {#mitos-e-enganos}
 

@@ -2,9 +2,9 @@
 title: "Access tariffs: an unused charger still pays for the grid"
 description: "On MOBI.E, the TAR ME charges per kWh only. Off it, and for everyone from 2028, power enters the bill. What changes for operators and how to cut the cost."
 source: "tarifas-de-acesso"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d57c8ca2b80cc938b8c1db93c905974c1b37dcc083fe76af40de6d613425efa0"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "36435307b85a27ea0cd94e69b47901747f566fac2e7ffb0345790d25f114f0ea"
+updated: "2026-12-28"
 ---
 
 At MOBI.E chargers, the grid access tariff (TAR, tarifa de acesso às redes) is charged per kWh only, and the driver pays it, until 31 December 2027. Off MOBI.E, and for everyone from 1 January 2028, the OPC (the charge point operator) pays the normal TAR, which has power terms. A fast charger with little use ends up paying for the grid even on days when nobody charges.
@@ -52,7 +52,7 @@ On BTE and MT, what you pay as contracted power is the maximum power drawn. And 
 
 ### Peak hours: few and expensive {#horas-de-ponta}
 
-On the mainland's weekly cycle, peak hours are 5 h per working day in winter time and 3 h in summer time, with no peak at weekends. On the daily cycle they're 4 h a day, every day (Regulamento Tarifário, Quadro 8). The price per kW of peak-hours power is much higher than that of contracted power.
+On the mainland's weekly cycle, peak hours are 5 h per working day in winter time and 3 h in summer time, with no peak at weekends. On the daily cycle they're 4 h a day, every day (Regulamento Tarifário, Quadro 8). **The times of day are changing** under Directive (Diretiva) n.º 3/2026: from 1 April 2027 for BTE and MT, and from 1 July to 31 December 2027 for BTN on two-period or three-period tariffs. The number of peak hours stays the same. The price per kW of peak-hours power is much higher than that of contracted power.
 
 ## On MOBI.E: the grid is paid per kWh {#na-mobi-e}
 
@@ -66,7 +66,7 @@ At chargers connected to MOBI.E, Portugal's public charging network, the energy 
 
 ### It has an end date, and no successor in sight {#tem-prazo}
 
-The TAR ME only applies during the transition period, which DL 155/2026 extended to 31 December 2027. And only to CEME deliveries at chargers that stay connected to MOBI.E, according to ERSE. DL 93/2025 doesn't provide for a TAR of its own for chargers off MOBI.E, and as of 6 November 2026 we found no ERSE proposal to that effect.
+The TAR ME only applies during the transition period, which DL 155/2026 extended to 31 December 2027. And only to CEME deliveries at chargers that stay connected to MOBI.E, according to ERSE. DL 93/2025 doesn't provide for a TAR of its own for chargers off MOBI.E, and ERSE refused to create one in December 2025, when several operators asked for it. Its reasons: it could be discriminatory and leave some users paying for others, and little-used chargers should be helped by public policy, not through the TAR.
 
 ## Off MOBI.E: power enters the bill {#fora-da-mobi-e}
 
@@ -142,9 +142,9 @@ A sub-CPE is an internal delivery point, with its own code, inside an installati
 ## Myths and mistakes {#mitos-e-enganos}
 
 - **"The TAR ME ends at the end of 2026."** No. ERSE's 2025 documents talk of a transition period until 31 December 2026, but DL 155/2026 extended it to 31 December 2027.
-- **"A sub-CPE only pays for energy and peak-hours power."** That was ERSE's 2025 proposal. The approved text didn't end up that way: the internal point pays every term of the TAR, except reactive energy (Regulamento n.º 7/2026, art. 99.º).
+- **"A sub-CPE only pays for energy and peak-hours power."** That was ERSE's 2025 proposal. The approved text didn't end up that way, as the report on Public Consultation n.º 135 explains: the internal point pays every term of the TAR, except reactive energy (Regulamento n.º 7/2026, art. 99.º).
 - **"The TAR is what the charger's electricity costs."** It's only the grid part. Add the energy, the supplier's margin and taxes.
 - **"A short session at 150 kW sets 150 kW for the year."** What counts is the 15-minute average, not the instantaneous peak (Regulamento Tarifário, art. 44.º). A full quarter of an hour at full power, though, is enough.
 - **"I lower my contracted power and pay less."** Only if you also limit the chargers' power. On BTE and MT, the first peak pushes it back up.
-- **"After 2027 there'll be a TAR of its own for chargers off MOBI.E."** DL 93/2025 doesn't provide for one, and as of 6 November 2026 we found no ERSE proposal to that effect. If someone tells you about one, ask for the source.
+- **"After 2027 there'll be a TAR of its own for chargers off MOBI.E."** DL 93/2025 doesn't provide for one, and ERSE refused to create one in December 2025. If someone tells you about a newer proposal, ask for the source.
 - **"The driver always pays the TAR separately."** Only on MOBI.E, on the CEME's invoice. Off it, it's inside the price of the OPC or the eMSP.

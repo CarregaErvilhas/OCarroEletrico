@@ -2,9 +2,9 @@
 title: "A contract just for the car: when a sub-CPE pays off"
 description: "A sub-CPE gives a charger its own meter, code and contract, with no second connection. It's optional. Who asks, how, what it costs, what changes in a building."
 source: "sub-cpe"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "58a1591cec50d9bc20a73813930aa537bb25a769e035bd4f446a6677b05c1a07"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "7d5cce9f109749958a100ae3f163663191795126b358a768bec91c2139613faa"
+updated: "2026-12-28"
 ---
 
 A sub-CPE is a meter with its own code and electricity contract for a charger, inside the installation that's already there: the house, the block of flats, the company. It's optional, and it pays off when you want to choose the charger's supplier and power and get a separate bill. If all you want is to split the bill with the condominium (condomínio), an agreement between the parties is enough, and it's often the simplest way.
@@ -35,10 +35,10 @@ It came with the new electric mobility regime, to give free choice of supplier t
 
 ## Three ways to separate the car's bill {#tres-modelos}
 
-First find out which model your charger is on, because the rules change with it. According to ERSE, in its report on Public Consultation n.º 135, the choice belongs to the installation's account holder.
+First find out which model your charger is on, because the rules change with it. Until the transition period ends, taking a charger off MOBI.E is the operator's (OPC's) decision, unless someone creates a sub-CPE on the same installation: then they all come off (Regulamento n.º 7/2026, art. 101.º, n.º 2). After that only the agreed model and the sub-CPE remain, and the choice between them belongs to the holders of the installations, as ERSE explains in its report on Public Consultation n.º 135.
 
 1. **Charger connected to MOBI.E.** Charging goes through the platform and a CEME's card. It's the previous regime's model, kept until 31 December 2027 (DL 93/2025, art. 44.º, as amended by DL 155/2026). It only exists while the transition period lasts.
-2. **Agreed model** (modelo acordado). The consumption stays on the main installation's contract and the parties settle the cost between themselves, often using the charger's own meter. No new electricity contract, no ORD involvement. It's what many condominiums and companies do today.
+2. **Agreed model** (modelo acordado). The consumption stays on the main installation's contract and the parties settle the cost between themselves, often using the charger's own meter. No new electricity contract, no ORD involvement. It's what many condominiums and companies do today. In ERSE's view, passing the cost on to the OPC or DPC this way isn't supplying energy to a third party, because there are no separate consumption installations (Commercial Relations Regulation, RRC, art. 71.º, n.º 2).
 3. **Sub-CPE.** An ORD meter, its own supply contract and its own bill.
 
 The big difference is who pays whom. In the agreed model, the money for the energy passes from one person to another by private agreement. With a sub-CPE, there are two customers of the electricity sector, each with their own supplier. ERSE treats the sub-CPE as an option, not a mandatory replacement for the agreed model.
@@ -119,7 +119,7 @@ There are three parts: the meter, the work and the energy. Nobody should quote y
 
 - **The meter** has a regulated price per unit, approved every year by ERSE, covering purchase, installation, operation and maintenance. The ORDs propose the amount by 15 September. Without a proposal, the self-consumption price for generation or storage equipment applies (Regulamento n.º 7/2026, art. 100.º). Ask the ORD for the figure at your voltage level.
 - **The work**: adapting the installation, certification, the certified technician and, if needed, the cut-off equipment. Each case gets its own quote.
-- **At E-REDES**, according to E-REDES itself, the metering equipment becomes the applicant's property and is renewed after ten years. During that time, maintenance is E-REDES's. It's each operator's own practice: check with the ORD in your area.
+- **Who owns the meter**: the holder of the sub-CPE, but the ORD keeps and manages it, according to ERSE. At E-REDES it's renewed after ten years and E-REDES maintains it during that time. With another ORD, check the period.
 - **The energy** is paid at the sub-CPE contract's price, plus the grid access tariffs (tarifas de acesso às redes, TAR). As anywhere in the electricity sector, it isn't just the kWh: the power charge counts too. The internal point pays every TAR component except reactive energy (Regulamento n.º 7/2026, art. 99.º). The detail is in [grid access tariffs](/tarifas-de-acesso/).
 
 ### You don't pay for the energy twice {#sem-duplicar}
@@ -145,7 +145,7 @@ At the end of the transition period, on 31 December 2027, every charger comes of
 - **Power in BTN** (normal low voltage, baixa tensão normal): the sub-CPE's power level can't be higher than that of the installation it sits in. And the main installation's contracted power can't be lower than the highest power level among its internal points (Regulamento n.º 7/2026, art. 98.º).
 - **Data**: balances are per quarter of an hour. The ORD gives the main contract's holder the data of the connection point and of the virtual metering point and, on request, those of each internal point. To each sub-CPE's holder, it gives the data of their own meter (GMLDD, art. 97.º-A, n.ºs 5 e 6).
 - **Quality of service**: the internal point doesn't count as a delivery point for continuity of service compensation. The compensation limit is calculated on the annual consumption of the grid connection point, without subtracting the internal consumption (Quality of Service Regulation, Regulamento de Qualidade de Serviço, art. 2.º, alínea kk), and art. 102.º, n.º 5).
-- **Self-consumption**: internal points can take part in self-consumption like any delivery point (Self-Consumption Regulation, Regulamento do Autoconsumo, art. 7.º). Whatever is fed in at the internal point counts as feeding into the grid (GMLDD, art. 97.º-A, n.º 4). During the transition period, chargers connected to MOBI.E remain excluded from self-consumption (GMLDD, art. 128.º-A).
+- **Self-consumption**: internal points can take part in self-consumption like any delivery point (Self-Consumption Regulation, Regulamento do Autoconsumo, art. 7.º). Whatever is fed in at the internal point counts as feeding into the grid (GMLDD, art. 97.º-A, n.º 4). According to ERSE, sharing between delivery points in the same installation goes through the internal wiring and pays no network access tariffs. During the transition period, chargers connected to MOBI.E remain excluded from self-consumption (GMLDD, art. 128.º-A).
 - **Outages**: the sub-CPE depends on the main CPE. An interruption on the main one also cuts the charger, and the sub-CPE has no power of its own beyond what the main connection can deliver.
 
 ### A debt on the sub-CPE can reach the common services {#falta-de-pagamento}
@@ -165,5 +165,5 @@ Installations that already existed when the regulation came into force have up t
 - **"I'll get a sub-CPE to have more power at the charger."** It doesn't work that way. Power is still limited by the main connection (Regulamento n.º 7/2026, art. 99.º). More power takes an upgrade.
 - **"The sub-CPE is the MOBI.E meter."** It isn't. It's a delivery point of the electricity sector, with its own CPE.
 - **"From 2027, a sub-CPE is mandatory."** It isn't. ERSE frames it as an option. What ends on 31 December 2027 is the transition period of the EGME model.
-- **"The charger's own meter is enough to split the bills."** It depends on what you want to split. To share the cost within a household or a building, the agreed model is enough. To have an electricity contract of its own, you need the sub-CPE.
+- **"The charger's own meter is enough to split the bills."** It depends on what you want to split. To share the cost within a household or a building, the agreed model is enough. To have an electricity contract of its own, you need the sub-CPE, with the ORD's meter: ERSE refused to use chargers' meters for that, even MID-certified ones.
 - **"An owner asks E-REDES for the sub-CPE in their own name."** No. The request comes from the OPC or the DPC, with authorisation from the installation's account holder, which in a building is the condominium (GMLDD, art. 11.º-A, n.ºs 1 e 2). If the wallbox is yours, you ask as its DPC.

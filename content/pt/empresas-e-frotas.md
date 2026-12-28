@@ -2,9 +2,9 @@
 title: "Elétrico na empresa: deduz o IVA do carro, não o da wallbox"
 description: "O que a empresa deduz num carro 100 % elétrico, o que não deduz, e três maneiras de pagar o carregamento em casa de quem conduz."
 source: "empresas-e-frotas"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "b373341f8726c209e1422f277f482a737465979b65aa9056e7c4dc4e118a7452"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "3c6af9efbab4c03c326814681989f820df426738601e8e7e509a88e8f8a27adb"
+updated: "2026-12-28"
 ---
 
 Numa empresa com direito à dedução do IVA, um carro 100 % elétrico dentro do limite de custo da portaria deduz o IVA da compra e o da eletricidade, e não paga tributação autónoma, IUC nem ISV. O IVA da wallbox, esse, não se deduz, segundo a AT. E quando o carro carrega em casa de quem conduz, o que decide o IVA é o nome na fatura.
@@ -61,19 +61,33 @@ Os **híbridos plug-in** têm um limite e regras de tributação autónoma próp
 
 Cada regra fiscal desta página, com o valor, o artigo e a fonte, tal como está hoje:
 
-{{factos kind=fiscal}}
+{{factos id=iuc-isencao-eletricos}}
+
+{{factos id=isv-exclusao-eletricos}}
+
+{{factos id=iva-deducao-viaturas-eletricas}}
+
+{{factos id=irc-tributacao-autonoma-eletricos}}
+
+{{factos id=limite-custo-viaturas-eletricas-62500}}
+
+{{factos id=iva-carregadores-nao-dedutivel}}
+
+{{factos id=iva-eletricidade-casa-colaborador}}
 
 ## Apoios à compra: nem todos são para empresas {#apoios-a-compra}
 
 Os avisos do Fundo Ambiental dizem quem se pode candidatar em cada edição, e nem todas abrangem empresas. Quando houver um aviso aberto, aparece aqui. Lê nele se a tua entidade entra, antes de contar com o apoio.
 
-{{factos kind=apoio estado=aberto}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=aberto}}
 
 O Plano Social para o Clima prevê apoio a microempresas dos setores mais expostos ao custo dos combustíveis, para eletrificarem as frotas. Até haver aviso, é só um anúncio:
 
 {{factos id=psc-mobilidade-microempresas}}
 
 As edições em vigor e as anunciadas estão nos [apoios à compra e aos postos](/incentivos/).
+
+Para painéis solares e baterias na empresa, há o [Renováveis](https://renovaveis.net/).
 
 ## Carregar a frota: três sítios, três regras {#carregar-a-frota}
 

@@ -2,9 +2,9 @@
 title: "The NAP: what data chargers must publish, and how"
 description: "The National Access Point, plainly: what AFIR requires charge point operators to publish, how data reaches the EADME and how to read Portugal's NAP."
 source: "afir-nap"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "624a982d9452f5f023d9e56478f27b76da5dec9015a9d60c87d4046205bdf38f"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "987b5ec639f340f5d2ba4ec66595b7b75b180016d744e2d226a57be50a173143"
+updated: "2026-12-28"
 ---
 
 Every Member State has a National Access Point (NAP), where charger data is published: where the chargers are, which plugs they have, whether they're free and what they cost. AFIR requires charge point operators (OPC, operador de pontos de carregamento), who run public and semi-public chargers, to put that data there. In Portugal, the NAP is managed by IMT-IP and fed by MOBI.E, which collects the operators' data as the EADME.
@@ -25,7 +25,7 @@ Every rule about the NAP comes from one of three layers:
 - **Portuguese law**: DL 93/2025 and DL 155/2026.
 - **How the NAP is actually run**: MOBI.E and IMT-IP.
 
-AFIR sets minimum power per TEN-T network node and deployment deadlines. For exact deadlines, distances and power levels, always go to the official version: the [text of AFIR](https://eur-lex.europa.eu/eli/reg/2023/1804/oj) and the decree-laws. The rest of the regulation, and how it applies in Portugal, is in [what AFIR requires of the charging network](/afir/).
+The TEN-T distances, power levels and deadlines are set out, article by article, in the [road network targets](/afir/#metas-da-rede-de-estradas). For everything else, always go to the official version: the [text of AFIR](https://eur-lex.europa.eu/eli/reg/2023/1804/oj) and the decree-laws. How the regulation applies in Portugal is in [what AFIR requires of the charging network](/afir/).
 
 ## What a NAP is, and what it isn't {#o-que-e-um-nap}
 

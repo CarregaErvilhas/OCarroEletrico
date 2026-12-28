@@ -2,9 +2,9 @@
 title: "Tomada ou wallbox: o que o eletricista tem de cumprir"
 description: "Circuito dedicado, disjuntor, diferencial, tomadas e de que quadro sai cada lugar num prédio: as regras do guia técnico da DGEG, para pedires e verificares."
 source: "instalacao-eletrica"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "2cc1422ce07fd27d7ec161e82fdbc6167f126cbea021c727333aa2ac74142721"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "ecdd847106dd25746eb4eb0da45a3ad3cabfa03b49417517cfefdb419e087299"
+updated: "2026-12-28"
 ---
 
 Para carregar em casa ou na garagem do prédio, o carro precisa de um circuito só para ele, com disjuntor e diferencial próprios, a sair do quadro certo para o lugar. É o que pede o Guia Técnico da DGEG, que diz como aplicar as RTIEBT, as regras técnicas das instalações elétricas de baixa tensão. Quem projeta e executa é o técnico; tu ficas a saber o que pedir e o que verificar.
@@ -150,13 +150,13 @@ Num lugar de uso exclusivo, o esquema depende de onde vem a energia e de o lugar
 - **Lugar que faz parte da fração** (vem na descrição da fração): em regra, é alimentado do quadro de entrada da habitação (RTIEBT, 803.6.4). Num prédio existente, se isso não for possível, pode ser alimentado do quadro de colunas ou dos serviços comuns (guia, 2.6.3, nota 2, e 3.1.1, nota 5).
 - **Espaço comum de uso exclusivo** (por exemplo, um lugar da garagem comum atribuído à fração, que não faz parte da descrição dela): não pode ser alimentado do quadro de entrada da habitação (guia, 2.6.4, nota 2). Fica o quadro de colunas ou o dos serviços comuns.
 - **Serviços comuns, só em último caso.** O guia recomenda estas soluções só quando as outras não forem viáveis, técnica ou economicamente. E exige sempre, além do contador dos serviços comuns, a contagem individual de cada ponto (guia, 3.1.1, nota de rodapé 2, e parte 7, nota 1). Num lugar sem boxe e sem autenticação de quem carrega, o acesso à tomada ou ao posto tem de ser controlado (guia, figura 13).
-- **A DGEG prefere o quadro de colunas.** Num esclarecimento de 2024, diz que a alimentação a partir do quadro de colunas responde às limitações da alimentação a partir dos serviços comuns. Na dúvida entre os dois, é essa a solução que a DGEG prefere.
+- **A DGEG prefere o quadro de colunas.** Num esclarecimento de 02-12-2024, diz que a alimentação a partir do quadro de colunas responde às limitações da alimentação a partir dos serviços comuns. Na dúvida entre os dois, é essa a solução que a DGEG prefere.
 
 Para separar o consumo do carro com um contador próprio, vê [quando compensa um sub-CPE](/sub-cpe/).
 
 ### Zona de carregamento partilhada {#zona-de-carregamento-partilhada}
 
-Uma zona dedicada de um parque (prédio, empresa, hotel), com acesso só para condóminos ou clientes, alimenta-se de uma instalação própria com ramal, do quadro de colunas ou dos serviços comuns (guia, 3.1.1, alínea c, e figuras 14 a 19). Sem autenticação de quem carrega, o guia recomenda controlar o acesso à tomada ou ao posto, para evitar usos indevidos (guia, figura 5).
+Uma zona dedicada de um parque (prédio, empresa, hotel) tem acesso só para condóminos ou clientes. Alimenta-se de uma instalação própria com ramal, do quadro de colunas (figuras 16 e 17) ou dos serviços comuns (figuras 18 e 19) (guia, 3.1.1, alínea c, e figuras 14 a 19). Sem autenticação de quem carrega, o guia recomenda controlar o acesso à tomada ou ao posto, para evitar usos indevidos (guia, figura 5).
 
 ### Por onde passam os cabos {#por-onde-passam-os-cabos}
 

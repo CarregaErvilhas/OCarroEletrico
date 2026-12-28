@@ -2,9 +2,9 @@
 title: "Há apoio para comprar um elétrico? O que está aberto hoje"
 description: "Os apoios do Fundo Ambiental em vigor, o que foi anunciado e ainda não abriu, os impostos que um elétrico não paga e onde estaciona de graça."
 source: "incentivos"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "7b714450648564034372efd8e839bfd5b1775ea204494ac7ae10780a6bb8b8a2"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
+updated: "2026-12-28"
 ---
 
 Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento vem sobretudo do Fundo Ambiental, por avisos que abrem e fecham, com prazo e dinheiro contados. O que está aberto hoje vem logo a seguir, com os valores do aviso. E há o que não depende de avisos: um 100 % elétrico não paga IUC nem ISV e, em algumas cidades, estaciona de graça ou com desconto.
@@ -19,13 +19,13 @@ Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento
 
 Os apoios à compra de veículos e de postos de carregamento saem em avisos do Fundo Ambiental, anuais ou por fases. Cada aviso tem uma dotação e um número de apoios limitados. Estes são os que estão em vigor hoje, com os valores e as condições do aviso, a fonte e a data em que foram verificados:
 
-{{factos kind=apoio estado=aberto}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=aberto}}
 
 Uma lista vazia não quer dizer que não haja apoios: quer dizer que não conhecemos nenhum aberto nesta data. A palavra final é sempre do aviso oficial, no [site do Fundo Ambiental](https://www.fundoambiental.pt/). Confirma lá antes de decidir. Se um apoio aparecer "a confirmar", a verificação já tem muito tempo e pode ter mudado: vê na fonte.
 
 Avisos já publicados, com candidaturas por abrir:
 
-{{factos kind=apoio estado=futuro}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=futuro}}
 
 ### Antes de te candidatares, responde a seis perguntas {#antes-de-te-candidatares}
 
@@ -43,7 +43,7 @@ São estas respostas que dizem se um apoio é para ti, e qual.
 - **Só online**, no site do Fundo Ambiental. Não aceitam documentos por email.
 - **Quem chega primeiro passa à frente.** As candidaturas são ordenadas por data e hora de submissão. Fecham na data limite ou quando a dotação esgota, o que vier primeiro.
 - **O apoio traz obrigações.** Tens de manter o veículo ou o posto durante um período mínimo, e não podes exportar o veículo.
-- **O valor que conta é o do aviso.** Um número que leste num stand, numa marca ou num blogue não é fonte. Fontes são o Fundo Ambiental, a Autoridade Tributária e o Diário da República.
+- **O valor que conta é o do aviso.** Um número que leste num stand, numa marca ou num blogue não é fonte. Fontes são o Fundo Ambiental, a Autoridade Tributária, o Diário da República e a entidade que publica o aviso.
 
 :::aviso
 **Aprovado ainda não é pago.** Depois da aprovação há um prazo para aceitar e pedir o pagamento, com as faturas em nome de quem se candidatou. Se te candidataste a uma edição que já fechou, o prazo está no aviso dela, no [histórico](/incentivos/#historico) mais abaixo.
@@ -55,7 +55,9 @@ Um apoio anunciado ainda não existe para candidaturas. As regras só valem quan
 
 Em cima da mesa está o Plano Social para o Clima 2026-2032, que o Governo entregou à Comissão Europeia. Prevê apoio a famílias vulneráveis, para eletrificarem a mobilidade, e a microempresas, para eletrificarem as frotas. Ainda depende da aprovação da Comissão. O que é oficial até agora, com quem o anunciou e quando:
 
-{{factos kind=apoio estado=anunciado}}
+{{factos id=psc-mobilidade-familias-vulneraveis}}
+
+{{factos id=psc-mobilidade-microempresas}}
 
 :::aviso
 **Não esperes por um apoio que ainda não existe.** Se precisas de carro agora, não contes com este: não há data de abertura nem garantia de que o teu caso cabe. Não o metas nas contas. Acompanha a Agência para o Clima, que o vai gerir, e o Fundo Ambiental.
@@ -66,6 +68,10 @@ Em cima da mesa está o Plano Social para o Clima 2026-2032, que o Governo entre
 No debate do Orçamento do Estado para 2027, a 28-10-2026, a ministra do Ambiente e Energia falou de uma comparticipação de até 80 % do valor do carro. Falou também de carros usados até cinco anos e de prioridade a quem tem tarifa social de eletricidade. Os jornais acrescentaram o pagamento por vale, a obrigação de manter o carro e valores máximos que não coincidem entre si.
 
 Nada disto está num aviso nem num diploma. São declarações e estimativas, não regras, e podem mudar até sair o aviso.
+
+## Painéis solares e baterias: vê o Renováveis {#energia-em-casa}
+
+Esta página é sobre carros e postos. Painéis solares, baterias em casa e outras renováveis têm um site próprio, o [Renováveis](https://renovaveis.net/).
 
 ## Impostos: o que um elétrico não paga {#impostos}
 
@@ -78,7 +84,19 @@ Aqui não há avisos nem prazos de candidatura. São regras dos códigos fiscais
 
 O texto de cada regra, com os artigos, o limite da portaria, o IVA dos postos de carregamento e o da eletricidade carregada em casa de quem conduz a viatura da empresa:
 
-{{factos kind=fiscal}}
+{{factos id=iuc-isencao-eletricos}}
+
+{{factos id=isv-exclusao-eletricos}}
+
+{{factos id=iva-deducao-viaturas-eletricas}}
+
+{{factos id=irc-tributacao-autonoma-eletricos}}
+
+{{factos id=limite-custo-viaturas-eletricas-62500}}
+
+{{factos id=iva-carregadores-nao-dedutivel}}
+
+{{factos id=iva-eletricidade-casa-colaborador}}
 
 Isto é a regra, não um parecer fiscal. Numa empresa ou como independente, confirma o teu caso com o contabilista. Para frotas e para o carregamento em casa de quem conduz a viatura da empresa, vê [o que muda numa empresa ou numa frota](/empresas-e-frotas/).
 
@@ -109,7 +127,7 @@ Os apoios que já fecharam ficam aqui, um por edição, do mais recente para o m
 
 As datas das edições passadas mostram quando costuma abrir a seguinte, mas não a prometem. As regras de cada edição são as do respetivo aviso ou despacho.
 
-{{factos kind=apoio estado=fechado}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=fechado}}
 
 ## Mitos e enganos {#mitos-e-enganos}
 
