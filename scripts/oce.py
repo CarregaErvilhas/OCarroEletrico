@@ -537,6 +537,7 @@ def _fonte_item(item):
     m = re.match(r"^(.*?):?\s*(https://\S+)$", text)
     if m and "https://" not in m.group(1):
         label = m.group(1).strip() or marker or m.group(2)
-        label = label.replace("[", "(").replace("]", ")")
+        # No backticks: inline() cuts the text at code spans first, which would split the link.
+        label = label.replace("[", "(").replace("]", ")").replace("`", "")
         return f"- [{label}]({m.group(2)})"
     return "- " + text
