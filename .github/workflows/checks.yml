@@ -14,8 +14,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: true
-      # The rule of dco-check.yml, shared with the group's other repos.
+      # The rules of dco-check.yml and cla.yml, shared with the group's other repos.
       - run: scripts/test-check-dco.sh
+      - run: scripts/test-own-pr.sh
       - run: scripts/check.py --no-build
       - run: scripts/build.py --out _site
       # The shared files in the built site are the ones in the pinned brand/ submodule.

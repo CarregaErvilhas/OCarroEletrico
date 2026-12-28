@@ -43,18 +43,26 @@ jobs:
           path: pr
           fetch-depth: 0
           persist-credentials: false
+      - name: Is it the maintainer's own pull request?
+        id: own
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          OPENER_ID: ${{ github.event.pull_request.user.id }}
+        run: |
+          # Not in this repo's own runs until the base branch has the script.
+          if [ -x host/scripts/own-pr.sh ]; then host/scripts/own-pr.sh >> "$GITHUB_OUTPUT"; fi
       - working-directory: pr
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
-          # The maintainer's own pull requests: opened by the maintainer (168366) or Dependabot
-          # (49699333), last pushed by one of them, from a branch of this repo. These are the
-          # accounts GitHub authenticated; a commit's author is free text and proves nothing.
-          # There, commits by the maintainer, Claude and Dependabot need no matching sign-off.
-          # Everyone else's still do, and in any other pull request all of them do.
+          # In the maintainer's own pull requests (scripts/own-pr.sh), commits by the maintainer,
+          # Claude and Dependabot need no matching sign-off. Everyone else's still do, and in any
+          # other pull request all of them do.
           DCO_EXEMPT_EMAILS: >-
-            ${{ github.event.pull_request.head.repo.full_name == github.repository &&
-            contains(fromJSON('[168366, 49699333]'), github.event.pull_request.user.id) &&
-            contains(fromJSON('["168366", "49699333"]'), github.actor_id) &&
+            ${{ steps.own.outputs.own == 'true' &&
             'github@fernandomiguel.net 168366+fernandomiguel@users.noreply.github.com noreply@anthropic.com 49699333+dependabot[bot]@users.noreply.github.com' || '' }}
         run: ../host/scripts/check-dco.sh "$BASE..$HEAD"
