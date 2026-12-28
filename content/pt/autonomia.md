@@ -2,9 +2,9 @@
 title: "Autonomia: porque o teu carro faz menos do que o anunciado"
 description: "As contas da autonomia, porque o valor WLTP fica acima do real, o que encurta os quilómetros e como poupar energia ao volante."
 source: "autonomia"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d73f668d43c701e790029ee0ec7e2483d0fe41a10daa3a01ac21ffe240c200ea"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "3c447fa59b70b2608545e0bf6fccd58b671456a95bfa53afccafbe95aa66c7de"
+updated: "2026-12-28"
 ---
 
 O teu carro faz menos quilómetros do que o anunciado porque esse número vem do WLTP, um ensaio em laboratório que serve para comparar carros, não para prever uma viagem. Na estrada, a autonomia costuma ser menor, sobretudo em autoestrada e com frio. Para saber com o que contar, faz as contas com a capacidade útil da bateria e o consumo real da tua versão.
@@ -70,7 +70,7 @@ Nos Estados Unidos e na China, a autonomia mede-se com outros ensaios. Os três 
 O Worldwide Harmonised Light Vehicles Test Procedure é o ensaio da Europa, e de muitos outros mercados, desde 2019. Substituiu o NEDC.
 
 - **Em laboratório**, num dinamómetro, a 23 °C, sem passageiros nem acessórios, sem ar condicionado nem aquecimento.
-- **Um ciclo de 30 minutos** com quatro fases de intensidade: baixa (até 60 km/h), média (até 80), alta (até 100) e extra-alta (acima de 130). Um computador conduz o carro até a bateria esgotar.
+- **Um ciclo de 30 minutos** com quatro fases de intensidade: baixa (até 60 km/h), média (até 80), alta (até 100) e extra-alta (até cerca de 130). Um computador conduz o carro até a bateria esgotar.
 - **Um número só.** O WLTP junta as fases numa figura combinada, e a autonomia anunciada é o resultado desse ensaio. Não publica valores separados para cidade e autoestrada, como faz o EPA.
 
 ### EPA: o americano, o mais próximo do real {#epa}

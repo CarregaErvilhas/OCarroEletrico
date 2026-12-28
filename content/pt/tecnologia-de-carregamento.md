@@ -2,9 +2,9 @@
 title: "Do cartão ao Plug & Charge: o que corre por trás do posto"
 description: "Porque o teu cartão funciona no posto de outro operador, o que fazem o OCPP e o OCPI, o Plug & Charge, e porque o posto rápido dá menos do que a placa."
 source: "tecnologia-de-carregamento"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d6eb8e1ea2fa10d57a1d3f35d172ebcb91c4492a883390ecb2883659ef8d8761"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "d9d7ad2f975d74d5306e24b24ff87da78a1dea0ded6866355d9ed55a4a583dad"
+updated: "2026-12-28"
 ---
 
 Carregar com o cartão de uma empresa no posto de outra, com quem não tens contrato, é roaming: as duas trocam por trás a autorização, os dados da sessão e a faturação. Por baixo correm dois protocolos abertos: o OCPP liga o posto ao sistema do operador, o OCPI liga esses sistemas entre si. O Plug & Charge dispensa o cartão, mas só quando o carro, o posto e quem te vende o serviço o suportam.
@@ -142,7 +142,7 @@ A potência na placa de um posto rápido é o máximo do carregador, não o que 
 
 ### Carros de 800 V em postos de 500 V {#carros-de-800-v}
 
-Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado “boost”. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor, não carrega. Confirma no manual da versão exata do teu carro.
+Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema. Um carro de 800 V só carrega lá se tiver um conversor que eleva a tensão, às vezes chamado “boost”, ou outra solução do fabricante para carregar a 400 V. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Sem conversor nem outra solução, não carrega. Confirma no manual da versão exata do teu carro.
 
 ### Dois carros, a mesma potência {#potencia-partilhada}
 
@@ -166,4 +166,4 @@ O operador pode limitar a potência de cada tomada abaixo do que o carregador co
 - **"Uma bateria no posto paga-se sempre."** Depende do perfil de uso, das tarifas de potência e dos serviços de rede de cada país. E um BESS subdimensionado esgota-se nos picos.
 - **"Um posto de 300 kW carrega o meu carro a 300 kW."** Só se o carro aceitar essa potência e a tensão da bateria e a corrente do cabo a permitirem. Um carro de 400 V recebe muitas vezes bem menos.
 - **"Dois carros no mesmo carregador carregam ambos à potência máxima."** Na maioria dos carregadores rápidos, a potência divide-se.
-- **"Um carro de 800 V carrega mais depressa em qualquer posto."** Num posto de 500 V carrega mais devagar do que um de 400 V, ou nem carrega, se não tiver conversor.
+- **"Um carro de 800 V carrega mais depressa em qualquer posto."** Num posto de 500 V pode carregar mais devagar do que um de 400 V, e não carrega se não tiver conversor nem outra solução do fabricante para isso.

@@ -31,6 +31,12 @@ SKIP = {
     "regime-2010", "metas-de-renovaveis",
     "bateria-em-casa", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede",
     "licenciamento-de-baterias", "seguranca-de-baterias",
+    # Renewables: renovaveis.net has these, or will.
+    "autoconsumo-coletivo", "bombagem-hidroeletrica", "centrais-solares", "eolica-em-casa", "geotermia",
+    "instalar-paineis", "licenciamento-de-paineis", "licenciamento-de-renovaveis", "mini-hidrica",
+    "paineis-solares", "parques-eolicos",
+    # Heating and household tariffs: not about cars.
+    "aquecer-a-casa", "bombas-de-calor", "piso-radiante", "tarifas-de-eletricidade", "tarifas-de-gas",
 }
 
 # What this site publishes, by home page group, in order. Voltaria covers more than a driver needs (solar,

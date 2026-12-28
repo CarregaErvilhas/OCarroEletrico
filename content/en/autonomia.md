@@ -2,9 +2,9 @@
 title: "Range: why your car does fewer kilometres than advertised"
 description: "How to work out your range, why the WLTP figure sits above real use, what cuts your kilometres and how to save energy at the wheel."
 source: "autonomia"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "d73f668d43c701e790029ee0ec7e2483d0fe41a10daa3a01ac21ffe240c200ea"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "3c447fa59b70b2608545e0bf6fccd58b671456a95bfa53afccafbe95aa66c7de"
+updated: "2026-12-28"
 ---
 
 Your car does fewer kilometres than advertised because that number comes from the WLTP, a laboratory test made for comparing cars, not for predicting a trip. On the road, range is usually lower, especially on the motorway and in the cold. To know what to count on, do the maths with the battery's usable capacity and the real consumption of your version.
@@ -70,7 +70,7 @@ In the United States and China, range is measured with other tests. All three ar
 The Worldwide Harmonised Light Vehicles Test Procedure has been the test in Europe, and in many other markets, since 2019. It replaced the NEDC.
 
 - **In a laboratory**, on a dynamometer, at 23 °C, with no passengers or accessories, and no air conditioning or heating.
-- **A 30-minute cycle** with four intensity phases: low (up to 60 km/h), medium (up to 80), high (up to 100) and extra-high (above 130). A computer drives the car until the battery runs out.
+- **A 30-minute cycle** with four intensity phases: low (up to 60 km/h), medium (up to 80), high (up to 100) and extra-high (up to about 130). A computer drives the car until the battery runs out.
 - **A single number.** The WLTP combines the phases into one combined figure, and the advertised range is the result of that test. It doesn't publish separate town and motorway figures, as the EPA does.
 
 ### EPA: the American one, closest to real use {#epa}

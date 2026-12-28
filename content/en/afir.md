@@ -2,9 +2,9 @@
 title: "AFIR and DL 93/2025: what's European and what's Portuguese"
 description: "AFIR applies directly; DL 93/2025 and its ordinances are the Portuguese part. What each requires, what was revoked and where to check."
 source: "afir"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "de11154f04d52e0cb9c45b945f851b224d8369068d42591bbded8164a8f4e9b7"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "d5049f4f204c0a73230b261f15ef20f7905fabea00b208ecf20772ee0428d71c"
+updated: "2026-12-28"
 ---
 
 Charging points in Portugal answer to two layers of law. AFIR, Regulation (EU) 2023/1804, applies directly across the EU and sets minimum requirements for the network. DL 93/2025 and its ordinances (portarias) are the Portuguese regime, and the old MOBI.E model runs alongside it until 31 December 2027.
@@ -25,14 +25,54 @@ The difference is in the name. A directive has to be transposed by each country 
 
 For the charging network, there are four key points:
 
-- **TEN-T coverage**, the trans-European transport network: fast chargers, of 150 kW or more, at maximum distances set along the core and the comprehensive network, with a minimum power per node.
+- **TEN-T coverage**, the trans-European transport network: charging pools with points of 150 kW or more, at a maximum distance along the core and comprehensive networks, with a minimum power per pool. [The figures, one by one](/afir/#metas-da-rede-de-estradas).
 - **Ad hoc charging**: at public chargers, you must be able to charge without a prior contract, paying only for that charge, and with transparent prices. [How to pay at a public charger, with or without a card](/carregamento-publico/).
 - **Prices up front**: per kWh, per minute, per session or a combination of these, shown clearly before charging starts.
 - **Reports**: each Member State reports its progress to the European Commission.
 
 :::aviso
-**Distances, power levels and deadlines come from the official text only.** Take them from Regulation (EU) 2023/1804 and from the Portuguese decree-laws and ordinances, never from memory or a summary. A wrong figure in a project or a tender is expensive.
+**Distances, power levels and deadlines always come with their article.** The road network ones are further down. For the rest, go to Regulation (EU) 2023/1804 and the Portuguese decree-laws and ordinances, never to memory. A wrong figure in a project or a tender is expensive.
 :::
+
+## On the road, a fast charging pool every 60 km {#metas-da-rede-de-estradas}
+
+The targets come from AFIR, art. 3.º and 4.º, in the consolidated version of 8 January 2026. The TEN-T has a **core** network and a **comprehensive** one, with different targets. A **charging pool** is the set of chargers at one site. Only publicly accessible ones count.
+
+### Cars and other light vehicles {#metas-ligeiros}
+
+**No more than 60 km between pools, in each direction of travel, on both networks** (art. 3.º, n.º 4). Each pool must have at least:
+
+| Network | By | Pool power output | Points of 150 kW or more |
+|---|---|---|---|
+| Core | 31 December 2025 | 400 kW | 1 |
+| Core | 31 December 2027 | 600 kW | 2 |
+| Comprehensive, half its length | 31 December 2027 | 300 kW | 1 |
+| Comprehensive, all of it | 31 December 2030 | 300 kW | 1 |
+| Comprehensive, all of it | 31 December 2035 | 600 kW | 2 |
+
+### Lorries and other heavy vehicles {#metas-pesados}
+
+The targets are in art. 4.º, n.º 1:
+
+| Network | By | Maximum distance | Pool power output | Points of 350 kW or more |
+|---|---|---|---|---|
+| 15% of TEN-T length | 31 December 2025 | See below | 1400 kW | 1 |
+| 50% of the length: pools on the core network | 31 December 2027 | See below | 2800 kW | 2 |
+| 50% of the length: pools on the comprehensive network | 31 December 2027 | See below | 1400 kW | 1 |
+| Core, all of it | 31 December 2030 | 60 km | 3600 kW | 2 |
+| Comprehensive, all of it | 31 December 2030 | 100 km | 1500 kW | 1 |
+
+The 15% and 50% are counted across both networks together, not each one. There's no fixed distance for heavy vehicles before 2030, but a stretch with more than 120 km between pools doesn't count towards the percentage (art. 4.º, n.º 2). There are also targets for urban nodes and safe and secure parking areas (art. 4.º, n.º 1, points e) to h)).
+
+### Exceptions and small print {#metas-excecoes}
+
+- **Light vehicles on quiet roads:** up to 100 km where there are fewer than 3000 light vehicles a day. Below 8500, and where the cost can't be justified, one pool may serve both directions, or serve one with its power reduced by no more than 50% (art. 3.º, n.ºs 7 to 9).
+- **Heavy vehicles:** up to 100 km on the core network with fewer than 800 heavy vehicles a day (art. 4.º, n.º 6).
+- **On 100 km stretches**, the distance has to be signposted. Traffic means the yearly average daily figure, and the State has to notify the Commission.
+- **The fleet counts too:** at the end of each year, the country must have 1.3 kW of public power for each registered battery electric car or van and 0.80 kW for each plug-in hybrid (art. 3.º, n.º 1).
+- **The duty falls on the State, not on each operator.** An operator isn't in breach because its charger is more than 60 km from the next.
+
+We haven't checked whether Portugal meets these targets. Without a report that shows it, don't take it for granted.
 
 ## From 2027, a new wallbox has to speak ISO 15118-20 {#normas-obrigatorias-dos-pontos-de-carregamento}
 
@@ -132,6 +172,7 @@ The full, up-to-date list is on the DGEG's [Legislação Aplicável e Despachos 
 ## Myths and mistakes {#mitos-e-enganos}
 
 - **"AFIR only applies once Portugal turns it into law."** It already applies. It's a regulation, not a directive, and applies directly in every Member State.
+- **"A charger more than 60 km from the next one is in breach."** It isn't: the target binds the State, not each operator (AFIR, art. 3.º).
 - **"AFIR and DL 93/2025 are the same thing."** They aren't. AFIR is European; DL 93/2025 and its ordinances are Portuguese law. When someone says "the law requires it", ask which one.
 - **"With the new law, CEME cards are gone."** Not yet. The old model, with CEMEs and MOBI.E, runs alongside the new one until 31 December 2027 (DL 155/2026).
 - **"No contract, no charging at a public charger."** AFIR requires public chargers to allow ad hoc charging: no prior contract, paying only for that charge.

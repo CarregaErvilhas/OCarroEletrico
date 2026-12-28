@@ -2,9 +2,9 @@
 title: "Socket or wallbox: what the electrician has to get right"
 description: "Dedicated circuit, breaker, RCD, sockets and which board feeds each space in a building: the DGEG technical guide's rules, so you know what to ask and check."
 source: "instalacao-eletrica"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "2cc1422ce07fd27d7ec161e82fdbc6167f126cbea021c727333aa2ac74142721"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "ecdd847106dd25746eb4eb0da45a3ad3cabfa03b49417517cfefdb419e087299"
+updated: "2026-12-28"
 ---
 
 To charge at home or in your building's garage, the car needs a circuit of its own, with its own circuit breaker and residual-current device, coming from the right board for the space. That's what the Technical Guide from the DGEG, the energy authority, asks for: it explains how to apply the RTIEBT, the technical rules for low-voltage electrical installations. The installer designs and does the work; your part is knowing what to ask for and what to check.
@@ -150,13 +150,13 @@ For a space for exclusive use, the layout depends on where the power comes from 
 - **A space that's part of the unit** (it's in the unit's description): as a rule, it's fed from the unit's main board (RTIEBT, 803.6.4). In an existing building, if that isn't possible, it can be fed from the riser board (quadro de colunas) or the common services board (guide, 2.6.3, note 2, and 3.1.1, note 5).
 - **A common space for exclusive use** (for example, a space in the shared garage assigned to the unit that isn't part of its description): it can't be fed from the unit's main board (guide, 2.6.4, note 2). That leaves the riser board or the common services board.
 - **Common services, only as a last resort.** The guide recommends these solutions only when the others aren't technically or economically viable. And it always requires, on top of the common services meter, individual metering of each point (guide, 3.1.1, footnote 2, and part 7, note 1). On a space with no closed garage and no authentication of whoever charges, access to the socket or charger must be controlled (guide, figure 13).
-- **The DGEG prefers the riser board.** In a 2024 clarification, it says that feeding from the riser board answers the limitations of feeding from common services. If you're torn between the two, that's the solution the DGEG prefers.
+- **The DGEG prefers the riser board.** In a clarification of 2 December 2024, it says that feeding from the riser board answers the limitations of feeding from common services. If you're torn between the two, that's the solution the DGEG prefers.
 
 To separate the car's consumption with a meter of its own, see [when a sub-CPE pays off](/sub-cpe/).
 
 ### Shared charging area {#zona-de-carregamento-partilhada}
 
-A dedicated area in a car park (a building, a company, a hotel) with access only for owners or customers has three options. It's fed from a separate installation with its own supply line, from the riser board or from the common services board (guide, 3.1.1, point c, and figures 14 to 19). Without authentication of whoever charges, the guide recommends controlling access to the socket or charger, to prevent misuse (guide, figure 5).
+A dedicated area in a car park (a building, a company, a hotel) with access only for owners or customers has three options. It's fed from a separate installation with its own supply line, from the riser board (figures 16 and 17) or from the common services board (figures 18 and 19) (guide, 3.1.1, point c, and figures 14 to 19). Without authentication of whoever charges, the guide recommends controlling access to the socket or charger, to prevent misuse (guide, figure 5).
 
 ### Where the cables run {#por-onde-passam-os-cabos}
 

@@ -2,9 +2,9 @@
 title: "NAP: que dados os postos têm de publicar, e como lá chegam"
 description: "O Ponto de Acesso Nacional sem rodeios: o que o AFIR obriga os OPC a publicar, como os dados chegam à EADME e como se lê o NAP português."
 source: "afir-nap"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "624a982d9452f5f023d9e56478f27b76da5dec9015a9d60c87d4046205bdf38f"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "987b5ec639f340f5d2ba4ec66595b7b75b180016d744e2d226a57be50a173143"
+updated: "2026-12-28"
 ---
 
 Cada Estado-membro tem um NAP, o Ponto de Acesso Nacional (PAN), onde se publicam os dados dos postos de carregamento: onde estão, que fichas têm, se estão livres e quanto custam. O AFIR obriga os OPC, quem opera os postos públicos e semipúblicos, a pôr lá esses dados. Em Portugal, o NAP é gerido pelo IMT-IP e alimentado pela MOBI.E, que recebe os dados dos OPC como EADME.
@@ -25,7 +25,7 @@ Cada regra sobre o NAP vem de uma de três camadas:
 - **A lei portuguesa**: o DL 93/2025 e o DL 155/2026.
 - **A operação concreta do NAP**: a MOBI.E e o IMT-IP.
 
-O AFIR fixa potências mínimas por nó da rede TEN-T e prazos de implantação. Para prazos, distâncias e potências exatos, vai sempre à versão oficial: o [texto do AFIR](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32023R1804) e os decretos-lei. O resto do regulamento, e como se aplica em Portugal, está em [o que o AFIR exige à rede de carregamento](/afir/).
+As distâncias, potências e prazos da rede TEN-T estão, com o artigo, nas [metas da rede de estradas](/afir/#metas-da-rede-de-estradas). Para o resto, vai sempre à versão oficial: o [texto do AFIR](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32023R1804) e os decretos-lei. Como o regulamento se aplica em Portugal está em [o que o AFIR exige à rede de carregamento](/afir/).
 
 ## O que é um NAP, e o que não é {#o-que-e-um-nap}
 

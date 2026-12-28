@@ -2,9 +2,9 @@
 title: "Does 100% ruin your battery? It depends on the chemistry"
 description: "LFP or NMC, how far to charge, fast charging, cold, a car left parked, the warranty and what to check on a used car's battery."
 source: "baterias"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "8d120eafe627da6eee75673e5ed5bde0bb0f450e7d0d3ed26df00910fe6b66d1"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "c73d918a235c0420a11af86847f46d0abf5f3c19ed72baca87d4843091c67677"
+updated: "2026-12-28"
 ---
 
 It depends on the chemistry. An NMC battery is best kept in a middle range day to day, with 100% saved for when you need the full range; an LFP one can, and as a rule should, go to 100% regularly. Whichever you have, the manufacturer's manual is the boss, and on a used car the number that counts is the battery's state of health (SoH).

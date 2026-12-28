@@ -2,9 +2,9 @@
 title: "A company EV: VAT back on the car, not on the wallbox"
 description: "What a company can deduct on a 100% electric car, what it can't, and three ways to pay for charging at the driver's home."
 source: "empresas-e-frotas"
-sourceCommit: "ad43acd5af7adb46866022972f1c7223fbb325b4"
-sourceSha: "b373341f8726c209e1422f277f482a737465979b65aa9056e7c4dc4e118a7452"
-updated: "2026-12-18"
+sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
+sourceSha: "3c6af9efbab4c03c326814681989f820df426738601e8e7e509a88e8f8a27adb"
+updated: "2026-12-28"
 ---
 
 A company entitled to deduct VAT (IVA) can deduct it on a 100% electric car within the cost limit set by the portaria (a ministerial order), and on the car's electricity. Such a car also attracts no autonomous taxation (tributação autónoma), IUC or ISV. The VAT on the wallbox, though, can't be deducted, according to the AT, the tax authority. And when the car charges at the driver's home, what decides the VAT is the name on the bill.
@@ -61,19 +61,33 @@ For 100% electric passenger cars, Portaria n.º 467/2010, amended by Lei n.º 82
 
 Every tax rule on this page, with its figure, its article and its source, as it stands today:
 
-{{factos kind=fiscal}}
+{{factos id=iuc-isencao-eletricos}}
+
+{{factos id=isv-exclusao-eletricos}}
+
+{{factos id=iva-deducao-viaturas-eletricas}}
+
+{{factos id=irc-tributacao-autonoma-eletricos}}
+
+{{factos id=limite-custo-viaturas-eletricas-62500}}
+
+{{factos id=iva-carregadores-nao-dedutivel}}
+
+{{factos id=iva-eletricidade-casa-colaborador}}
 
 ## Purchase grants: not all of them are for companies {#apoios-a-compra}
 
 The Fundo Ambiental (the state's Environmental Fund) notices say who can apply in each round, and not every round covers companies. When a notice is open, it shows up here. Check there whether your organisation qualifies before you count on the money.
 
-{{factos kind=apoio estado=aberto}}
+{{factos kind=apoio series=fundo-ambiental-ven estado=aberto}}
 
 The Social Climate Plan (Plano Social para o Clima) includes support for micro-enterprises in the sectors most exposed to the cost of fuel, to electrify their fleets. Until there's a notice, it's only an announcement:
 
 {{factos id=psc-mobilidade-microempresas}}
 
 The open and announced rounds are in [purchase and charger grants](/incentivos/).
+
+For solar panels and batteries at your company, there's [Renováveis](https://renovaveis.net/en/).
 
 ## Charging the fleet: three places, three sets of rules {#carregar-a-frota}
 
