@@ -36,7 +36,7 @@ Para a rede de carregamento, são quatro os pontos-chave:
 
 ## Na estrada, um posto rápido a cada 60 km {#metas-da-rede-de-estradas}
 
-As metas vêm do AFIR, arts. 3.º e 4.º, na versão consolidada de 08-01-2026. A TEN-T (RTE-T no texto português) tem uma rede **principal** (*core*, às vezes "central") e uma **global** (*comprehensive*), com metas diferentes. Uma **plataforma** é o conjunto de postos num mesmo sítio. Só contam as acessíveis ao público.
+As metas vêm do AFIR, arts. 3.º e 4.º, na versão consolidada de 08-01-2026. A TEN-T (RTE-T no texto português) tem uma rede **principal** (core, às vezes "central") e uma **global** (comprehensive), com metas diferentes. Uma **plataforma** é o conjunto de postos num mesmo sítio. Só contam as acessíveis ao público.
 
 ### Carros e outros ligeiros {#metas-ligeiros}
 
