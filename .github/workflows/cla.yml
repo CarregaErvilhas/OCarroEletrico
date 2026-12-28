@@ -65,8 +65,36 @@ jobs:
           path-to-document: ${{ inputs.document-url }}
           path-to-signatures: ${{ inputs.signatures-path }}
           branch: ${{ inputs.branch }}
-          allowlist: ${{ inputs.allowlist }}
+          # Claude's commits need no signature in the maintainer's own pull requests: opened by the
+          # maintainer (168366) or Dependabot (49699333), last pushed by one of them, from a branch
+          # of this repo. Never put `claude` in a caller's allowlist: a commit's author is free
+          # text, so anyone could then pass as Claude.
+          allowlist: >-
+            ${{ inputs.allowlist }}${{ github.event.pull_request.head.repo.full_name == github.repository &&
+            contains(fromJSON('[168366, 49699333]'), github.event.pull_request.user.id) &&
+            contains(fromJSON('["168366", "49699333"]'), github.actor_id) &&
+            ',claude' || '' }}
           custom-pr-sign-comment: ${{ inputs.sign-comment }}
           custom-notsigned-prcomment: ${{ inputs.notsigned-comment }}
           custom-allsigned-prcomment: ${{ inputs.allsigned-comment }}
           lock-pullrequest-aftermerge: false
+      # The action trusts the commits' authors, which can be forged: a commit with the email of
+      # someone in the allowlist passes. So whoever opens a pull request from outside must have
+      # signed too, under the account GitHub authenticated.
+      - name: The author of the pull request has signed
+        if: >-
+          github.event_name == 'pull_request_target' && github.event.action != 'closed' &&
+          !contains(fromJSON('[168366, 49699333]'), github.event.pull_request.user.id) &&
+          !(github.event.pull_request.user.type == 'Bot' &&
+            github.event.pull_request.head.repo.full_name == github.repository)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR_ID: ${{ github.event.pull_request.user.id }}
+          SIGNATURES: repos/${{ github.repository }}/contents/${{ inputs.signatures-path }}?ref=${{ inputs.branch }}
+        run: |
+          signed=$(gh api -H 'Accept: application/vnd.github.raw+json' "$SIGNATURES" |
+            jq --argjson id "$AUTHOR_ID" 'any(.signedContributors[]; .id == $id)')
+          if [ "$signed" != true ]; then
+            echo "::error::Whoever opens a pull request must sign the CLA with that account, and be the author of its commits."
+            exit 1
+          fi

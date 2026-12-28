@@ -57,6 +57,14 @@ The script comes from this repo, never from the caller's checkout, so a pull req
 
 This repo calls the workflow by local path, which resolves to the pull request's own merge commit. For that case only, the script is taken from the pull request's base commit.
 
+In the maintainer's own pull requests, commits by the maintainer, Claude and Dependabot pass without a matching sign-off. Anyone else's commit still needs one. A pull request is the maintainer's own when all three hold:
+
+1. the maintainer or Dependabot opened it;
+2. the maintainer or Dependabot made the last push;
+3. its branch is in the repo itself, not in a fork.
+
+The three come from the accounts GitHub authenticated (their numeric ids are in `dco-check.yml` and `cla.yml`). A commit's author is free text that anyone can forge, so on its own it exempts nobody. Someone with write access could still push a forged author to one of the maintainer's branches: the review before the merge is what stops that. `scripts/test-check-dco.sh` tests the script.
+
 A `pull_request` run still reads the caller's workflow files from the pull request, so changes under `.github/` need review.
 
 A caller's local `scripts/check-dco.sh`, if kept for use before pushing, is not what CI runs.
@@ -97,5 +105,9 @@ jobs:
       allsigned-comment: <text>
       allowlist: <maintainer-login>,*[bot]
 ```
+
+The CLA always runs. In the maintainer's own pull requests (same three conditions as the DCO), commits by `claude` need no signature; any other unsigned author still fails the check. Never put `claude` in `allowlist`: anyone can write that author in a commit.
+
+The action only looks at the commits' authors. So that nobody passes with the email of someone in `allowlist`, the account that opens a pull request must have signed too, except the maintainer, Dependabot and the repo's own bots.
 
 `pull_request_target` runs with write permissions even for forks. Neither the caller nor `cla.yml` may check out or run the pull request's code.

@@ -47,4 +47,14 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
+          # The maintainer's own pull requests: opened by the maintainer (168366) or Dependabot
+          # (49699333), last pushed by one of them, from a branch of this repo. These are the
+          # accounts GitHub authenticated; a commit's author is free text and proves nothing.
+          # There, commits by the maintainer, Claude and Dependabot need no matching sign-off.
+          # Everyone else's still do, and in any other pull request all of them do.
+          DCO_EXEMPT_EMAILS: >-
+            ${{ github.event.pull_request.head.repo.full_name == github.repository &&
+            contains(fromJSON('[168366, 49699333]'), github.event.pull_request.user.id) &&
+            contains(fromJSON('["168366", "49699333"]'), github.actor_id) &&
+            'github@fernandomiguel.net 168366+fernandomiguel@users.noreply.github.com noreply@anthropic.com 49699333+dependabot[bot]@users.noreply.github.com' || '' }}
         run: ../host/scripts/check-dco.sh "$BASE..$HEAD"

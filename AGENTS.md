@@ -19,7 +19,7 @@ Stdlib Python only. No CI step calls a model: there is no Claude key in CI.
 When Voltaria has significant changes, or Dependabot opens a `voltaria` bump (weekly, `.github/dependabot.yml`):
 
 - A bump PR fails `scripts/check.py` when a published skill changed. That failure is the alert: on its branch, `scripts/rewrite.py` lists the stale pages.
-- Don't push the rewrite to Dependabot's branch: `dco.yml` would then run and reject Dependabot's commit. Use your own signed-off branch; Dependabot closes its PR once `main` has the new pointer.
+- Don't push the rewrite to Dependabot's branch: Dependabot stops updating a branch someone else pushed to. Use your own signed-off branch; Dependabot closes its PR once `main` has the new pointer.
 
 1. `git -C voltaria fetch origin && git -C voltaria checkout origin/main` (the submodule pointer moves; commit it with the pages).
 2. `scripts/rewrite.py`: which pages are stale or missing. It also lists the skills that are new in Voltaria. They don't fail the check: decide whether a driver needs each one, and add it to `GROUPS` (it then needs its pt and en pages) or to `SKIP`. `scripts/rewrite.py diff <skill>`: what changed in that SKILL.md since its page was written.
