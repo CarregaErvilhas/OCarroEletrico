@@ -5,6 +5,9 @@ name: DCO
 on: pull_request
 permissions:
   contents: read
+concurrency:
+  group: "${{ github.workflow }}-${{ github.ref }}"
+  cancel-in-progress: true
 jobs:
   dco:
     uses: CarregaErvilhas/.github/.github/workflows/dco-check.yml@2f52f91a4be8f2e2abff27d71ab683c03ec5fef4 # v1.0.0
