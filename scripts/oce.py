@@ -31,10 +31,14 @@ SKIP = {
     "regime-2010", "metas-de-renovaveis",
     "bateria-em-casa", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede",
     "licenciamento-de-baterias", "seguranca-de-baterias",
-    # Renewables: renovaveis.net has these, or will.
+    # Renewables: renovaveis.net has these.
     "autoconsumo-coletivo", "bombagem-hidroeletrica", "centrais-solares", "eolica-em-casa", "geotermia",
     "instalar-paineis", "licenciamento-de-paineis", "licenciamento-de-renovaveis", "mini-hidrica",
     "paineis-solares", "parques-eolicos",
+    # What a "100 % renewable" tariff proves: about electricity, and renovaveis.net has the page (MOVED).
+    "garantias-de-origem",
+    # The cars themselves, by model and version: tables for an assistant. A site of its own will have them.
+    "catalogo-ev",
     # Heating and household tariffs: not about cars.
     "aquecer-a-casa", "bombas-de-calor", "piso-radiante", "tarifas-de-eletricidade", "tarifas-de-gas",
 }
@@ -44,11 +48,17 @@ SKIP = {
 # check.py warns about the ones that are in neither list: decide, then add it to GROUPS or to SKIP.
 GROUPS = [
     ("casa", ["carregar-em-casa", "instalacao-eletrica", "sub-cpe"]),
-    ("rua", ["carregamento-publico", "autonomia"]),
-    ("carro", ["baterias", "garantias-de-origem"]),
+    ("rua", ["carregamento-publico"]),
+    ("carro", ["baterias", "autonomia"]),
     ("dinheiro", ["incentivos", "empresas-e-frotas"]),
     ("pro", ["afir", "afir-nap", "tarifas-de-acesso", "tecnologia-de-carregamento"]),
 ]
+
+# Pages that moved to another site, by the address they had here: the build leaves a page there that sends
+# people and search engines on. GitHub Pages has no redirects of its own.
+MOVED = {
+    "garantias-de-origem": {"pt": "https://renovaveis.net/garantias-de-origem/", "en": "https://renovaveis.net/en/garantias-de-origem/"},
+}
 
 TOOLS = {
     "ohmigo": "https://ohmigo.ocarroeletrico.com/",

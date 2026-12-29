@@ -2,9 +2,9 @@
 title: "A company EV: VAT back on the car, not on the wallbox"
 description: "What a company can deduct on a 100% electric car, what it can't, and three ways to pay for charging at the driver's home."
 source: "empresas-e-frotas"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "3c6af9efbab4c03c326814681989f820df426738601e8e7e509a88e8f8a27adb"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "b19e61b3c3609ebfb06f480881b3b73800f699987d140721fd6035c10f34d56a"
+updated: "2026-12-29"
 ---
 
 A company entitled to deduct VAT (IVA) can deduct it on a 100% electric car within the cost limit set by the portaria (a ministerial order), and on the car's electricity. Such a car also attracts no autonomous taxation (tributação autónoma), IUC or ISV. The VAT on the wallbox, though, can't be deducted, according to the AT, the tax authority. And when the car charges at the driver's home, what decides the VAT is the name on the bill.
@@ -103,7 +103,7 @@ A charger that isn't open to the public makes the company the DPC (detentor de p
 
 - **A card or app in the company's name**, with invoices in the company's name. One from an OPC works, or one from an eMSP, the mobility service provider that sells charging at several OPCs' chargers. Until 31 December 2027, a CEME card also works: the CEME is the supplier that sells the energy on the MOBI.E network.
 - **Ask your accountant** whether a charging invoice counts as "electricity used" for VAT. The AT talks about electricity, and an OPC's or an eMSP's invoice may bundle services.
-- **If the company reports its fleet's emissions**, "100% renewable" electricity only counts if guarantees of origin have been cancelled for that consumption. [How "100% renewable" is proven](/garantias-de-origem/).
+- **If the company reports its fleet's emissions**, "100% renewable" electricity only counts if guarantees of origin have been cancelled for that consumption. [How "100% renewable" is proven](https://renovaveis.net/en/garantias-de-origem/).
 
 ### At the driver's home, the invoice decides {#em-casa-de-quem-conduz}
 

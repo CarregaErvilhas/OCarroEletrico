@@ -51,7 +51,7 @@ VOICE = {
     "en": [r"\bassistant\b", r"\bskills?\b", r"\bthe user\b", r"\bglossary\b", r"\bVoltaria\b"],
 }
 TOOLS_RE = re.compile(r"\b(estimate_charging_cost|find_cheapest_charging|find_chargers|lookup_charger|"
-                      r"list_ceme_tariffs|list_operators|ev_rules_portugal|get_guide|get_facts)\b")
+                      r"list_ceme_tariffs|list_operators|(?:energy_)?ev_rules_portugal|get_guide|get_facts)\b")
 BANNED = {
     "pt": ["neste artigo", "nesta página vamos", "é importante referir", "é importante notar", "é de salientar",
            "em suma", "em conclusão", "vamos ver", "sem dúvida", "você", "de forma a", "tudo o que precisa"],

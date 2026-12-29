@@ -10,4 +10,4 @@ concurrency:
   cancel-in-progress: true
 jobs:
   dco:
-    uses: CarregaErvilhas/.github/.github/workflows/dco-check.yml@2f52f91a4be8f2e2abff27d71ab683c03ec5fef4 # v1.0.0
+    uses: CarregaErvilhas/.github/.github/workflows/dco-check.yml@f9d4a9f680a668df99198242cefc1b7b8d672480 # v1.1.0

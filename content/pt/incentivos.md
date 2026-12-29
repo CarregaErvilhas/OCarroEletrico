@@ -2,9 +2,9 @@
 title: "Há apoio para comprar um elétrico? O que está aberto hoje"
 description: "Os apoios do Fundo Ambiental em vigor, o que foi anunciado e ainda não abriu, os impostos que um elétrico não paga e onde estaciona de graça."
 source: "incentivos"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "e666630246aaed7c126ef48bdfca556f6d3ea4a454bd7f01a4f8413429e27da1"
+updated: "2026-12-29"
 ---
 
 Depende do dia. O dinheiro para comprar um elétrico ou um posto de carregamento vem sobretudo do Fundo Ambiental, por avisos que abrem e fecham, com prazo e dinheiro contados. O que está aberto hoje vem logo a seguir, com os valores do aviso. E há o que não depende de avisos: um 100 % elétrico não paga IUC nem ISV e, em algumas cidades, estaciona de graça ou com desconto.
@@ -71,7 +71,7 @@ Nada disto está num aviso nem num diploma. São declarações e estimativas, n�
 
 ## Painéis solares e baterias: vê o Renováveis {#energia-em-casa}
 
-Esta página é sobre carros e postos. Painéis solares, baterias em casa e outras renováveis têm um site próprio, o [Renováveis](https://renovaveis.net/).
+Esta página é sobre carros e postos. Os apoios e os impostos de painéis solares, baterias em casa e bombas de calor estão no site irmão, o Renováveis: [o que está aberto para a energia em casa](https://renovaveis.net/incentivos/).
 
 ## Impostos: o que um elétrico não paga {#impostos}
 

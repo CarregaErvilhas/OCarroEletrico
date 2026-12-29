@@ -701,6 +701,17 @@ class Site:
                            robots='<meta name="robots" content="noindex">')
         self.write("404.html", page)
 
+    def moved(self):
+        """A page at the old address of each page in oce.MOVED, for people and search engines to follow."""
+        for slug, urls in oce.MOVED.items():
+            for lang, url in urls.items():
+                self.write(f"{lang_prefix(lang).lstrip('/')}/{slug}/index.html".lstrip("/"),
+                           f'<!doctype html>\n<html lang="{HTML_LANG[lang]}">\n<head>\n<meta charset="utf-8">\n'
+                           '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+                           f'<title>{esc(self.s(lang, "moved.title"))}</title>\n'
+                           f'<meta http-equiv="refresh" content="0; url={esc(url)}">\n<link rel="canonical" href="{esc(url)}">\n'
+                           f'</head>\n<body><p>{esc(self.s(lang, "moved.text"))} <a href="{esc(url)}">{esc(url)}</a></p></body>\n</html>\n')
+
     def extras(self):
         urls = [(None, self.vdate)] + sorted(self.sitemap.items())
         rows = []
@@ -802,6 +813,7 @@ class Site:
             self.home(lang)
             self.write_search_index(lang)
         self.not_found()
+        self.moved()
         self.extras()
         self.check_anchors()
         n = sum(len(v) for v in self.pages.values())
