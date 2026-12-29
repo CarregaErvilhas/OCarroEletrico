@@ -2,9 +2,9 @@
 title: "Elétrico na empresa: deduz o IVA do carro, não o da wallbox"
 description: "O que a empresa deduz num carro 100 % elétrico, o que não deduz, e três maneiras de pagar o carregamento em casa de quem conduz."
 source: "empresas-e-frotas"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "3c6af9efbab4c03c326814681989f820df426738601e8e7e509a88e8f8a27adb"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "b19e61b3c3609ebfb06f480881b3b73800f699987d140721fd6035c10f34d56a"
+updated: "2026-12-29"
 ---
 
 Numa empresa com direito à dedução do IVA, um carro 100 % elétrico dentro do limite de custo da portaria deduz o IVA da compra e o da eletricidade, e não paga tributação autónoma, IUC nem ISV. O IVA da wallbox, esse, não se deduz, segundo a AT. E quando o carro carrega em casa de quem conduz, o que decide o IVA é o nome na fatura.
@@ -103,7 +103,7 @@ Um posto que não é acessível ao público faz da empresa a DPC, a detentora de
 
 - **Cartão ou app em nome da empresa**, com faturas em nome da empresa. Serve o de um OPC ou o de um eMSP, o prestador de serviços de mobilidade que vende carregamentos em postos de vários OPC. Até 31-12-2027, também serve um cartão de CEME, quem vende a energia na rede MOBI.E.
 - **Pergunta ao contabilista** se a fatura de carregamento conta como "eletricidade utilizada" para o IVA. A AT fala da eletricidade, e a fatura de um OPC ou de um eMSP pode juntar serviços.
-- **Se a empresa reporta as emissões da frota**, a eletricidade "100 % renovável" só conta se houver garantias de origem canceladas para esse consumo. [Como se prova o "100 % renovável"](/garantias-de-origem/).
+- **Se a empresa reporta as emissões da frota**, a eletricidade "100 % renovável" só conta se houver garantias de origem canceladas para esse consumo. [Como se prova o "100 % renovável"](https://renovaveis.net/garantias-de-origem/).
 
 ### Em casa de quem conduz, manda a fatura {#em-casa-de-quem-conduz}
 

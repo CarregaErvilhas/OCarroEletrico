@@ -160,6 +160,12 @@ Há mais regras do teu lado:
 - **Os postos públicos são inspecionados** antes de abrir e de 5 em 5 anos por uma entidade inspetora (EIIEL). Sem o certificado, a ENSE pode mandar fechar o posto (art. 16.º).
 - **Para saber se uma empresa é um OPC licenciado**, vê a [lista dos OPC](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/lista-de-opc/) que a DGEG publica. Do regime antigo há também a [lista dos CEME](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/regime-transitorio/ceme-registados/). As listas mudam: vê sempre a da DGEG.
 
+### O posto diz "100 % renovável": o que isso quer dizer {#cem-por-cento-renovavel}
+
+Só pode querer dizer uma de duas coisas: o OPC, ou quem lhe vende a eletricidade, cancelou garantias de origem iguais ao que o posto forneceu, ou o posto produz a que vende. Cancelar é usá-las, para ninguém as contar outra vez. Não quer dizer que foi sol o que entrou na bateria. Pergunta ao OPC de onde vêm as garantias e de que período são. Como funcionam, e a lei que as rege, está em [o que a garantia prova](https://renovaveis.net/garantias-de-origem/), no Renováveis.
+
+E quem carrega não recebe títulos por isso. Os novos títulos de eletricidade renovável são para os operadores dos postos públicos. Desconfia de quem te prometa créditos por carregares o carro.
+
 ## O posto não funciona? Liga ao OPC, não à MOBI.E {#quando-o-posto-nao-funciona}
 
 O apoio é dado pelo OPC do posto, não pela MOBI.E, lembra a UVE. E a lei obriga o OPC a ter apoio ao condutor disponível durante todo o tempo em que o posto está a funcionar (DL 93/2025, art. 13.º, n.º 1, k).

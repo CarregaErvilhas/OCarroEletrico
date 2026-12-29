@@ -2,9 +2,9 @@
 title: "A grant for buying an electric car? What's open today"
 description: "The Fundo Ambiental grants in force, what has been announced but isn't open yet, the taxes an electric car doesn't pay and where it parks for free."
 source: "incentivos"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "e666630246aaed7c126ef48bdfca556f6d3ea4a454bd7f01a4f8413429e27da1"
+updated: "2026-12-29"
 ---
 
 It depends on the day. The money for buying an electric car or a charging point comes mostly from the Fundo Ambiental, the public environmental fund, through calls that open and close, with a deadline and a fixed budget. What's open today comes right below, with the amounts from the official notice. And some things don't depend on calls at all: a fully electric car pays neither IUC nor ISV and, in some towns, parks for free or at a discount.
@@ -71,7 +71,7 @@ None of this is in a call or a law. They are statements and estimates, not rules
 
 ## Solar panels and batteries: see Renováveis {#energia-em-casa}
 
-This page is about cars and chargers. Solar panels, home batteries and other renewables have a site of their own, [Renováveis](https://renovaveis.net/en/).
+This page is about cars and chargers. Grants and tax for solar panels, home batteries and heat pumps are on our sister site, Renováveis: [what's open for energy at home](https://renovaveis.net/en/incentivos/).
 
 ## Taxes: what an electric car doesn't pay {#impostos}
 

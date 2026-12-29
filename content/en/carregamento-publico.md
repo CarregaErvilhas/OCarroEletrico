@@ -160,6 +160,12 @@ More rules on your side:
 - **Public chargers are inspected** before opening and every 5 years by an inspection body (EIIEL). Without the certificate, ENSE can order the charger closed (art. 16.º).
 - **To find out whether a company is a licensed OPC**, see the [list of OPCs](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/lista-de-opc/) the DGEG publishes, in Portuguese. From the old regime there's also the [list of CEMEs](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/regime-transitorio/ceme-registados/). The lists change: always check the DGEG's.
 
+### The charger says "100% renewable": what that means {#cem-por-cento-renovavel}
+
+It can only mean one of two things: the OPC, or its electricity supplier, cancelled guarantees of origin matching what the charger delivered, or the site makes what it sells. Cancelling means using them up, so nobody can count them again. It doesn't mean sunshine went into your battery. Ask the OPC where the guarantees come from and which period they cover. How they work, and the law behind them, is in [what the guarantee proves](https://renovaveis.net/en/garantias-de-origem/), on Renováveis.
+
+Nor does charging earn you any certificates. The new renewable electricity certificates go to public charger operators. Be wary of anyone promising you credits for charging your car.
+
 ## Charger not working? Call the OPC, not MOBI.E {#quando-o-posto-nao-funciona}
 
 Support comes from the charger's OPC, not from MOBI.E, the UVE points out. And the law requires the OPC to have driver support available for the whole time the charger is in operation (DL 93/2025, art. 13.º, n.º 1, k).
