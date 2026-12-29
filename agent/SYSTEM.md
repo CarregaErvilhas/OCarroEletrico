@@ -33,7 +33,7 @@ Lê antes de escrever:
 - Páginas que existem: as skills publicadas. **`regime-2010` não tem página**: quando a skill a referir, explica numa frase sem ligação ("são regras do regime anterior, revogado em 2025") ou tira.
 - Para uma secção de outra página: `/x/#id-do-intertitulo` (o id é o intertítulo em minúsculas, sem acentos, com hífens).
 - Em inglês escreves as mesmas ligações (`/x/`): o build põe o `/en`.
-- Ligações externas só `https://`, e só para o que a skill ligar (por exemplo a minuta da UVE).
+- Ligações externas só `https://`, e só para o que a skill ligar (por exemplo a minuta da UVE), mais as páginas do Renováveis (`https://renovaveis.net/<skill>/`, em inglês `https://renovaveis.net/en/<skill>/`), para a energia que não é do carro.
 
 ## Dinheiro, apoios e datas que mudam
 

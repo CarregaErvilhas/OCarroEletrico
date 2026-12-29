@@ -162,7 +162,7 @@ More rules on your side:
 
 ### The charger says "100% renewable": what that means {#cem-por-cento-renovavel}
 
-It can only mean one of two things: someone set aside as much renewable energy for you as the charger delivered, or the site makes what it sells. It doesn't mean sunshine went into your battery. Ask the OPC where its guarantees of origin come from and which period they cover. How they work, and the law behind them, is in [what the guarantee proves](https://renovaveis.net/en/garantias-de-origem/), on Renováveis.
+It can only mean one of two things: the OPC, or its electricity supplier, cancelled guarantees of origin matching what the charger delivered, or the site makes what it sells. Cancelling means using them up, so nobody can count them again. It doesn't mean sunshine went into your battery. Ask the OPC where the guarantees come from and which period they cover. How they work, and the law behind them, is in [what the guarantee proves](https://renovaveis.net/en/garantias-de-origem/), on Renováveis.
 
 Nor does charging earn you any certificates. The new renewable electricity certificates go to public charger operators. Be wary of anyone promising you credits for charging your car.
 

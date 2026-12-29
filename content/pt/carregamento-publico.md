@@ -162,7 +162,7 @@ Há mais regras do teu lado:
 
 ### O posto diz "100 % renovável": o que isso quer dizer {#cem-por-cento-renovavel}
 
-Só pode querer dizer uma de duas coisas: alguém reservou para ti tanta energia renovável quanta o posto te deu, ou o posto produz a que vende. Não quer dizer que foi sol o que entrou na bateria. Pergunta ao OPC de onde vêm as garantias de origem e de que período são. Como funcionam, e a lei que as rege, está em [o que a garantia prova](https://renovaveis.net/garantias-de-origem/), no Renováveis.
+Só pode querer dizer uma de duas coisas: o OPC, ou quem lhe vende a eletricidade, cancelou garantias de origem iguais ao que o posto forneceu, ou o posto produz a que vende. Cancelar é usá-las, para ninguém as contar outra vez. Não quer dizer que foi sol o que entrou na bateria. Pergunta ao OPC de onde vêm as garantias e de que período são. Como funcionam, e a lei que as rege, está em [o que a garantia prova](https://renovaveis.net/garantias-de-origem/), no Renováveis.
 
 E quem carrega não recebe títulos por isso. Os novos títulos de eletricidade renovável são para os operadores dos postos públicos. Desconfia de quem te prometa créditos por carregares o carro.
 
