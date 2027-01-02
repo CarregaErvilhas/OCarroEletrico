@@ -110,7 +110,7 @@
   :root[data-contrast][data-theme="dark"] { --bg: #000000; --bg-alt: #0d0d0d; --card: #000000; --fg: #ffffff; --muted: #e6e6e6; --line: #ffffff; --ctl: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --ink-soft: #0a2a4a; --on-ink: #000000; --sun-soft: #332b00; --sun-ink: #ffe680; --sun-border: #ffffff; --mark: rgba(255, 225, 77, .5); --go: #ffb066; --go-shadow: #b8650f; --go-soft: #3a1d00; --go-text: #000000; --go-ink: #ffd2a3; --old: #1a1a1a; --old-ink: #e6e6e6; --code-bg: #111111; --shadow: 0 0 0 transparent; }
   :root[data-contrast] a { text-decoration: underline; }
   :root[data-contrast] :focus-visible { outline-width: 4px; }
-  :root[data-contrast] :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble) { border: 2px solid var(--line); }
+  :root[data-contrast] :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble, .app-card, pre) { border: 2px solid var(--line); }
   :root[data-contrast] .blob { display: none; }
   /* Bigger text: root scaling with more room between lines, letters and words. */
   :root[data-large] { font-size: 120%; }
@@ -127,6 +127,18 @@
   b, strong { font-weight: 800; }
   mark { background: linear-gradient(transparent 58%, var(--mark) 58%); color: inherit; padding: 0 .06em; }
   code { font: .86em var(--mono); background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px; padding: .05em .35em; overflow-wrap: anywhere; }
+  pre { margin: 0; padding: 14px 16px; background: var(--code-bg); border: 1px solid var(--line); border-radius: 14px; overflow-x: auto; }
+  pre code { background: none; border: 0; padding: 0; font-size: .875rem; line-height: 1.55; white-space: pre; overflow-wrap: normal; }
+  .app-needs { color: var(--muted); font-size: .9375rem; font-weight: 700; }
+  .app-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-block: 10px; }
+  .app-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .app-card h3 { color: var(--ink-strong); }
+  .app-card ul { margin: 0; padding-left: 1.25em; display: flex; flex-direction: column; gap: 8px; }
+  .app-callout { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .app-callout-pic { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: color-mix(in srgb, var(--c) 22%, var(--bg)); }
+  .app-callout-pic img { width: 72px; height: 72px; object-fit: contain; }
+  .app-callout-body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  @media (max-width: 720px) { .app-modes { grid-template-columns: 1fr; } .app-callout { grid-template-columns: 1fr; } }
   h1, h2, h3 { line-height: 1.14; margin: 0; letter-spacing: -.012em; text-wrap: balance; }
   h1 { font-size: clamp(2.125rem, 1rem + 3.8vw, 3.5rem); font-weight: 900; }
   h2 { font-size: clamp(1.625rem, 1rem + 2.2vw, 2.375rem); font-weight: 900; }
@@ -461,7 +473,7 @@
     .mate:nth-child(3n) .mate-pic img { animation-delay: -2.2s; }
   }
   @media (forced-colors: active) {
-    :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next a, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble, .prose ul.myths li) {
+    :is(.topic, .mini a, .fact, .box, .table, .art-tools, .art-next a, .seg, .icon-btn, .prefs-panel, .nav-panel, .search-dialog, .temas-search input, .pill, .fontes-group, .toc-mobile, .btn, .grupo-jump a, .mate-bubble, .prose ul.myths li, .app-card, pre) {
       border: 1px solid CanvasText;
     }
     :is(.seg [aria-current="page"], .pill[aria-current="true"], .pill[aria-pressed="true"], .toc a.target-current) {
@@ -546,6 +558,7 @@
     <a class="logo" href="{{page.home}}"><svg aria-hidden="true"><use href="#logo-car"/></svg><span>O Carro Elétrico</span></a>
     <nav class="links" aria-label="{{s.nav.primary}}">
       <a href="{{page.home}}#temas">{{s.nav.temas}}</a>
+      <a href="{{page.home}}android/" {{page.nav.android}}>{{s.nav.android}}</a>
       <a href="{{page.home}}grupo/" {{page.nav.grupo}}>{{s.nav.grupo}}</a>
       <a href="{{page.home}}sobre/" {{page.nav.sobre}}>{{s.nav.sobre}}</a>
     </nav>
@@ -577,6 +590,7 @@
   </form>
   <nav class="nav-panel" id="nav-menu" popover="auto" aria-label="{{s.nav.menu}}">
     <a href="{{page.home}}#temas">{{s.nav.temas}}</a>
+    <a href="{{page.home}}android/" {{page.nav.android}}>{{s.nav.android}}</a>
     <a href="{{page.home}}grupo/" {{page.nav.grupo}}>{{s.nav.grupo}}</a>
     <a href="{{page.home}}sobre/" {{page.nav.sobre}}>{{s.nav.sobre}}</a>
   </nav>
@@ -589,6 +603,7 @@
     <a class="logo" href="{{page.home}}"><svg aria-hidden="true"><use href="#logo-car"/></svg><span>O Carro Elétrico</span></a>
     <p>{{page.credit}} {{s.foot.disclaimer}}</p>
     <nav aria-label="{{s.foot.nav}}">
+      <a href="{{page.home}}android/">{{s.nav.android}}</a>
       <a href="{{page.home}}grupo/">{{s.nav.grupo}}</a>
       <a href="{{page.home}}sobre/">{{s.nav.sobre}}</a>
       <a href="{{page.home}}privacidade/">{{s.foot.privacy}}</a>

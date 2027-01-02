@@ -34,7 +34,9 @@ KEY_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 OG_LOCALE = {"pt": "pt_PT", "en": "en_GB"}
 HTML_LANG = {"pt": "pt-PT", "en": "en"}
 # Pages that exist in both languages without being a Voltaria skill.
-EXTRA_PAGES = ("privacidade", "condicoes", "licenciamento", "grupo", "sobre")
+EXTRA_PAGES = ("android", "privacidade", "condicoes", "licenciamento", "grupo", "sobre")
+ANDROID_APK_URL = "https://download.ocarroeletrico.com/ocarroeletrico.apk"
+ANDROID_REPO_URL = "https://github.com/CarregaErvilhas/Android"
 # Extra pages whose English URL uses a translated slug (others keep the same slug).
 EXTRA_SLUGS = {
     "condicoes": {"pt": "condicoes", "en": "terms"},
@@ -142,6 +144,7 @@ class Site:
             "page.current.en": 'aria-current="page"' if lang == "en" else "",
             "page.credit": self.s(lang, "foot.credit", date=oce.fmt_date(self.vdate, lang)),
             "page.search_index": f"{lang_prefix(lang)}/search.json",
+            "page.nav.android": 'aria-current="page"' if slug == "android" else "",
             "page.nav.grupo": 'aria-current="page"' if slug == "grupo" else "",
             "page.nav.sobre": 'aria-current="page"' if slug == "sobre" else "",
             "page.main": main,
@@ -499,6 +502,91 @@ class Site:
         page = self.render(lang, main, title=S("meta.home.title"), desc=S("meta.home.desc"), jsonld=jsonld)
         self.write(f"{lang_prefix(lang).lstrip('/')}/index.html".lstrip("/"), page)
 
+    def android_page(self, lang):
+        """/android/ and /en/android/: direct APK install, verification, privacy and Cabo Solto callout."""
+        S = lambda k: self.s(lang, k)  # noqa: E731
+        cabosolto_url = "https://cabosolto.ocarroeletrico.com/android/" if lang == "pt" else "https://cabosolto.ocarroeletrico.com/en/android/"
+        main = f"""<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">{S("android.eyebrow")}</span>
+      <h1>{S("android.title")}</h1>
+      <p class="lead">{S("android.lead")}</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="{ANDROID_APK_URL}" rel="noopener">{S("android.cta.apk")}</a>
+        <a class="btn btn-line" href="{ANDROID_REPO_URL}/releases" target="_blank" rel="noopener">{S("android.cta.releases")}</a>
+      </div>
+      <p class="app-needs">{S("android.needs")}</p>
+    </div>
+    <div class="stage">
+      <div class="blob"></div>
+      <svg class="mascot" viewBox="0 0 270 300" role="img" aria-label="{esc(S("mascot.alt"))}"><use href="#reporter"/></svg>
+      <p class="bubble">{S("android.bubble")}</p>
+    </div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap legal">
+    <div class="prose">
+      <aside class="box box-aviso" aria-label="{esc(S("android.pending.title"))}">
+        <p class="box-title"><svg aria-hidden="true"><use href="#i-warn"/></svg><span>{S("android.pending.title")}</span></p>
+        <p>{S("android.pending.text")}</p>
+      </aside>
+      <h2 id="modos">{S("android.modes.h")}</h2>
+      <p>{S("android.modes.lead")}</p>
+      <div class="app-modes">
+        <div class="app-card">
+          <h3>{S("android.simple.h")}</h3>
+          {S("android.simple.body")}
+        </div>
+        <div class="app-card">
+          <h3>{S("android.complete.h")}</h3>
+          {S("android.complete.body")}
+        </div>
+      </div>
+      <p>{S("android.extras")}</p>
+      <h2 id="instalar">{S("android.install.h")}</h2>
+      {S("android.install.body")}
+      <h2 id="verificar">{S("android.verify.h")}</h2>
+      {S("android.verify.body")}
+      <h2 id="privacidade">{S("android.privacy.h")}</h2>
+      {S("android.privacy.body")}
+      <aside class="box box-essencial m-cabosolto" id="cabo-solto" aria-label="{esc(S("android.cabosolto.h"))}">
+        <div class="app-callout">
+          <span class="app-callout-pic"><img src="/grupo/cabosolto.svg" alt="" width="72" height="72" loading="lazy"></span>
+          <div class="app-callout-body">
+            <p class="box-title"><svg aria-hidden="true"><use href="#i-bolt"/></svg><span>{S("android.cabosolto.eyebrow")}</span></p>
+            <h3>{S("android.cabosolto.h")}</h3>
+            <p>{S("android.cabosolto.body")}</p>
+            <p><a class="btn btn-sm btn-line" href="{cabosolto_url}" target="_blank" rel="noopener">{S("android.cabosolto.cta")}<svg aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> ({esc(S("art.ext"))})</span></a></p>
+          </div>
+        </div>
+      </aside>
+      <h2 id="navegador">{S("android.other.h")}</h2>
+      <p>{S("android.other.body")}</p>
+    </div>
+    <a class="back" href="{lang_prefix(lang)}/">← {S("art.home")}</a>
+  </div>
+</section>"""
+        jsonld = {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "O Carro Elétrico",
+            "operatingSystem": "Android 10+",
+            "applicationCategory": "UtilitiesApplication",
+            "isAccessibleForFree": True,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+            "downloadUrl": ANDROID_APK_URL,
+            "url": url_for(lang, "android"),
+            "inLanguage": HTML_LANG[lang],
+            "description": S("meta.android.desc"),
+            "publisher": {"@type": "Organization", "name": "O Carro Elétrico", "url": oce.SITE_URL},
+        }
+        page = self.render(lang, main, title=S("meta.android.title"), desc=S("meta.android.desc"),
+                           slug="android", jsonld=jsonld)
+        self.write(f"{lang_prefix(lang).lstrip('/')}/android/index.html".lstrip("/"), page)
+        self.sitemap["android"] = self.vdate
+
     def privacy_page(self, lang):
         S = lambda k: self.s(lang, k)  # noqa: E731
         main = f"""<div class="wrap legal">
@@ -751,7 +839,8 @@ class Site:
         self.write("llms-full.txt", "\n".join(full) + "\n")
         # The pages outside the skill pages (privacy, the group, about), when they were built: the same
         # ones the sitemap lists.
-        extra = {"privacidade": ("privacy.title", "privacy.meta"),
+        extra = {"android": ("meta.android.title", "meta.android.desc"),
+                 "privacidade": ("privacy.title", "privacy.meta"),
                  "condicoes": ("terms.title", "terms.meta"), "licenciamento": ("licensing.title", "licensing.meta"),
                  "grupo": ("meta.grupo.title", "meta.grupo.desc")}
         lines += ["## Other pages", ""]
@@ -769,6 +858,8 @@ class Site:
     def write_search_index(self, lang):
         """Writes a static JSON index per language for the global search dialog."""
         extra = [
+            {"title": self.s(lang, "meta.android.title").removesuffix(" | O Carro Elétrico"), "desc": self.s(lang, "meta.android.desc"),
+             "url": f"{lang_prefix(lang)}/android/", "group": self.s(lang, "nav.android"), "headings": []},
             {"title": self.s(lang, "grupo.title"), "desc": self.s(lang, "meta.grupo.desc"),
              "url": f"{lang_prefix(lang)}/grupo/", "group": self.s(lang, "nav.grupo"), "headings": []},
             {"title": self.about_meta[lang][0], "desc": self.about_meta[lang][1],
@@ -805,6 +896,7 @@ class Site:
         for lang in oce.LANGS:
             for slug in self.pages[lang]:
                 self.article(lang, slug)
+            self.android_page(lang)
             self.privacy_page(lang)
             self.terms_page(lang)
             self.licensing_page(lang)
